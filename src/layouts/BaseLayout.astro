@@ -1,0 +1,116 @@
+---
+import "../styles/global.css";
+/**
+ * Poppins auto-hébergée via @fontsource. Astro bundle les .woff2 dans
+ * /_astro/ avec un hash et cache-control immutable, et inline le @font-face
+ * dans le CSS critique → suppression des appels à fonts.googleapis.com et
+ * fonts.gstatic.com (auparavant 1s+ de latence sur le chemin critique LCP).
+ *
+ * Subset 'latin' uniquement (site francophone) : pas de devanagari, latin-ext,
+ * vietnamese inutiles → -50% sur le CSS @font-face inline.
+ */
+import "@fontsource/poppins/latin-400.css";
+import "@fontsource/poppins/latin-500.css";
+import "@fontsource/poppins/latin-600.css";
+import "@fontsource/poppins/latin-700.css";
+
+/* On preload les 4 poids Poppins utilisés au-dessus de la ligne de flot
+   (400 = corps, 500 = nav/labels, 600 = boutons/eyebrows, 700 = titres).
+   Sans preload, le browser découvre ces fonts seulement après le parse
+   du CSS inline → 2-3 swaps successifs + CLS. Avec preload, les 4 woff2
+   se téléchargent en parallèle dès la 1re passe HTML → prêtes avant le
+   1er paint → zéro swap visible, zéro CLS de font. Coût : ~32 KiB gzip
+   au 1er chargement, cachés ensuite par cache-control immutable. */
+import poppins400 from "@fontsource/poppins/files/poppins-latin-400-normal.woff2?url";
+import poppins500 from "@fontsource/poppins/files/poppins-latin-500-normal.woff2?url";
+import poppins600 from "@fontsource/poppins/files/poppins-latin-600-normal.woff2?url";
+import poppins700 from "@fontsource/poppins/files/poppins-latin-700-normal.woff2?url";
+
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props {
+  title: string;
+  description?: string;
+  current?: "home" | "trades" | "about" | "register";
+  canonical?: string;
+}
+
+const {
+  title,
+  description = "Annuaire des meilleures entreprises et artisans en France. Sélectionnés selon des critères de qualité et de rigueur.",
+  current,
+  canonical,
+} = Astro.props;
+
+const fullTitle = title.includes("Entreprises Pro")
+  ? title
+  : `${title} | Entreprises Pro`;
+const url = canonical ?? new URL(Astro.url.pathname, Astro.site).toString();
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#ff7a18" />
+    <link rel="canonical" href={url} />
+
+    <!-- Preload des 4 poids Poppins utilisés au-dessus de la ligne de
+         flot → téléchargement en parallèle dès le 1er parse HTML →
+         polices prêtes avant le 1er paint → 0 swap, 0 CLS de font. -->
+    <link
+      rel="preload"
+      href={poppins400}
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href={poppins500}
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href={poppins600}
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href={poppins700}
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <!-- Favicon SVG inline (zéro requête) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff7a18'/%3E%3Cpath d='M14 50h36M18 50V18l14-8 14 8v32M26 50V30h12v20' stroke='white' stroke-width='4.5' stroke-linejoin='round' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+    />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:locale" content="fr_FR" />
+
+    <title>{fullTitle}</title>
+  </head>
+  <body>
+    <Header current={current} />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

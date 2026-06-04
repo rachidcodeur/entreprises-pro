@@ -1,0 +1,90 @@
+---
+/**
+ * Bandeau orange CTA inscription. Le href du bouton est paramétrable
+ * pour qu'un sous-domaine puisse rediriger vers /inscription du site
+ * principal si besoin, ou utiliser une route locale.
+ */
+import { assemble, MAIN_SEED, injectCity } from "../lib/variants";
+import { ctaInscriptionParagraph } from "../lib/variants-content";
+
+interface Props {
+  inscriptionHref?: string;
+  /** Nom de la ville pré-formaté (« à Paris », « au Havre »…) */
+  cityName?: string;
+  /** Nom brut de la ville (« Paris ») — utilisé dans les exemples de
+   *  requêtes Google entre guillemets. Fallback générique sinon. */
+  cityRawName?: string;
+  /** Nom singulier du métier (« couvreur ») — utilisé dans les exemples
+   *  de requêtes Google. Fallback « plombier » si non renseigné. */
+  tradeName?: string;
+  /** Seed pour les variantes (par défaut "main"). */
+  seed?: string;
+}
+const {
+  inscriptionHref = "/inscription",
+  cityName = "",
+  cityRawName = "Bordeaux",
+  tradeName = "plombier",
+  seed = MAIN_SEED,
+} = Astro.props;
+
+/* Pipeline d'interpolation : on assemble la variante, on injecte la
+   préposition ville (« à Paris »), puis on remplace les placeholders
+   d'exemples de requêtes par le métier et la ville réels de la page. */
+const paragraph = injectCity(
+  assemble(ctaInscriptionParagraph, `${seed}-cta-inscription`),
+  cityName,
+)
+  .replaceAll("{{tradeOne}}", tradeName)
+  .replaceAll("{{cityName}}", cityRawName);
+---
+
+<section class="cta-band">
+  <div class="container cta-inner">
+    <div>
+      <h2>Inscrivez-vous maintenant sur<br />entreprises-pro.fr</h2>
+      <p>{paragraph}</p>
+    </div>
+    <a href={inscriptionHref} class="btn btn-light">
+      M'inscrire sur l'annuaire
+    </a>
+  </div>
+</section>
+
+<style>
+  .cta-band {
+    /* --color-accent-strong (#c95400) garantit 4.5:1 pour texte blanc → AA ✓
+       au lieu du brand #ff7a18 qui n'est qu'à 2.5:1 */
+    background: var(--color-accent-strong);
+    color: #fff;
+    padding: var(--space-16) 0;
+  }
+  .cta-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-8);
+  }
+  .cta-band h2 {
+    color: #fff;
+    margin-bottom: var(--space-2);
+  }
+  .cta-band p {
+    color: #fff;
+    margin: 0;
+    max-width: 56ch;
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+  /* Bouton sur fond orange : texte en bleu nuit + padding-y +3px */
+  .cta-band .btn-light {
+    color: var(--color-dark);
+    padding-block: 15px;
+  }
+  @media (max-width: 780px) {
+    .cta-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>

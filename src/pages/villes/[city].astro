@@ -1,0 +1,186 @@
+---
+import { Image } from "astro:assets";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import TradesCompact from "../../components/TradesCompact.astro";
+import CtaInscription from "../../components/CtaInscription.astro";
+import heroImage from "../../assets/hero.jpg";
+import { cities, getCityBySlug } from "../../data/cities";
+import {
+  citiesWithContentSlugs,
+  hasCityTradeContent,
+} from "../../data/businesses";
+import { assemble } from "../../lib/variants";
+import { cityHeroLead } from "../../lib/variants-content";
+
+/**
+ * Page d'atterrissage ville : on génère uniquement pour les villes
+ * qui ont au moins une entreprise référencée (sinon la page n'aurait
+ * que des cartes « À venir »). La liste vient de `citiesWithContentSlugs`.
+ */
+export async function getStaticPaths() {
+  const contentSet = new Set(citiesWithContentSlugs);
+  return cities
+    .filter((c) => contentSet.has(c.slug))
+    .map((c) => ({ params: { city: c.slug } }));
+}
+
+const { city: citySlug } = Astro.params;
+const city = getCityBySlug(citySlug!)!;
+
+/* Lead hero : variant déterministe par ville + injection ville/CP */
+const heroLead = assemble(cityHeroLead, `${city.slug}-city-hero-lead`)
+  .replaceAll("{{city}}", city.nomA)
+  .replaceAll("{{cp}}", city.postalCode);
+
+/* Pour la grille des 9 métiers : on pointe vers la page top si on a
+   de la data pour ce couple (ville, métier), sinon "À venir". */
+const hrefFor = (tradeSlug: string): string | null =>
+  hasCityTradeContent(city.slug, tradeSlug)
+    ? `/metiers/${tradeSlug}/${city.slug}`
+    : null;
+---
+
+<BaseLayout
+  title={`Les meilleures entreprises et artisans ${city.nomA} (${city.postalCode})`}
+  description={`Annuaire des meilleurs artisans et entreprises ${city.nomA} (${city.department}). Plombier, couvreur, électricien, peintre, maçon : trouvez un professionnel qualifié pour vos travaux.`}
+  current="home"
+>
+  <!-- HERO ville -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <nav class="crumbs" aria-label="Fil d'Ariane">
+          <a href="/">Accueil</a>
+          <span aria-hidden="true">›</span>
+          <span>{city.name}</span>
+        </nav>
+        <h1>
+          Les <span class="accent">meilleures</span> entreprises<br />
+          et artisans {city.nomA}
+        </h1>
+        <p class="hero-lead">{heroLead}</p>
+        <div class="hero-cta">
+          <a href="#metiers" class="btn btn-primary">
+            Trouver un professionnel
+          </a>
+          <a href="/inscription" class="btn btn-outline">
+            Inscrire mon entreprise
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <Image
+          src={heroImage}
+          alt={`Artisan professionnel ${city.nomA} prêt à intervenir`}
+          widths={[400, 600, 800]}
+          sizes="(max-width: 900px) 90vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+          format="webp"
+          quality={78}
+          class="hero-image"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉTIERS pour cette ville -->
+  <section class="section trades-section" id="metiers">
+    <div class="container">
+      <div class="section-head text-center">
+        <span class="eyebrow">Nos métiers</span>
+        <h2>Trouvez votre artisan {city.nomA}</h2>
+        <p class="muted">
+          Cliquez sur un métier pour consulter le top des entreprises
+          sélectionnées dans votre commune. Les métiers marqués
+          <em>À venir</em> seront ouverts prochainement.
+        </p>
+      </div>
+
+      <TradesCompact hrefFor={hrefFor} />
+    </div>
+  </section>
+
+  <CtaInscription
+    cityName={city.nomA}
+    cityRawName={city.name}
+    seed={city.slug}
+  />
+</BaseLayout>
+
+<style>
+  .hero {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    padding-top: var(--space-12);
+    padding-bottom: var(--space-16);
+  }
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: var(--space-12);
+    align-items: center;
+  }
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: var(--space-10);
+    }
+  }
+  .hero-text .accent {
+    color: var(--color-accent-strong);
+  }
+  .hero-lead {
+    font-size: 1.1rem;
+    max-width: 56ch;
+    margin-bottom: var(--space-6);
+    color: var(--color-text-muted);
+  }
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+  .hero-cta .btn {
+    padding-block: 16px;
+  }
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+  .hero-image {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    object-fit: cover;
+  }
+
+  .crumbs {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin-bottom: var(--space-3);
+  }
+  .crumbs a {
+    color: var(--color-text-muted);
+  }
+  .crumbs a:hover {
+    color: var(--color-accent-strong);
+  }
+
+  .trades-section {
+    background: var(--color-bg-soft);
+  }
+  .section-head {
+    max-width: 720px;
+    margin: 0 auto var(--space-10);
+  }
+  .section-head h2 {
+    margin-bottom: var(--space-3);
+  }
+</style>

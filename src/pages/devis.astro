@@ -1,0 +1,454 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TradeIcon from "../components/TradeIcon.astro";
+
+/**
+ * Variables d'environnement Supabase, injectées au build par Vite.
+ * Le formulaire est posté sur la table `devis` (à créer côté Supabase
+ * avec RLS « insert only » comme pour `inscriptions`).
+ */
+const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL ?? "";
+const supabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? "";
+---
+
+<BaseLayout
+  title="Demander un devis gratuit"
+  description="Décrivez votre projet et notre équipe vous met en relation avec un artisan qualifié et disponible pour un devis gratuit, sans engagement."
+>
+  <section class="page-head">
+    <div class="container container-narrow">
+      <span class="eyebrow">Devis gratuit</span>
+      <h1>Demandez votre devis gratuit</h1>
+      <p class="lead">
+        Décrivez votre projet et nous vous mettons en relation avec
+        l'artisan le plus adapté à votre besoin — réponse rapide, sans
+        engagement et sans frais.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="devis-grid">
+        <!-- Colonne gauche : avantages -->
+        <aside class="bullets">
+          <h2 class="bullets-title">Pourquoi demander un devis ici</h2>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Devis 100 % gratuit</h3>
+              <p>
+                Aucun frais, aucun engagement — vous ne payez que si vous
+                décidez de confier les travaux à l'artisan.
+              </p>
+            </div>
+          </div>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Artisans qualifiés</h3>
+              <p>
+                Nous sélectionnons un professionnel parmi les artisans
+                vérifiés de notre annuaire (certifications, assurance
+                décennale, avis clients).
+              </p>
+            </div>
+          </div>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Réponse rapide</h3>
+              <p>
+                Notre équipe revient vers vous sous 48&nbsp;h ouvrées
+                avec le contact de l'artisan le plus adapté à votre
+                projet.
+              </p>
+            </div>
+          </div>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Pas d'intermédiaire</h3>
+              <p>
+                L'artisan vous contacte directement. Aucune commission
+                n'est prélevée sur les devis ni sur les chantiers.
+              </p>
+            </div>
+          </div>
+          <p class="bullets-note">
+            <span class="bullets-note-icon">
+              <TradeIcon icon="clock" size={16} />
+            </span>
+            Réponse sous 48&nbsp;h ouvrées.
+          </p>
+        </aside>
+
+        <!-- Colonne droite : formulaire -->
+        <form
+          id="devis-form"
+          class="form"
+          method="post"
+          action="#"
+          novalidate
+        >
+          <h2>Votre demande de devis</h2>
+
+          <div class="form-grid">
+            <label class="full">
+              <span>Nom et prénom *</span>
+              <input type="text" name="contact_name" required />
+            </label>
+            <label>
+              <span>Email *</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span>Téléphone *</span>
+              <input type="tel" name="phone" required />
+            </label>
+            <label class="full">
+              <span>Rue *</span>
+              <input type="text" name="street" required />
+            </label>
+            <label>
+              <span>Ville *</span>
+              <input type="text" name="city" required />
+            </label>
+            <label>
+              <span>Code postal *</span>
+              <input
+                type="text"
+                name="postal_code"
+                required
+                pattern="[0-9]{5}"
+              />
+            </label>
+            <label class="full">
+              <span>Description du besoin *</span>
+              <textarea
+                name="description"
+                rows="5"
+                required
+                placeholder="Décrivez votre projet : type de travaux, surface, contraintes éventuelles, délai souhaité…"
+              ></textarea>
+            </label>
+          </div>
+
+          <!-- Honeypot anti-spam -->
+          <div class="hp-field" aria-hidden="true">
+            <label>
+              Ne pas remplir
+              <input
+                type="text"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </label>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary form-submit"
+            data-submit-btn
+          >
+            Envoyer ma demande de devis
+          </button>
+
+          <div
+            class="form-feedback form-feedback-success"
+            role="status"
+            hidden
+          >
+            ✓ Votre demande a bien été envoyée. Nous revenons vers vous
+            sous 48&nbsp;h ouvrées avec le contact de l'artisan le plus
+            adapté.
+          </div>
+          <div class="form-feedback form-feedback-error" role="alert" hidden>
+            ✕ Une erreur est survenue. Réessayez ou contactez-nous par
+            email.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-head {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    padding: var(--space-12) 0;
+  }
+  .lead {
+    font-size: 1.1rem;
+    max-width: 60ch;
+  }
+  .devis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .devis-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+  }
+
+  /* Bullets : mêmes styles que /inscription */
+  .bullets {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  /* Titre h2 de la colonne bullets : discret (style eyebrow) pour ne
+     pas casser la hiérarchie visuelle tout en respectant la hiérarchie
+     sémantique h1 → h2 → h3 (axe-core / Lighthouse). */
+  .bullets-title {
+    margin: 0 0 var(--space-2);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-accent-strong);
+  }
+  .bullet {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+  }
+  .bullet-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .bullet h3 {
+    font-size: 1.05rem;
+    margin-bottom: var(--space-2);
+  }
+  .bullet p {
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  .bullets-note {
+    margin: var(--space-2) 0 0;
+    padding: 0 var(--space-2);
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    font-style: italic;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: center;
+  }
+  .bullets-note-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    flex-shrink: 0;
+  }
+
+  /* Formulaire */
+  .form {
+    background: var(--color-bg-soft);
+    border: 1px solid var(--color-border-soft);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    box-shadow:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 12px 28px -4px rgba(15, 23, 42, 0.08);
+  }
+  .form h2 {
+    margin-bottom: var(--space-6);
+  }
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+  @media (max-width: 640px) {
+    .form-grid {
+      grid-template-columns: 1fr;
+    }
+    .form {
+      padding: var(--space-6);
+    }
+  }
+  .form-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+  .form-grid label.full {
+    grid-column: 1 / -1;
+  }
+  .form-grid input,
+  .form-grid textarea {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #fff;
+  }
+  .form-grid input:focus,
+  .form-grid textarea:focus {
+    outline: 1px solid var(--color-accent);
+    outline-offset: -1px;
+    border-color: var(--color-accent-strong);
+  }
+  .form-feedback {
+    margin-top: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    font-size: 0.92rem;
+  }
+  .form-feedback-success {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+  }
+  .form-feedback-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+  }
+  .form-submit {
+    padding-block: 14px;
+    color: #fff !important;
+  }
+  button[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  .hp-field {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+
+<!-- Submit handler : POST direct vers l'API REST de Supabase, zéro lib client.
+     Pré-remplit aussi la ville depuis les query params ?trade=&city= si
+     l'utilisateur arrive depuis le bouton « Devis gratuit » d'une page top. -->
+<script is:inline define:vars={{ supabaseUrl, supabaseAnonKey }}>
+  const form = document.getElementById("devis-form");
+  if (!form) {
+    /* page sans formulaire */
+  } else {
+    /* Pré-remplissage ville depuis ?city=slug (lookup approximatif :
+       on prend le slug et on l'écrit dans le champ ville pour donner
+       un point de départ à l'utilisateur, qu'il pourra modifier). */
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const citySlug = params.get("city");
+      if (citySlug) {
+        const cityInput = form.querySelector('input[name="city"]');
+        if (cityInput && !cityInput.value) {
+          // slug → "ville-name" → "Ville Name"
+          cityInput.value = citySlug
+            .split("-")
+            .map((s) => s.charAt(0).toUpperCase() + s.slice(1))
+            .join(" ");
+        }
+      }
+    } catch (e) {
+      /* pas bloquant */
+    }
+
+    if (!supabaseUrl || !supabaseAnonKey) {
+      console.warn(
+        "[Devis] PUBLIC_SUPABASE_URL ou PUBLIC_SUPABASE_ANON_KEY manquant — formulaire désactivé.",
+      );
+    } else {
+      const submitBtn = form.querySelector("[data-submit-btn]");
+      const successMsg = form.querySelector(".form-feedback-success");
+      const errorMsg = form.querySelector(".form-feedback-error");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        successMsg.hidden = true;
+        errorMsg.hidden = true;
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        const data = Object.fromEntries(new FormData(form));
+
+        // Honeypot : si rempli, on simule un succès sans envoyer
+        if (data.website) {
+          successMsg.hidden = false;
+          form.reset();
+          return;
+        }
+        delete data.website;
+
+        // Ajoute le trade slug venant de l'URL si présent (contexte page top)
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const tradeSlug = params.get("trade");
+          if (tradeSlug) data.trade = tradeSlug;
+        } catch (e) {
+          /* idem */
+        }
+
+        submitBtn.disabled = true;
+        const originalLabel = submitBtn.textContent;
+        submitBtn.textContent = "Envoi en cours…";
+
+        try {
+          const res = await fetch(`${supabaseUrl}/rest/v1/devis`, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              apikey: supabaseAnonKey,
+              Authorization: `Bearer ${supabaseAnonKey}`,
+              Prefer: "return=minimal",
+            },
+            body: JSON.stringify(data),
+          });
+          if (!res.ok) {
+            const body = await res.text();
+            throw new Error(`HTTP ${res.status} ${body}`);
+          }
+          successMsg.hidden = false;
+          form.reset();
+          successMsg.scrollIntoView({
+            behavior: "smooth",
+            block: "center",
+          });
+        } catch (err) {
+          console.error("[Devis] Échec envoi Supabase :", err);
+          errorMsg.hidden = false;
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalLabel;
+        }
+      });
+    }
+  }
+</script>

@@ -1,0 +1,174 @@
+---
+/**
+ * FAQ par métier affichée en bas des pages /metiers/[trade]/[city].
+ *
+ * Le composant pioche 4 questions parmi un pool de 20 (sélection
+ * déterministe par seed = `${city.slug}-${trade.slug}`), et pour chaque
+ * question pioche les variantes de chaque partie titre/réponse. Contenu
+ * unique par couple (ville, métier), stable entre builds, anti-duplicate
+ * content pour les centaines de pages générées.
+ *
+ * Place aussi un JSON-LD FAQPage pour les Rich Results dans les SERP.
+ */
+import { djb2, pickVariant, assemble } from "../lib/variants";
+import { tradeFaqPool } from "../lib/variants-trade-faq";
+import type { Trade } from "../data/trades";
+import type { City } from "../data/cities";
+
+interface Props {
+  trade: Trade;
+  city: City;
+  /** Nombre de questions à afficher (par défaut 4). */
+  count?: number;
+}
+
+const { trade, city, count = 4 } = Astro.props;
+
+const seedBase = `${city.slug}-${trade.slug}`;
+
+/* --------------------------------------------------------------
+   Sélection de N questions parmi les 20 du pool.
+
+   On utilise une variante du shuffle Fisher-Yates seedée :
+   1. Indexation initiale 0..N-1
+   2. Pour chaque position, on swap avec un index calculé via
+      djb2(`${seed}-pick-${i}`) — choix déterministe par seed.
+   3. On prend les N premiers indices après shuffle.
+   -------------------------------------------------------------- */
+const allIndexes = tradeFaqPool.map((_, i) => i);
+for (let i = allIndexes.length - 1; i > 0; i--) {
+  const j = djb2(`${seedBase}-pick-${i}`) % (i + 1);
+  [allIndexes[i], allIndexes[j]] = [allIndexes[j], allIndexes[i]];
+}
+const pickedIndexes = allIndexes.slice(0, count);
+
+/* Interpolation des placeholders dans toutes les variantes. */
+const interpolate = (s: string) =>
+  s
+    .replaceAll("{{tradeOne}}", trade.name.toLowerCase())
+    .replaceAll("{{trade}}", trade.namePlural.toLowerCase())
+    .replaceAll("{{tradeDomain}}", trade.domain)
+    .replaceAll("{{city}}", city.nomA)
+    .replaceAll("{{cityName}}", city.name);
+
+const items = pickedIndexes.map((idx) => {
+  const q = tradeFaqPool[idx];
+  return {
+    q: interpolate(assemble(q.question, `${seedBase}-faq-${idx}-q`)),
+    a: interpolate(assemble(q.answer, `${seedBase}-faq-${idx}-a`)),
+  };
+});
+---
+
+<section class="section trade-faq" id="faq-metier">
+  <div class="container container-narrow">
+    <div class="section-head text-center">
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Tout savoir sur le métier de {trade.name.toLowerCase()}</h2>
+      <p class="muted">
+        Les questions les plus posées par les particuliers à la recherche
+        d'un {trade.name.toLowerCase()} {city.nomA}.
+      </p>
+    </div>
+
+    <div class="faq-list">
+      {
+        items.map((item, i) => (
+          <details
+            class="faq-item"
+            name="trade-faq-acc"
+            open={i === 0}
+          >
+            <summary class="faq-question">
+              <span>{item.q}</span>
+              <svg
+                class="faq-chevron"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </summary>
+            <p class="faq-answer">{item.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map((item) => ({
+      "@type": "Question",
+      name: item.q,
+      acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  })}
+/>
+
+<style>
+  .trade-faq {
+    background: var(--color-bg-soft);
+  }
+  .section-head {
+    margin-bottom: var(--space-10);
+  }
+  .section-head h2 {
+    margin-bottom: var(--space-3);
+  }
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+  .faq-item {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+  }
+  .faq-question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+    padding: var(--space-5) var(--space-6);
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1rem;
+    color: var(--color-text);
+    list-style: none;
+  }
+  .faq-question::-webkit-details-marker {
+    display: none;
+  }
+  .faq-question:hover {
+    color: var(--color-accent-strong);
+  }
+  .faq-chevron {
+    flex-shrink: 0;
+    color: var(--color-text-muted);
+  }
+  .faq-item[open] .faq-chevron {
+    transform: rotate(180deg);
+    color: var(--color-accent-strong);
+  }
+  .faq-answer {
+    padding: 0 var(--space-6) var(--space-5);
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+</style>

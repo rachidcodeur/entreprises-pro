@@ -1,0 +1,170 @@
+---
+import Logo from "./Logo.astro";
+import { trades } from "../data/trades";
+import { assemble, MAIN_SEED } from "../lib/variants";
+import { footerDescription } from "../lib/variants-content";
+import { hasTradeContent } from "../data/businesses";
+
+interface Props {
+  /** Seed pour la description variant (par défaut "main", ou slug ville). */
+  seed?: string;
+}
+const { seed = MAIN_SEED } = Astro.props;
+
+/* On liste tous les métiers (et plus seulement les 6 premiers) — ceux
+   sans contenu sont rendus en texte simple, pas de lien, sans suffixe
+   « — à venir » pour conserver une apparence uniforme. */
+const year = new Date().getFullYear();
+
+const inscriptionHref = "/inscription";
+const villesHref = "/#villes";
+const faqHref = "/#faq";
+const legalHref = "/mentions-legales";
+const privacyHref = "/politique-de-confidentialite";
+
+const description = assemble(
+  footerDescription,
+  `${seed}-footer-desc`,
+  ". ",
+);
+
+/* Coordonnées de contact */
+const contactEmail = "contact@entreprises-pro.fr";
+const contactPhone = "+33 7 44 30 63 15";
+const contactPhoneTel = "+33744306315";
+---
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <Logo variant="light" href="/" />
+      <p>{description}</p>
+      <a href={inscriptionHref} class="btn btn-light btn-sm">
+        Inscrire mon entreprise
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Métiers</h3>
+      <ul>
+        {
+          trades.map((t) => (
+            <li>
+              {hasTradeContent(t.slug) ? (
+                <a href={`/metiers/${t.slug}`}>{t.namePlural}</a>
+              ) : (
+                <span>{t.namePlural}</span>
+              )}
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Liens utiles</h3>
+      <ul>
+        <li><a href={villesHref}>Trouver un professionnel</a></li>
+        <li><a href={faqHref}>FAQ</a></li>
+        <li><a href={inscriptionHref}>Inscrire mon entreprise</a></li>
+        <li><a href={legalHref}>Mentions légales</a></li>
+        <li><a href={privacyHref}>Confidentialité</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h3>Informations de contact</h3>
+      <ul class="contact-list">
+        <li>
+          <a href={`mailto:${contactEmail}`}>{contactEmail}</a>
+        </li>
+        <li>
+          <a href={`tel:${contactPhoneTel}`}>{contactPhone}</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>© {year} Entreprises Pro — Tous droits réservés</p>
+    <p>Annuaire d'entreprises et d'artisans en France</p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    background: var(--color-dark);
+    color: #cbd2dd;
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-8);
+    font-size: 0.92rem;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: var(--space-10);
+    padding-bottom: var(--space-12);
+  }
+  @media (max-width: 920px) {
+    .footer-grid {
+      grid-template-columns: 1fr 1fr;
+      gap: var(--space-8);
+    }
+  }
+  @media (max-width: 560px) {
+    .footer-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .footer-brand p {
+    color: #98a2b3;
+    margin-top: var(--space-3);
+    max-width: 32ch;
+  }
+  /* Bouton inscription du footer : texte en bleu nuit (override btn-light) */
+  .footer-brand .btn-light {
+    color: var(--color-dark);
+  }
+  .footer-col h3 {
+    color: #fff;
+    font-size: 0.95rem;
+    margin-bottom: var(--space-3);
+  }
+  .footer-col ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .footer-col a {
+    color: #cbd2dd;
+  }
+  .footer-col a:hover {
+    color: var(--color-accent-strong);
+  }
+  /* Métiers sans contenu rendus en <span> : héritent du même style
+     que les <a> mais sans cursor:pointer ni hover orange. */
+  .footer-col span {
+    cursor: default;
+  }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: var(--space-6);
+    color: #98a2b3;
+    font-size: 0.85rem;
+  }
+  .footer-bottom p {
+    margin: 0;
+    color: inherit;
+  }
+  @media (max-width: 560px) {
+    .footer-bottom {
+      flex-direction: column;
+      gap: var(--space-2);
+    }
+  }
+</style>

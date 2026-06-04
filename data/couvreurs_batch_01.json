@@ -1,0 +1,1072 @@
+{
+  "meta": {
+    "generated_at": "2026-05-23",
+    "source": "Google Places API",
+    "schema_version": "1.0",
+    "fields_per_couvreur": ["name", "address", "phone", "website", "rating", "rating_count", "place_id", "description"],
+    "notes": "Le champ 'website' est null car non retourné par la recherche Places. À enrichir via un appel Place Details séparé en utilisant le place_id."
+  },
+  "cities": [
+    {
+      "city": "Paris",
+      "department": "75",
+      "slug": "paris",
+      "url": "https://paris.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Couvreur Dujardin - Les Toitures de Paris",
+          "address": "6-8 Rue du 4 Septembre, 92130 Issy-les-Moulineaux, France",
+          "phone": "+33 6 50 17 69 91",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 103,
+          "place_id": "ChIJq4FkKzrD8EURgk9-cWapuaw",
+          "description": "Couvreur Dujardin – Les Toitures de Paris est une entreprise artisanale qui intervient sur l'ensemble de la capitale et sa proche banlieue depuis ses locaux d'Issy-les-Moulineaux. Spécialisée dans la rénovation de toiture, la pose de tuiles et le traitement des fuites, l'équipe se déplace 24h/24 pour répondre aux urgences comme aux chantiers planifiés. Les clients saluent la ponctualité, la propreté des chantiers et le respect des délais annoncés. De la réfection complète au simple démoussage, Couvreur Dujardin propose des devis transparents et un suivi rigoureux jusqu'à la livraison finale."
+        },
+        {
+          "name": "Bleu Ciel Toiture - Couvreur Paris 75",
+          "address": "43 bis Rue des Cloys, 75018 Paris, France",
+          "phone": "+33 7 56 98 31 89",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 93,
+          "place_id": "ChIJqTz0eZxv5kcRcFaSmS9jSKc",
+          "description": "Implantée dans le 18ème arrondissement, Bleu Ciel Toiture intervient sur Paris intra-muros et la petite couronne pour tous types de travaux de couverture. L'entreprise prend en charge la rénovation de toitures anciennes, l'inspection et la remise en état des combles, ainsi que la pose et l'entretien des fenêtres de toit. M. Niglio et son équipe se distinguent par leur sens du détail, leurs devis gratuits et leur capacité à intervenir sur les bâtiments haussmanniens comme sur les pavillons de banlieue. Délais tenus, finitions soignées et tarifs alignés sur la concurrence sont au rendez-vous."
+        },
+        {
+          "name": "Les Zingueurs Parisiens",
+          "address": "106 Bd Ney, 75018 Paris, France",
+          "phone": "+33 7 80 10 92 92",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 50,
+          "place_id": "ChIJMxy8DgqDeUARNDQjD7ILC2Q",
+          "description": "Comme leur nom l'indique, Les Zingueurs Parisiens font de la zinguerie leur cœur de métier sur Paris et toute l'Île-de-France. Disponible 24h/24 et 7j/7, l'équipe traite les chéneaux, gouttières, descentes et habillages en zinc, ainsi que la pose et le remplacement des fenêtres Velux. Les clients soulignent une réactivité quasi immédiate, des chantiers laissés impeccables et un travail minutieux sur des éléments souvent négligés par les couvreurs généralistes. Que ce soit pour un nettoyage de gouttières ou un remplacement complet, l'entreprise apporte une vraie expertise du métal en hauteur."
+        },
+        {
+          "name": "Heugebaert Jimmy Paris 12",
+          "address": "9 Rue Parrot, 75012 Paris, France",
+          "phone": "+33 6 14 47 29 60",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 110,
+          "place_id": "ChIJH94asazWIWgR77XrVXDn2TA",
+          "description": "Avec une note parfaite de 5/5 sur plus d'une centaine d'avis, Heugebaert Jimmy s'est imposé comme une référence dans le 12ème arrondissement et ses environs, jusqu'au Val-de-Marne. Son entreprise CRP 94 prend en charge la rénovation complète de toiture, les réparations ponctuelles et les diagnostics avant achat. L'approche est artisanale : devis détaillé, accompagnement client, conseils sur les matériaux et finitions au cordeau. Disponible quasi 24h/24, Jimmy Heugebaert s'adresse aussi bien aux particuliers qu'aux copropriétés cherchant un interlocuteur fiable sur le long terme."
+        },
+        {
+          "name": "Les Toitures Jef",
+          "address": "38 Av. Villemain, 75014 Paris, France",
+          "phone": "+33 6 33 05 72 16",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 151,
+          "place_id": "ChIJafE0aoVx5kcRjOGSpNsOOBE",
+          "description": "Basée dans le 14ème arrondissement, l'entreprise Les Toitures Jef rayonne sur l'ensemble de Paris pour répondre aux besoins de couverture et de réparation. Avec des plages horaires étendues du lundi au samedi, l'équipe se positionne sur les diagnostics avant achat immobilier, les remises en état après sinistre et les travaux d'entretien préventif. Forte de plus de 150 avis clients, elle propose des estimations sur site et des prestations adaptées aux toitures parisiennes traditionnelles : zinc, ardoise, tuile mécanique. Un acteur historique du paysage local de la couverture parisienne."
+        },
+        {
+          "name": "Couvreur Nettoyage Démoussage Toiture",
+          "address": "Rue de Cléry, 75002 Paris, France",
+          "phone": "+33 7 56 28 44 37",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 20,
+          "place_id": "ChIJW0pMns1v5kcRqfEZSRh_Gqk",
+          "description": "Comme son nom l'indique, cette entreprise du 2ème arrondissement s'est spécialisée dans le nettoyage et le démoussage des toitures parisiennes. Active 7 jours sur 7 de 7h à 22h, elle propose également les réparations courantes, l'étanchéité et la remise en état après intempéries. La clientèle plébiscite le respect des devis, des délais tenus à la lettre et la qualité d'exécution des ouvriers qualifiés. Si les tarifs ne sont pas les plus bas du marché, ils traduisent une exigence de qualité assumée. L'entreprise s'adresse aux particuliers comme aux syndics de copropriété parisiens."
+        },
+        {
+          "name": "TIM.F Couverture Paris 75",
+          "address": "38 Rue de Berri, 75008 Paris, France",
+          "phone": "+33 7 56 96 48 70",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 106,
+          "place_id": "ChIJvX0dysxv5kcRlQ1IkTqA_Yo",
+          "description": "Installée dans le 8ème arrondissement, TIM.F Couverture intervient à Paris et en proche banlieue pour les chantiers de rénovation complète comme pour les interventions ponctuelles. Dirigée par M. Falck, l'équipe se distingue par sa maîtrise de l'ardoise, du zinc et des finitions de faîtage. Elle gère également les recherches de fuites complexes (notamment sur Velux anciens) et le bardage extérieur. Les chantiers sont menés avec une vraie rigueur de planning, dans un environnement laissé propre. Une référence du 8ème pour les propriétaires soucieux d'un travail durable et esthétique."
+        },
+        {
+          "name": "ADH75 Couverture – Urgence Fuite Toiture",
+          "address": "99 bis Av. du Général Leclerc, 75014 Paris, France",
+          "phone": "+33 7 83 01 73 86",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 165,
+          "place_id": "ChIJpUEnK_Vx5kcRnX6rUmEYQeA",
+          "description": "ADH75 Couverture est l'un des spécialistes parisiens des interventions d'urgence sur fuites de toiture, disponible 24h/24 et 7j/7 depuis le 14ème arrondissement. L'entreprise couvre Paris et l'ensemble de l'Île-de-France pour le dépannage, la recherche de fuite, la rénovation de toiture et la remise aux normes. Avec 165 avis et une note maximale, ADH75 inspire confiance grâce à des devis clairs, une communication transparente et des chantiers organisés. L'équipe propose des solutions adaptées à chaque configuration, des immeubles haussmanniens aux maisons individuelles de banlieue."
+        },
+        {
+          "name": "Raymond Cap Couverture",
+          "address": "1 Place d'Italie, 75013 Paris, France",
+          "phone": "+33 6 38 95 57 54",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 105,
+          "place_id": "ChIJy3gUXjlIDUwR0n8wOKgQS88",
+          "description": "Implantée Place d'Italie, Raymond Cap Couverture rayonne sur Paris et le Val-de-Marne avec une double compétence couverture et ravalement de façade. L'entreprise traite aussi bien les urgences toiture (fuites, tuiles déplacées) que les chantiers de rénovation lourde, le nettoyage et l'entretien préventif. Active 24h/24, elle se distingue par une communication soignée avec le client et le respect strict des devis signés. Très ancrée dans le sud parisien (Vitry, Villejuif, Créteil), elle intervient sur tous types de bâtiments avec une équipe polyvalente capable de gérer plusieurs corps de métier."
+        },
+        {
+          "name": "L'Atelier des Compagnons",
+          "address": "38 Av. Villemain, 75014 Paris, France",
+          "phone": "+33 1 45 93 81 27",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 160,
+          "place_id": "ChIJ4eJYFABx5kcRa5NRangwKUA",
+          "description": "L'Atelier des Compagnons est une entreprise du 14ème arrondissement qui combine les compétences de couvreur et de peintre pour offrir un service global aux propriétaires parisiens. Ouverte tous les jours sauf le dimanche de 7h30 à 22h, l'équipe traite la rénovation de toiture, les remises en peinture et les travaux d'entretien associés. Avec plus de 160 avis et une note quasi parfaite, l'entreprise s'est forgé une solide réputation grâce à un travail soigné et un sens du détail constant. Un interlocuteur unique pratique pour les chantiers nécessitant plusieurs interventions complémentaires."
+        }
+      ]
+    },
+    {
+      "city": "Marseille",
+      "department": "13",
+      "slug": "marseille",
+      "url": "https://marseille.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Couvreur du Soleil – Couvreur Marseille",
+          "address": "25 Bd des Dames, 13002 Marseille, France",
+          "phone": "+33 6 99 31 23 73",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 39,
+          "place_id": "ChIJ_YtmvkMCj2IR8gOqKKx0suY",
+          "description": "Couvreur du Soleil est une entreprise marseillaise spécialisée dans la rénovation de toitures provençales, basée Boulevard des Dames dans le 2ème arrondissement. Joignable 24h/24, elle prend en charge la pose de tuiles, l'isolation sous-toiture, le démoussage et les réparations urgentes après coups de mistral. Les clients apprécient particulièrement la transparence des devis et la pédagogie de l'artisan, qui explique systématiquement les choix techniques. Un véritable artisan plutôt qu'un commercial : le rapport qualité-prix s'inscrit dans la durée, avec des finitions soignées et des matériaux adaptés au climat méditerranéen."
+        },
+        {
+          "name": "AL Couverture",
+          "address": "81 Rte des Trois Lucs à la Valentine, 13012 Marseille, France",
+          "phone": "+33 7 80 00 70 27",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 150,
+          "place_id": "ChIJL25yCu2_yRIRkFevpvaqMjM",
+          "description": "Située dans le quartier de la Valentine (13012), AL Couverture est un acteur reconnu de la toiture sur tout Marseille et ses environs. Disponible 24h/24, l'équipe propose un service complet : réfection de toiture, diagnostic, recherche de fuite, remplacement de tuiles et entretien préventif. Avec 150 avis et une note parfaite, l'entreprise inspire confiance par sa réactivité, son sérieux et la propreté de ses chantiers. AL Couverture excelle particulièrement dans le diagnostic des fuites complexes que d'autres prestataires ne parviennent pas à identifier, une vraie valeur ajoutée sur des toits provençaux souvent anciens."
+        },
+        {
+          "name": "Max Toiture",
+          "address": "24 Av. du Prado, 13006 Marseille, France",
+          "phone": null,
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 312,
+          "place_id": "ChIJyfiO7a3AyRIRRfp62th35-c",
+          "description": "Avec plus de 300 avis clients, Max Toiture est l'une des références les plus établies du paysage marseillais de la couverture. Installée Avenue du Prado dans le 6ème arrondissement, l'entreprise intervient du lundi au samedi de 8h à 20h sur l'ensemble de la cité phocéenne. Elle traite tous types de travaux : rénovation, réparation, étanchéité et entretien de toiture. La forte volumétrie d'avis positifs témoigne d'une activité soutenue et d'une équipe rodée à gérer aussi bien les petits chantiers que les rénovations d'ampleur sur des bâtiments du centre-ville comme des résidences en périphérie."
+        },
+        {
+          "name": "Couvreur Marseille – ADC Toiture",
+          "address": "34 Rue de la Joliette, 13002 Marseille, France",
+          "phone": "+33 7 45 05 84 82",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 35,
+          "place_id": "ChIJ4fSbXiAFjQwRFi8ew7MaNH4",
+          "description": "ADC Toiture est implantée Rue de la Joliette, à deux pas du port, et intervient sur l'ensemble de Marseille du lundi au samedi midi. L'entreprise mise sur un service propre, rapide et bien organisé, avec une équipe ponctuelle et à l'écoute. Elle prend en charge la rénovation, la pose de tuiles, l'étanchéité et la mise aux normes des toitures anciennes du centre marseillais. Les finitions et le respect des règles de l'art sont régulièrement salués par les clients. Une option fiable pour les habitants des 1er, 2ème et 3ème arrondissements à la recherche d'un couvreur de proximité."
+        },
+        {
+          "name": "Cottin Couverture",
+          "address": "474 Av. de Montolivet, 13012 Marseille, France",
+          "phone": "+33 7 56 93 28 55",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 127,
+          "place_id": "ChIJS5Q1SXhnFCkRnQFJLooQeyI",
+          "description": "Cottin Couverture est une entreprise familiale du 12ème arrondissement qui combine couverture, zinguerie et entrepreneuriat général. Active 24h/24, elle se distingue par une approche très personnalisée : disponibilité, conseils techniques, bonne humeur sur les chantiers. Les prestations couvrent la rénovation complète, la réparation après intempéries, la pose de toitures neuves et le diagnostic de fuites. M. Cottin et son équipe savent identifier les sources de problèmes que d'autres couvreurs n'ont pas su détecter. Un artisan engagé, à recommander pour les propriétaires en quête d'un partenaire de confiance sur le long terme."
+        },
+        {
+          "name": "Couvreur Marseille – Nicolas Toiture SO",
+          "address": "96 Rue Paradis, 13006 Marseille, France",
+          "phone": "+33 7 65 15 77 77",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 81,
+          "place_id": "ChIJE9_HR3B55kcRet1fL_yjdHU",
+          "description": "Installée Rue Paradis dans le 6ème arrondissement, Nicolas Toiture SO couvre toutes les Bouches-du-Rhône avec une amplitude horaire quasi continue, week-ends inclus. L'entreprise s'est forgé une expertise solide sur le nettoyage et l'hydrofugation des toitures provençales souvent noircies par la mousse. Elle propose également la réfection complète, la réparation d'urgence après coups de mistral, et un suivi photo avant/après très apprécié. Le travail propre, les explications claires et la transparence sur les coûts en font un choix sûr pour entretenir ou rénover sa toiture à Marseille et dans sa périphérie."
+        },
+        {
+          "name": "DEB Rénovation",
+          "address": "81 Av. des Trois Lucs porte 2, 13012 Marseille, France",
+          "phone": "+33 6 73 29 61 64",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 48,
+          "place_id": "ChIJyb7ZeRm_yRIR3RpkZxBk4tw",
+          "description": "DEB Rénovation, dirigée par M. Debessel, intervient sur Marseille et l'étang de Berre (Marignane) avec une approche raisonnée : plutôt que de proposer systématiquement le remplacement complet, l'entreprise privilégie quand c'est possible le traitement et la rénovation. Disponible 24h/24, elle prend en charge la pose de Velux, le remplacement de tuiles, la charpente et la réfection globale. L'artisan accompagne ses clients étape par étape, avec des explications avant les travaux et des points d'avancement quotidiens. Une approche transparente et économe, à l'opposé des pratiques commerciales agressives du secteur."
+        },
+        {
+          "name": "Lamberger Rénovation – Couvreur Marseille",
+          "address": "77 Av. de Saint-Antoine, 13015 Marseille, France",
+          "phone": "+33 6 66 26 53 68",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 82,
+          "place_id": "ChIJEU_T3IjqyRIRaMOgm5EANYw",
+          "description": "Implantée à Saint-Antoine dans le 15ème arrondissement, Lamberger Rénovation propose un panel complet de prestations : nettoyage de toiture, remplacement, ventilation de combles et interventions d'urgence en cas de fuite ou d'inondation. Ouverte tous les jours avec une large amplitude horaire (6h-21h), l'entreprise intervient rapidement en cas d'imprévu météo. M. Lamberger est apprécié pour sa gentillesse, sa réactivité et sa capacité à diagnostiquer rapidement les problèmes d'étanchéité. Un bon compromis pour les propriétaires du nord marseillais cherchant un artisan polyvalent et disponible."
+        }
+      ],
+      "note": "Seulement 8 résultats remontés par la recherche Places pour Marseille. Relance possible avec requêtes complémentaires ('couvreur 13', 'toiture Marseille') pour compléter les 10."
+    },
+    {
+      "city": "Lyon",
+      "department": "69",
+      "slug": "lyon",
+      "url": "https://lyon.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Domaine Toiture",
+          "address": "65 Rue Victor Hugo, 69002 Lyon, France",
+          "phone": "+33 4 81 91 37 37",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 86,
+          "place_id": "ChIJF8HAcivr9EcREcAD-wb7usU",
+          "description": "Active depuis 1983, Domaine Toiture est une entreprise familiale lyonnaise installée Rue Victor Hugo (69002). Le savoir-faire transmis sur plus de quatre décennies se traduit par une grande maîtrise technique sur tous les types de toits lyonnais, des immeubles haussmanniens du Presqu'île aux maisons des pentes de la Croix-Rousse. Disponible 24h/24, l'équipe est saluée pour sa réactivité (capable de reporter d'autres chantiers en cas d'urgence client), son professionnalisme et la qualité d'exécution. Un acteur historique du métier qui combine héritage artisanal et standards modernes de service client."
+        },
+        {
+          "name": "Les Toits Lyonnais Père & Fils",
+          "address": "131 Rue de Créqui, 69006 Lyon, France",
+          "phone": "+33 4 72 75 60 72",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 191,
+          "place_id": "ChIJyzvEM_Tq9EcRHX19CsnJr-c",
+          "description": "Les Toits Lyonnais Père & Fils est une entreprise du 6ème arrondissement de Lyon qui mise sur la transmission familiale et la disponibilité 24h/24. Avec près de 200 avis collectés, l'équipe intervient sur l'ensemble de l'agglomération lyonnaise pour la réfection complète, la réparation et la pose de rives. Les retours soulignent un travail bien fait à des prix accessibles et une équipe respectueuse. Un partenaire à considérer pour les chantiers où le budget compte, à condition de bien cadrer le devis initial pour éviter toute zone d'ombre sur les prestations exactes prévues."
+        },
+        {
+          "name": "Couvreur Matray (depuis 1993)",
+          "address": "33 Quai Arloing, 69009 Lyon, France",
+          "phone": "+33 4 28 29 88 39",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 87,
+          "place_id": "ChIJu8MPHvrB9EcRietGDwje564",
+          "description": "Implantée Quai Arloing dans le 9ème arrondissement et active depuis 1993, Matray Couvreur est spécialisée dans la rénovation patrimoniale et l'isolation thermique de toitures. L'entreprise gère aussi bien les petites interventions que les chantiers complexes sur 300 m² avec architecture à préserver. Disponible 24h/24, elle se distingue par une planification rigoureuse, des devis honnêtes et une vraie maîtrise des gains thermiques (un client mentionne un passage de 16 à 23°C dans ses combles après isolation). Un choix pertinent pour les rénovations énergétiques sérieuses dans le Lyon nord et ouest."
+        },
+        {
+          "name": "Lugdunum Couvreur",
+          "address": "254 Rue Vendôme, 69003 Lyon, France",
+          "phone": "+33 7 56 88 02 44",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 62,
+          "place_id": "ChIJ_1Ghrfzq9EcRphQvb3Pqhs8",
+          "description": "Lugdunum Couvreur, basée Rue Vendôme dans le 3ème, propose un service de couverture haut de gamme sur tout Lyon, disponible 24h/24. L'entreprise se distingue par une exigence de transparence : devis détaillés, communication claire à chaque étape et chantiers livrés impeccables en fin de journée. Les prestations couvrent la pose neuve, la rénovation, le démoussage et le nettoyage de façade associé. Les clients soulignent la qualité des finitions et un sens du service rare dans le secteur. Une note parfaite sur plus de 60 avis qui témoigne d'un positionnement assumé sur la qualité plutôt que sur le volume."
+        },
+        {
+          "name": "Artisan Couvreur Mr Flores Jean",
+          "address": "33 Rue de la République, 69002 Lyon, France",
+          "phone": "+33 7 62 81 97 37",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 70,
+          "place_id": "ChIJuU-M9Wbr9EcRd4cGN3q6FiA",
+          "description": "M. Flores Jean est un artisan couvreur indépendant installé Rue de la République, en plein cœur du Presqu'île. Disponible 7 jours sur 7 de 7h15 à 22h, il prend en charge la rénovation de toiture, la pose et le nettoyage de gouttières, ainsi que la peinture associée. Très apprécié pour son sens du conseil, sa réactivité et la propreté de ses interventions, il opère souvent sur recommandation de voisinage. Ses clients soulignent un excellent rapport qualité-prix et une communication fluide tout au long du chantier. Un profil artisan pur, taillé pour les particuliers cherchant un interlocuteur unique et investi."
+        },
+        {
+          "name": "SAS Entreprises Bolley",
+          "address": "4 Rue de la République, 69001 Lyon, France",
+          "phone": "+33 7 50 31 57 35",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 79,
+          "place_id": "ChIJS2v5qSXr9EcRCAQCPn4M7cM",
+          "description": "SAS Entreprises Bolley est une société du 1er arrondissement de Lyon qui intervient sur l'ensemble de la métropole pour les travaux de couverture et la pose de Velux. Disponible 24h/24, elle se distingue par un esprit d'équipe sympathique et un vrai professionnalisme, salués dans la plupart des avis clients. Les chantiers sont menés dans les délais, avec des finitions soignées et un devis tenu. Bolley s'adapte aussi bien aux particuliers qu'aux professionnels, avec une approche conviviale qui rend les échanges fluides. Une bonne option pour les propriétaires lyonnais cherchant un prestataire structuré mais à taille humaine."
+        },
+        {
+          "name": "GK Toiture",
+          "address": "63 Rue André Bollier, 69007 Lyon, France",
+          "phone": "+33 6 44 22 18 20",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 37,
+          "place_id": "ChIJYSA2ILyahEoRw0DFtM59dtE",
+          "description": "GK Toiture intervient depuis le 7ème arrondissement sur l'ensemble de l'agglomération lyonnaise, 6 jours sur 7 et 24h/24 en semaine. L'entreprise se positionne sur les urgences (fuites après orages, tuiles arrachées) avec une réactivité saluée : interventions le jour même, devis respectés et chantiers propres en fin de journée. Elle gère également la rénovation couplée à l'isolation thermique. Avec une note parfaite sur ses avis, GK Toiture s'affirme comme un acteur fiable pour les sinistres urgents comme pour les projets planifiés. Une équipe qui maîtrise son sujet, du diagnostic à la finition."
+        },
+        {
+          "name": "Protec Plus Habitat",
+          "address": "203 Rue Joliot Curie, 69005 Lyon, France",
+          "phone": "+33 6 02 47 03 49",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 85,
+          "place_id": "ChIJve-IVrUb1YcR_ZD8o67X9YA",
+          "description": "Protec Plus Habitat, dirigée par M. Coulogne, est installée dans le 5ème arrondissement de Lyon et propose un service complet couverture et peinture. Disponible 24h/24, l'entreprise se distingue par sa capacité à identifier les fuites tenaces que d'autres prestataires n'ont pas su résoudre. Elle pose également des fenêtres de toit sur ardoise, intervient sur les rives, soffites et habillages. Les retours clients sont unanimes sur la disponibilité, la qualité du conseil et le respect des budgets. Une équipe à recommander pour les rénovations exigeantes sur des bâtiments anciens ou aux configurations complexes."
+        },
+        {
+          "name": "ABC Couverture",
+          "address": "20 Bd Eugène Deruelle, 69003 Lyon, France",
+          "phone": "+33 6 34 11 08 25",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 35,
+          "place_id": "ChIJLTekzCXr9EcRLsnEjkFXkho",
+          "description": "ABC Couverture est une entreprise lyonnaise du 3ème arrondissement qui propose un service réactif et abordable, avec une disponibilité 24h/24. Elle prend en charge le remplacement de gouttières (PVC ou zinc), la rénovation de toiture, la pose de tuiles et les réparations d'urgence. Les clients apprécient la rapidité des devis, l'efficacité des équipes sur le terrain et la qualité des finitions. ABC Couverture sait aussi gérer les sinistres d'assurance (grêle, tempêtes) avec une approche méthodique. Une option à étudier pour les propriétaires du centre lyonnais cherchant un bon équilibre entre prix, réactivité et qualité."
+        },
+        {
+          "name": "MDS Couvreur Zingueur Tassin La Demi-Lune",
+          "address": "5 Rue de la Liberté, 69160 Tassin-la-Demi-Lune, France",
+          "phone": "+33 4 28 29 11 71",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 12,
+          "place_id": "ChIJv2mPvU3r9EcRy4TfygAtU1o",
+          "description": "MDS Couvreur Zingueur est implantée à Tassin-la-Demi-Lune, sur les hauteurs ouest de l'agglomération lyonnaise. Dirigée par M. De San, elle intervient 6 jours sur 7 et 24h/24 en semaine pour la pose de gouttières, le nettoyage et l'hydrofugation de toitures, la rénovation complète et l'isolation. L'artisan se distingue par une approche pédagogique : il propose des solutions économiques (traitement plutôt que remplacement) quand cela est possible, et utilise des isolants minces multicouches efficaces. Un choix pertinent pour les habitants de l'ouest lyonnais à la recherche d'un artisan honnête et techniquement pointu."
+        }
+      ]
+    },
+    {
+      "city": "Toulouse",
+      "department": "31",
+      "slug": "toulouse",
+      "url": "https://toulouse.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "AC Couvreur Toulouse",
+          "address": "8 Rue Charles de Rémusat, 31000 Toulouse, France",
+          "phone": "+33 5 32 92 04 76",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 106,
+          "place_id": "ChIJjWtnezi9rhIRshi79M4y_eM",
+          "description": "AC Couvreur Toulouse est implantée en plein centre, Rue Charles de Rémusat, et intervient sur toute la métropole toulousaine 6 jours sur 7, 24h/24. L'entreprise se spécialise dans l'isolation de toiture, la réparation post-tempête et l'entretien des gouttières. Les retours clients soulignent une grande rapidité d'intervention, des chantiers d'une propreté irréprochable et une équipe pédagogue. Avec plus de 100 avis et une note quasi parfaite, AC Couvreur s'impose comme une référence pour les particuliers de la Ville rose, particulièrement après les épisodes de grêle ou de vent violent fréquents dans la région."
+        },
+        {
+          "name": "Renov Toitures",
+          "address": "203 Av. des États-Unis, 31200 Toulouse, France",
+          "phone": "+33 6 50 18 98 16",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 189,
+          "place_id": "ChIJj5CscrmkrhIRA8R39xQkjNM",
+          "description": "Renov Toitures est une entreprise toulousaine très active avec près de 200 avis collectés, basée Avenue des États-Unis dans le 31200. Ouverte du lundi au dimanche en horaires étendus, elle prend en charge la rénovation complète, le remplacement de tuiles, le renforcement de toiture et les diagnostics. Les chantiers sont réalisés dans les délais annoncés, avec une équipe professionnelle et un suivi de devis rigoureux. L'entreprise a su se forger une vraie notoriété locale, notamment auprès des propriétaires de maisons individuelles cherchant un prestataire structuré pour des chantiers de moyenne et grande ampleur."
+        },
+        {
+          "name": "André Couverture",
+          "address": "4 Imp. du Général Antoine Bethouart, 31200 Toulouse, France",
+          "phone": "+33 6 46 57 71 16",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 96,
+          "place_id": "ChIJs684C9OjrhIR3prsmF6fxAY",
+          "description": "André Couverture est un artisan toulousain ancré dans le 31200, disponible 24h/24 et 7 jours sur 7 pour les urgences de toiture. Avec une note parfaite sur près de 100 avis, l'entreprise se distingue par sa rapidité (intervention possible le jour même en cas de fuite) et son professionnalisme. Les délais sont tenus, les prix raisonnables et les finitions impeccables. André Couverture privilégie le contact direct et une relation client de proximité, sans intermédiaire commercial. Un artisan à recommander pour les propriétaires toulousains cherchant un interlocuteur fiable pour leurs petits comme leurs grands travaux."
+        },
+        {
+          "name": "Louis Roof",
+          "address": "131 Chem. des Étroits, 31400 Toulouse, France",
+          "phone": "+33 6 99 15 37 07",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 164,
+          "place_id": "ChIJTbzJHLu7rhIR-jlhSogNouM",
+          "description": "Louis Roof est une entreprise toulousaine du 31400 qui intervient sur toute l'agglomération, y compris Blagnac et la périphérie. Disponible 24h/24, elle traite aussi bien les rénovations complètes que les urgences post-orage, en passant par la zinguerie et la gouttière. Les clients soulignent un travail discret et bien organisé, avec une évaluation préalable approfondie avant chaque devis. Louis Roof excelle particulièrement sur les chantiers complexes : chéneaux, raccordements de cheminée, traitement des points de fuite récurrents. Une option solide pour les propriétaires toulousains cherchant un prestataire complet et expérimenté."
+        },
+        {
+          "name": "WB Couvreur",
+          "address": "3 Rue Paul Lambert, 31100 Toulouse, France",
+          "phone": "+33 7 67 12 46 77",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 97,
+          "place_id": "ChIJ55EyE7q7rhIRNjK7jEeQcJI",
+          "description": "WB Couvreur, dirigée par M. Beautour, combine compétences de couvreur, peintre et charpentier sur Toulouse et son agglomération. Disponible 24h/24, l'entreprise propose le démoussage complet, la rénovation de charpente, la pose de tuiles et l'entretien préventif. M. Beautour est apprécié pour son sens du détail, sa pédagogie et sa minutie : il prend le temps d'expliquer chaque étape au client. La double casquette charpente/couverture est un vrai plus pour les chantiers de rénovation lourde nécessitant une intervention coordonnée sur la structure et le revêtement de toit."
+        },
+        {
+          "name": "Artisan Couvreur Toulouse",
+          "address": "44 Chem. des Izards, 31200 Toulouse, France",
+          "phone": "+33 7 83 97 80 17",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 95,
+          "place_id": "ChIJ__9baFijrhIRe2hTYFLtqMs",
+          "description": "L'entreprise Artisan Couvreur Toulouse, dirigée par M. Keller, intervient sur la métropole toulousaine 6 jours sur 7 de 8h à 21h. Elle couvre l'intégralité du périmètre métier : urgence fuite, remplacement complet, entretien préventif et conseils d'expert. Les retours clients soulignent une excellente communication tout au long du projet, une équipe travailleuse et respectueuse des lieux, et des devis remis très rapidement. Avec près de 100 avis et une note quasi parfaite, l'entreprise s'adresse aussi bien aux particuliers locaux qu'aux propriétaires gérant leur bien à distance grâce à un suivi photo régulier."
+        },
+        {
+          "name": "Couvreur 31 Toulouse – Toiture, Charpente & Zinguerie",
+          "address": "10 All. Jean Jaurès, 31000 Toulouse, France",
+          "phone": "+33 5 81 91 90 67",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 44,
+          "place_id": "ChIJIRySZxy9rhIROA6sUhrc6Cc",
+          "description": "Couvreur 31 Toulouse est installée Allée Jean Jaurès, en plein centre-ville, et se spécialise dans les toitures occitanes avec leurs spécificités régionales (tuiles canal, raccords de cheminée typiques). Disponible 24h/24 dès le mardi, l'entreprise gère les urgences fuites post-orage, la rénovation thermique complète et l'entretien périodique. Les clients soulignent une expertise pointue sur les diagnostics : les sources de fuite sont identifiées en quelques minutes, ce qui n'est pas toujours le cas chez les concurrents. Un bon choix pour les propriétaires de maisons traditionnelles toulousaines (Tournefeuille, Blagnac, Colomiers)."
+        },
+        {
+          "name": "Dallau Couverture",
+          "address": "67 Av. Jules Julien, 31400 Toulouse, France",
+          "phone": "+33 5 62 74 83 10",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 222,
+          "place_id": "ChIJ_aQcLXK8rhIRkRZnSVJ_KdE",
+          "description": "Avec près de 15 ans d'expérience et plus de 220 avis, Dallau Couverture est l'une des entreprises les plus établies de Toulouse, basée Avenue Jules Julien dans le 31400. Disponible 24h/24, elle se distingue par une politique commerciale sans acompte : le paiement intervient à la fin du chantier, ce qui en dit long sur la confiance accordée à son travail. Les prestations incluent la pose de film de protection, le remplacement complet de tuiles, l'installation de toits-terrasses étanches et l'intervention d'urgence. Un acteur historique du paysage toulousain, à recommander pour les chantiers d'envergure."
+        },
+        {
+          "name": "MJB Toiture",
+          "address": "5 Imp. Colombette, 31000 Toulouse, France",
+          "phone": "+33 9 67 50 12 00",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 63,
+          "place_id": "ChIJzVhG8iSdbgIR7_fB_d2i5WE",
+          "description": "MJB Toiture, dirigée par Stéphane, est implantée Impasse Colombette en plein centre de Toulouse. Disponible 24h/24, l'entreprise intervient sur la métropole et les communes proches (Labège notamment) pour la réparation d'urgence, l'étanchéité et la rénovation. Elle est particulièrement appréciée pour son travail d'étanchéification durable (clients sans aucune fuite après intervention) et sa communication claire et rassurante en cas de sinistre. Les tarifs restent compétitifs sur le marché toulousain. Une option à étudier pour les fuites complexes nécessitant une vraie expertise en imperméabilisation de toiture."
+        },
+        {
+          "name": "Couvreur Toulouse – BM Toiture",
+          "address": "6 Rue Maurice Hurel, 31500 Toulouse, France",
+          "phone": "+33 5 33 06 46 83",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 81,
+          "place_id": "ChIJkZVrzqW9rhIRyAEbUQsSSfs",
+          "description": "BM Toiture, dirigée par M. Beautour, intervient sur Toulouse 6 jours sur 7 et 24h/24 depuis le 31500. L'entreprise allie couverture et compétences de charpentier, ce qui permet une approche complète des projets de rénovation. Les clients soulignent la réactivité, le bon conseil et la qualité d'exécution, avec des devis honnêtement revus à la baisse quand certaines tâches s'avèrent inutiles – une pratique rare et appréciée. Travail propre, respect des délais et finitions méticuleuses. Un artisan à recommander pour les propriétaires toulousains cherchant un partenaire de confiance pour leurs projets de couverture."
+        }
+      ]
+    },
+    {
+      "city": "Nice",
+      "department": "06",
+      "slug": "nice",
+      "url": "https://nice.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "NBL Renovation – Couvreur Alpes-Maritimes 06",
+          "address": "21 Av. Thiers, 06000 Nice, France",
+          "phone": "+33 7 56 87 26 49",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 293,
+          "place_id": "ChIJOfa6eI_RzRIRaeVPX0Q_BFE",
+          "description": "NBL Rénovation est l'un des couvreurs les plus plébiscités de Nice avec près de 300 avis et une note parfaite. Implantée Avenue Thiers, en plein centre-ville, l'entreprise rayonne sur l'ensemble des Alpes-Maritimes et intervient 7 jours sur 7 de 8h à 20h. Elle prend en charge tous les travaux de toiture : rénovation, étanchéité, réparation et nettoyage de toitures provençales. La forte volumétrie d'avis témoigne d'une activité soutenue, d'une équipe rodée et d'une vraie capacité à enchaîner les chantiers tout en maintenant un haut niveau de qualité. Un choix très solide sur le bassin niçois."
+        },
+        {
+          "name": "Couvreur Nice – IG Couvreur Charpentier",
+          "address": "28 Chem. de Terron, 06200 Nice, France",
+          "phone": "+33 4 84 51 28 41",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 315,
+          "place_id": "ChIJF1m6SbPRzRIR-NPCI80vONA",
+          "description": "Avec plus de 315 avis 5/5, IG Couvreur Charpentier est probablement l'entreprise la plus établie sur Nice en matière de toiture et charpente. Située Chemin de Terron dans le 06200, elle intervient 24h/24, 7 jours sur 7 sur toute la Côte d'Azur. La double compétence couverture et charpente en fait un interlocuteur unique idéal pour les rénovations complètes nécessitant des interventions structurelles. L'entreprise traite aussi les urgences, la pose de Velux, l'isolation et l'étanchéité. Un acteur incontournable pour les propriétaires niçois qui veulent un prestataire reconnu et techniquement complet."
+        },
+        {
+          "name": "Nice Toiture",
+          "address": "Av. Jean Médecin, 06000 Nice, France",
+          "phone": "+33 4 23 46 01 14",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 19,
+          "place_id": "ChIJv_FtXQzbzRIRKKshW7uHNbc",
+          "description": "Nice Toiture est implantée sur la prestigieuse Avenue Jean Médecin, artère principale du centre-ville niçois. Disponible 7 jours sur 7 de 7h à 22h, l'entreprise propose des services de couverture, de réparation et d'installation neuve sur tout Nice et son arrière-pays. Les retours clients soulignent l'efficacité, le respect des plannings et une qualité d'exécution remarquable. Avec une note parfaite et un emplacement central, Nice Toiture mise sur la proximité et la disponibilité maximale pour servir une clientèle exigeante de la Côte d'Azur. Un bon choix pour les propriétaires d'appartements en immeuble du centre."
+        },
+        {
+          "name": "SARL Bel'Toiture",
+          "address": "768 Bd du Mercantour, 06200 Nice, France",
+          "phone": "+33 6 09 60 08 13",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 96,
+          "place_id": "ChIJgTsWig_QzRIRv-YmXtiDraw",
+          "description": "SARL Bel'Toiture, dirigée par Gérald Eucat, est implantée Boulevard du Mercantour dans le 06200. L'entreprise propose un éventail technique très complet : charpente, couverture, zinguerie, pose de Velux, isolation, étanchéité toit-terrasse, recherche de fuites et dépannage. Active du lundi au samedi de 8h à 18h, elle se distingue par sa rigueur d'ingénierie (calcul de charge avant pose, tests étanchéité au jet haute pression). Les chantiers complexes (Velux 1,8 x 1,4 m) sont gérés en une journée. Un profil technique haut de gamme à recommander pour les projets exigeants ou les configurations atypiques."
+        },
+        {
+          "name": "Créa'Toitures",
+          "address": "86 Av. Cyrnos, 06100 Nice, France",
+          "phone": "+33 4 87 79 05 19",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 87,
+          "place_id": "ChIJ_ffnMLvRzRIR1ODQdYcPIak",
+          "description": "Créa'Toitures, basée Avenue Cyrnos dans le 06100, intervient sur Nice et son agglomération en horaires de bureau (lundi-vendredi 8h-19h). Dirigée par Fabien, l'entreprise s'est forgé une vraie réputation sur les chantiers techniquement complexes : toitures à plusieurs pans, zingueries sur mesure, ravalement complet avec remplacement de chevrons. Les clients soulignent un travail honnête, des prix raisonnables et un sens du conseil orienté nécessité (l'artisan ne pousse pas aux travaux inutiles). Un excellent choix pour les rénovations approfondies de toits anciens dans le Nice traditionnel."
+        },
+        {
+          "name": "Couvreur Niçois Expert Toiture 06",
+          "address": "35 Rue de Paris, 06000 Nice, France",
+          "phone": "+33 4 22 13 37 29",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 7,
+          "place_id": "ChIJU3ABcCHbzRIRpuquZiPgE5A",
+          "description": "Couvreur Niçois Expert Toiture 06 est une entreprise du centre-ville niçois, Rue de Paris, qui propose un service 24h/24 en semaine et le dimanche en journée. Encore jeune en termes de volume d'avis mais dotée d'une note parfaite, l'entreprise se positionne sur l'ensemble des prestations couverture : pose, réparation, étanchéité, démoussage. Le profil d'activité 24h/24 indique une orientation forte sur les urgences. À considérer notamment pour les propriétaires ayant besoin d'une intervention rapide en cas de sinistre nocturne ou de week-end, situation fréquente en zone côtière exposée aux intempéries."
+        },
+        {
+          "name": "Couvreur Nice",
+          "address": "245 Rte de Bellet, 06200 Nice, France",
+          "phone": "+33 7 57 82 72 37",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 47,
+          "place_id": "ChIJbcKeRi3QzRIRzk-WHd08_iM",
+          "description": "Située Route de Bellet sur les hauteurs niçoises, cette entreprise opère 24h/24 et 7 jours sur 7 sur l'ensemble des Alpes-Maritimes. Avec une note parfaite sur ses 47 avis, elle a su construire une solide réputation locale. L'équipe prend en charge la rénovation complète, la réparation d'urgence et l'entretien préventif des toitures provençales. Les clients soulignent le sérieux de l'entreprise et la qualité des artisans sur le terrain. Une option à étudier en particulier pour les propriétaires des collines niçoises (Bellet, Saint-Roman, Saint-Pierre) à la recherche d'un couvreur connaissant bien leur géographie."
+        },
+        {
+          "name": "Couvreur Nice Toiture",
+          "address": "8 Rue Chauvain, 06000 Nice, France",
+          "phone": "+33 4 84 88 51 82",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 25,
+          "place_id": "ChIJ_e-FRrHbzRIRJKTT4uHaVq8",
+          "description": "Couvreur Nice Toiture, implantée Rue Chauvain en plein centre, propose un service personnalisé avec un vrai accompagnement client. L'entreprise est ouverte du lundi au samedi de 8h à 20h sur Nice et ses environs. Elle se distingue par une communication transparente : envoi de photos et vidéos pendant les chantiers pour les clients à distance, livraisons souvent en avance sur les délais annoncés. Les prestations incluent la peinture de toiture, le nettoyage, l'étanchéité et l'entretien annuel. Un excellent choix pour les propriétaires non-résidents (résidences secondaires, locations) qui veulent suivre leur chantier à distance."
+        },
+        {
+          "name": "Renov Pro Toiture Nice (Couvreur Chris)",
+          "address": "57 Av. George V, 06000 Nice, France",
+          "phone": "+33 4 22 13 37 66",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 4,
+          "place_id": "ChIJf-WfjRTbzRIR6WiZBy0bGSc",
+          "description": "Renov Pro Toiture est l'entreprise du couvreur Chris, basée Avenue George V dans le 06000. Disponible 24h/24 sur l'ensemble de Nice et sa périphérie, elle s'adresse notamment aux copropriétés avec une gestion administrative rigoureuse (transmission des documents en bonne et due forme aux syndics, sans relance). Les prestations couvrent la réfection de toiture, les interventions sur verre flexible et la rénovation complète. Encore peu d'avis collectés mais une note parfaite et des retours élogieux sur la ponctualité et la propreté. Un profil intéressant pour les biens en copropriété nécessitant une coordination syndicale."
+        },
+        {
+          "name": "Alliance Couvreur Nice",
+          "address": "9 Av. Cagnoli, 06100 Nice, France",
+          "phone": "+33 6 52 98 87 67",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 3,
+          "place_id": "ChIJ1y1Fqt3PzRIR8KEi2OIKywk",
+          "description": "Alliance Couvreur Nice est une jeune entreprise basée Avenue Cagnoli dans le 06100, disponible 24h/24 et 7 jours sur 7. Bien qu'elle ait encore peu d'avis publics, sa note parfaite et les retours qualitatifs sur les premiers chantiers (équipe professionnelle, travail soigné) en font un acteur prometteur du paysage niçois. L'entreprise prend en charge l'ensemble des travaux de couverture sur Nice et la Côte d'Azur. À considérer pour les propriétaires niçois ouverts à donner sa chance à un prestataire émergent, avec l'avantage probable d'une plus grande disponibilité et d'une réactivité accrue à ce stade de développement."
+        }
+      ]
+    },
+    {
+      "city": "Nantes",
+      "department": "44",
+      "slug": "nantes",
+      "url": "https://nantes.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Pro-Tech Couverture - Couvreur Zingueur Nantes",
+          "address": "12 Av. de la Grive, 44300 Nantes, France",
+          "phone": "+33 7 68 58 49 90",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 215,
+          "place_id": "ChIJbZ5MWKvuBiURWMS74O82QIQ",
+          "description": "Pro-Tech Couverture est l'un des leaders nantais de la couverture-zinguerie avec plus de 215 avis et une note parfaite. Implantée Avenue de la Grive dans le 44300, l'entreprise rayonne sur toute la métropole nantaise et reste joignable 24h/24 et 7 jours sur 7. Elle excelle particulièrement dans le démoussage de toitures, le traitement hydrofuge et la rénovation complète. Les clients louent la pédagogie de l'équipe, qui explique chaque étape, ainsi que la propreté irréprochable des chantiers en fin de journée. Un acteur de poids du marché local, à privilégier pour les chantiers d'envergure ou les rénovations exigeantes."
+        },
+        {
+          "name": "AJC Couverture 44 Nantes",
+          "address": "144 Rue Paul Bellamy CS-12417, 44000 Nantes, France",
+          "phone": "+33 2 52 56 28 66",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 96,
+          "place_id": "ChIJC4QDaifsBUgRJtRqtZmLkgE",
+          "description": "AJC Couverture 44 est installée Rue Paul Bellamy en plein cœur de Nantes, et opère 7 jours sur 7 de 7h à 22h sur toute l'agglomération. L'entreprise prend en charge l'ensemble des prestations couverture-zinguerie, du diagnostic initial à la réparation complète, en passant par l'entretien préventif. Les clients soulignent la rapidité d'intervention, la politesse des équipes et la qualité d'exécution des réparations. Avec près d'une centaine d'avis et une excellente note, AJC s'est imposée comme un acteur fiable du centre nantais, particulièrement réactif sur les petits chantiers urgents comme les remises en état après tempêtes."
+        },
+        {
+          "name": "Renov toiture, couvreur Nantes",
+          "address": "57 Rue Maréchal Joffre Bureau 3, 44000 Nantes, France",
+          "phone": "+33 2 52 56 26 00",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 118,
+          "place_id": "ChIJvaB6gRfvBUgRaspAv-9WTf0",
+          "description": "Renov Toiture est une entreprise nantaise du centre-ville (Rue Maréchal Joffre, 44000) qui propose un service quasi continu, de 6h à 23h30 du lundi au samedi et le dimanche en journée. L'entreprise s'est forgé une note parfaite sur 118 avis grâce à un travail soigné, une communication claire et un sens du détail rare dans la profession. Elle prend en charge l'inspection complète, la pose de tuiles neuves, le diagnostic préventif et les réparations ponctuelles. Une équipe technique rigoureuse, à recommander pour les propriétaires nantais cherchant un prestataire à la fois professionnel et accessible côté tarif."
+        },
+        {
+          "name": "EC Couverture couvreur Nantes",
+          "address": "6 Rue René Viviani, 44200 Nantes, France",
+          "phone": "+33 2 36 80 10 90",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 195,
+          "place_id": "ChIJUbi6viHBBUgRVPKpt0iq6Ps",
+          "description": "EC Couverture, basée Rue René Viviani dans le 44200, fait partie des références les plus établies du paysage nantais avec près de 200 avis. Disponible 7 jours sur 7 de 6h à 21h, l'entreprise se distingue par sa pédagogie : elle explique en détail aux clients les choix techniques, les matériaux possibles et les méthodes de pose. Spécialisée notamment dans l'ardoise nantaise et les petites zingueries (faîtages, raccords), elle excelle aussi sur les recherches de fuite. Les tarifs honnêtes et la transparence des devis en font un choix de premier ordre pour les particuliers de Nantes et de la couronne sud."
+        },
+        {
+          "name": "DSC Couverture couvreur Nantes",
+          "address": "144 Rue Paul Bellamy, 44000 Nantes, France",
+          "phone": "+33 6 48 08 83 85",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 39,
+          "place_id": "ChIJI4mJvtKJ5iMR8uN9skT6ZpI",
+          "description": "DSC Couverture est implantée Rue Paul Bellamy dans le 44000 et intervient 24h/24 et 7 jours sur 7 sur Nantes et son agglomération. Spécialisée dans les interventions d'urgence (fuites, gouttières bouchées, toitures abîmées), elle se distingue par sa réactivité immédiate. L'équipe traite également la rénovation complète et l'entretien périodique. Les retours clients soulignent une grande fiabilité, le respect des délais et un travail propre. Un prestataire à appeler en priorité pour les urgences nantaises où la rapidité d'intervention fait toute la différence avant que les dégâts ne s'aggravent."
+        },
+        {
+          "name": "Émile Couverture",
+          "address": "1 Av. des Jades, 44300 Nantes, France",
+          "phone": "+33 6 98 72 74 67",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 158,
+          "place_id": "ChIJCdkpRD_vBUgR2YticwQOZTA",
+          "description": "Émile Couverture intervient depuis le 44300 (Avenue des Jades) sur l'ensemble de l'agglomération nantaise, avec une amplitude horaire généreuse (7h30-20h30 en semaine, plages réduites le dimanche). L'entreprise s'est spécialisée dans la peinture et l'imperméabilisation de toiture : préparation rigoureuse de la surface, application de produits hydrofuges durables, finitions esthétiques sur la façade associée. Avec 158 avis et une excellente note, Émile Couverture s'adresse aux propriétaires soucieux de prolonger la durée de vie de leur toiture par des traitements préventifs adaptés au climat humide breton."
+        },
+        {
+          "name": "Entreprise Robin – Couverture & Peinture à Nantes",
+          "address": "81 Rue du Perray, 44300 Nantes, France",
+          "phone": "+33 6 76 10 23 62",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 139,
+          "place_id": "ChIJyV2n8-75BUgR-P2wDQEFXWs",
+          "description": "L'Entreprise Robin combine couverture et peinture pour offrir un service global aux propriétaires nantais. Basée Rue du Perray dans le 44300, elle est joignable 24h/24 et 7 jours sur 7. Forte de 139 avis et d'une note parfaite, l'équipe est reconnue pour son sérieux, ses interventions soignées et ses devis cohérents avec le travail livré. La double compétence couverture-peinture s'avère précieuse pour les rénovations complètes où l'aspect extérieur compte autant que l'étanchéité. Un interlocuteur unique pratique pour coordonner toiture et façades sans multiplier les artisans sur le même chantier."
+        },
+        {
+          "name": "Lemat Couvreur Nantes",
+          "address": "5 Rue le Notre, 44000 Nantes, France",
+          "phone": "+33 6 30 84 07 96",
+          "website": null,
+          "rating": 4.5,
+          "rating_count": 79,
+          "place_id": "ChIJ04mMIKHuBUgRZAT78ChxdcY",
+          "description": "Lemat Couvreur opère depuis le 44000 (Rue Le Nôtre) sur Nantes et la couronne périphérique, avec des plages horaires très larges 7 jours sur 7. L'artisan se distingue par sa rigueur sur les toitures anciennes : préservation des tuiles d'origine en bon état, remplacement à l'identique des éléments cassés, zinguerie traditionnelle au pli. Les clients apprécient un couvreur qui contrôle, ajuste et laisse le chantier impeccable. Une approche patrimoniale particulièrement adaptée aux maisons nantaises du début du 20ème siècle, avec un vrai respect du caractère architectural d'origine."
+        },
+        {
+          "name": "Compagnons Couvreurs 44",
+          "address": "5 Pl. Jean V, 44000 Nantes, France",
+          "phone": "+33 7 86 23 61 31",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 47,
+          "place_id": "ChIJSxR1ngzvBUgRG1_uFX4m06c",
+          "description": "Les Compagnons Couvreurs 44 sont implantés Place Jean V au centre de Nantes, et proposent devis et déplacement gratuits 24h/24 et 7 jours sur 7. L'entreprise traite la réparation de toiture, le nettoyage de gouttières, la zinguerie sur ardoise (un savoir-faire particulièrement adapté aux toitures nantaises classiques) et les interventions d'urgence sur fuites. Les clients soulignent une intervention rapide, un travail durable et des tarifs raisonnables. Un acteur fiable pour les propriétaires du centre nantais cherchant un artisan local de proximité avec une vraie maîtrise du métier."
+        },
+        {
+          "name": "JCR Couverture",
+          "address": "1 Rue du Guesclin, 44000 Nantes, France",
+          "phone": "+33 6 38 42 93 19",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 77,
+          "place_id": "ChIJH-ETfDbtBUgRpyKsmbE4dpA",
+          "description": "JCR Couverture, dirigée par Dylan, est installée Rue du Guesclin dans le 44000 et opère 6 jours sur 7 de 7h à 20h. L'entreprise mise sur l'expérience artisanale : Lionel, le couvreur attitré sur les chantiers, cumule 26 ans de métier, ce qui se ressent dans la précision des poses de zinc, le remplacement d'ardoises et la pose de Velux. Les clients louent la passion du métier, les devis détaillés et le respect des délais. JCR Couverture s'adresse aussi bien aux particuliers qu'aux gestionnaires d'immeubles du centre nantais cherchant un prestataire techniquement pointu et soigneux."
+        }
+      ]
+    },
+    {
+      "city": "Montpellier",
+      "department": "34",
+      "slug": "montpellier",
+      "url": "https://montpellier.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Couvreur Montpellier - Bocca Couverture",
+          "address": "2 Pl. de la Comédie, 34000 Montpellier, France",
+          "phone": "+33 6 13 05 62 35",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 141,
+          "place_id": "ChIJ1ekRQr1NsRIRNWsrZ1-ecdk",
+          "description": "Bocca Couverture est une entreprise familiale montpelliéraine implantée Place de la Comédie, le cœur emblématique du centre-ville. Joignable 24h/24 du lundi au samedi, elle prend en charge la réfection complète, les sinistres après dégât des eaux et la rénovation des mas et bastides régionaux. La famille Bocca se distingue par un suivi client moderne (notifications SMS à chaque étape) couplé à un savoir-faire traditionnel transmis sur plusieurs générations. Les délais sont systématiquement tenus et les devis respectés. Un acteur incontournable pour les rénovations sérieuses dans l'agglomération montpelliéraine."
+        },
+        {
+          "name": "Couvreur Montpellier - Steve Toiture",
+          "address": "73 All. Kleber, 34000 Montpellier, France",
+          "phone": "+33 7 43 27 02 35",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 167,
+          "place_id": "ChIJGep5R5SvthIR26XaZK6QBtQ",
+          "description": "Steve Toiture est une entreprise montpelliéraine basée Allée Kleber, joignable 24h/24 du mardi au samedi (et jusqu'à 20h le lundi). Avec 167 avis et une note quasi parfaite, elle s'est imposée sur le marché local grâce à une combinaison rare : honnêteté du devis, rapidité d'intervention sur les fuites et qualité des matériaux utilisés. Steve, le dirigeant, est décrit par ses clients comme passionné par son métier, ce qui transparaît dans la qualité des finitions. Un excellent choix pour les propriétaires de Montpellier centre et de l'Écusson cherchant un artisan engagé et techniquement maîtrisé."
+        },
+        {
+          "name": "Area Toiture Couvreur Montpellier",
+          "address": "298 Rue d'Alco, 34080 Montpellier, France",
+          "phone": "+33 7 75 81 11 02",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 260,
+          "place_id": "ChIJObxWuq-vthIRvPZ9YXK7R9I",
+          "description": "Avec plus de 260 avis et une note parfaite, Area Toiture est l'un des couvreurs les plus plébiscités de Montpellier. Implantée Rue d'Alco dans le 34080, l'entreprise opère sur l'ensemble de l'agglomération avec des horaires étendus (7h-19h30 du mardi au samedi). L'équipe gère aussi bien les rénovations complètes que les diagnostics et réparations ciblées. Les clients soulignent une communication exemplaire pendant tout le projet, des équipes respectueuses et organisées, et des finitions de très haut niveau. Un prestataire premium pour les propriétaires montpelliérains exigeants sur la qualité d'exécution et le suivi de chantier."
+        },
+        {
+          "name": "Couvreur Montpellier - Omont Philippe",
+          "address": "22 Rue Paul Martin, 34000 Montpellier, France",
+          "phone": "+33 7 83 77 70 94",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 149,
+          "place_id": "ChIJBVrX1qyzthIRqen9b8Mv-aA",
+          "description": "Philippe Omont est un artisan couvreur indépendant installé Rue Paul Martin dans le 34000, joignable 7 jours sur 7 avec une large amplitude horaire (7h30-20h en semaine). Avec 149 avis, il a su construire une solide réputation locale autour des interventions rapides sur fuites, du remplacement de tuiles cassées et de la rénovation de charpentes. Les retours clients sont quasi unanimes sur l'efficacité et l'honnêteté de ses interventions. Un artisan de proximité fiable pour les propriétaires de Montpellier intra-muros à la recherche d'un prestataire réactif sans intermédiaire commercial."
+        },
+        {
+          "name": "FH Couverture",
+          "address": "15 All. Alexander Fleming, 34090 Montpellier, France",
+          "phone": "+33 7 71 56 86 05",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 63,
+          "place_id": "ChIJo-4D7r0qUWURtuZS6k2C7Ms",
+          "description": "FH Couverture, dirigée par Florient, est implantée Allée Alexander Fleming dans le 34090 et intervient 24h/24 sur Montpellier et les communes périphériques (Juvignac, Frontignan). L'entreprise s'est spécialisée dans la zinguerie de précision : habillages de cheminée, étanchéité de Velux complexes, réparation de fuites tenaces. Les clients louent la rapidité d'intervention, la sympathie de l'équipe et l'expertise technique réelle. FH Couverture s'adresse aussi bien aux particuliers qu'aux restaurateurs et commerces ayant besoin d'interventions discrètes et durables sur leurs locaux professionnels."
+        },
+        {
+          "name": "Couvreur-34 William Couverture",
+          "address": "73 All. Kleber, 34000 Montpellier, France",
+          "phone": "+33 6 16 36 36 09",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 107,
+          "place_id": "ChIJMcM6CYAPsRIRTXNj4gMaXG4",
+          "description": "William Debarre, à la tête de Couvreur-34, propose un service très complet : étanchéité, peinture, ravalement de façades, nettoyage de toitures et façades. L'entreprise est implantée Allée Kleber dans le 34000, avec des horaires étendus (7h30-19h en semaine). Avec 107 avis et une excellente note, William est reconnu pour ses devis détaillés au millimètre, son écoute client et sa capacité à mener des chantiers complexes (noue zinc complète, faîtage refait) malgré les aléas météo. Un profil technique très polyvalent à privilégier pour les rénovations globales toiture + façades sur un même chantier."
+        },
+        {
+          "name": "La Clinique Du Toit",
+          "address": "ZAC Parc 2000, 53 Rue Claude François, 34080 Montpellier, France",
+          "phone": "+33 4 99 51 74 78",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 63,
+          "place_id": "ChIJ0_sYyFOlthIRHC_iR1yw-R8",
+          "description": "La Clinique Du Toit, implantée ZAC Parc 2000 dans le 34080, propose un service structuré en horaires de bureau (mardi-vendredi, 9h-12h et 14h-16h). L'entreprise s'est spécialisée sur les configurations techniques difficiles : maisons Phénix avec fermettes déformées, isolation de toiture, rénovation de combles. Les clients soulignent un professionnalisme rare, une approche pédagogique du dirigeant et une vraie capacité à résoudre des problématiques d'étanchéité que d'autres n'ont pas su traiter. Un cabinet à recommander pour les propriétaires confrontés à des sinistres récurrents ou à des configurations atypiques nécessitant un diagnostic poussé."
+        },
+        {
+          "name": "Couvreur Montpellier Net Habitat Hérault 34",
+          "address": "48 Rue Claude Balbastre, 34070 Montpellier, France",
+          "phone": "+33 7 50 65 76 17",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 54,
+          "place_id": "ChIJ2SrxFoevthIRDxRQiw_4bEs",
+          "description": "Net Habitat, basée Rue Claude Balbastre dans le 34070, intervient 24h/24 et 7 jours sur 7 sur Montpellier, Lattes et l'ensemble de l'Hérault. L'entreprise se distingue par sa rapidité administrative : les devis arrivent souvent le soir même de la visite, et la flexibilité de planification permet de prioriser les urgences. Les prestations couvrent la rénovation, la réparation, le nettoyage et le ravalement de façades. Avec 54 avis et une bonne note, Net Habitat s'adresse aux propriétaires montpelliérains cherchant un acteur réactif capable de mobiliser rapidement une équipe pour les sinistres post-tempête."
+        },
+        {
+          "name": "Kevin Couverture",
+          "address": "395 Rue de la Pépinière, 34000 Montpellier, France",
+          "phone": "+33 6 13 38 39 78",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 69,
+          "place_id": "ChIJI8CnaxWvthIRRqQSFrtWPnM",
+          "description": "Kevin Couverture est implantée Rue de la Pépinière dans le 34000, ouverte 7 jours sur 7 de 8h30 à 19h. Dirigée par Kevin et son associé Germain, l'entreprise se distingue par son sérieux dès la phase de devis : Kevin monte lui-même sur le toit pour évaluer le chantier, même à 10 mètres de hauteur. Une approche rare qui inspire confiance. Les prestations couvrent la rénovation complète, les faîtages, les solins et l'inspection de combles. Le chantier est balayé chaque soir, les délais respectés, les clients ravis. Un excellent choix pour les propriétaires montpelliérains exigeants sur la rigueur d'exécution."
+        },
+        {
+          "name": "Au Fil des Toits - Couvreur Montpellier",
+          "address": "363 Rue du Salaison, 34130 Mauguio, France",
+          "phone": "+33 4 11 95 05 67",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 118,
+          "place_id": "ChIJhd6ZAYWmthIR1wlQdKhNJAI",
+          "description": "Au Fil des Toits est basée à Mauguio (34130) et intervient sur Montpellier et son bassin de vie en horaires de bureau (lundi-vendredi, 8h30-17h30). Avec 118 avis collectés, l'entreprise rassure par sa rigueur de structure : devis clairs, illustrés et détaillés, suivi très professionnel, échafaudages installés correctement. Les prestations couvrent la pose de gouttières neuves, le diagnostic et la réparation de fuites, le remplacement de tuiles. Une option à privilégier pour les propriétaires de l'est montpelliérain (Mauguio, Pérols, Lattes) cherchant un prestataire structuré pour des chantiers planifiés à l'avance."
+        }
+      ]
+    },
+    {
+      "city": "Strasbourg",
+      "department": "67",
+      "slug": "strasbourg",
+      "url": "https://strasbourg.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Diebold Toiture",
+          "address": "22 Rue Lichtenberg, 67100 Strasbourg, France",
+          "phone": "+33 6 41 38 44 28",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 87,
+          "place_id": "ChIJVUn_IrPLlkcRPfPUzPNgdLQ",
+          "description": "Diebold Toiture est implantée Rue Lichtenberg dans le 67100 et intervient sur Strasbourg et l'Eurométropole 6 jours sur 7 de 7h30 à 21h. Spécialisée dans le démoussage manuel de toitures, l'application de produits hydrofuges et la réparation de gouttières, l'entreprise utilise notamment une nacelle pour boucler les chantiers en une seule demi-journée. Avec 87 avis et une excellente note, Diebold se distingue par une communication très réactive (devis et diagnostics rapides), un personnel sympathique et un travail conforme au devis signé. Un acteur fiable pour l'entretien préventif des toitures alsaciennes."
+        },
+        {
+          "name": "Les Couvreurs Alsaciens",
+          "address": "20 Rue de Molsheim, 67000 Strasbourg, France",
+          "phone": "+33 3 67 47 30 82",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 111,
+          "place_id": "ChIJMzQMzcvJlkcRXLwQA3N87co",
+          "description": "Les Couvreurs Alsaciens sont basés Rue de Molsheim dans le 67000, ouverts du lundi au samedi de 8h à 19h. L'entreprise s'est forgé une vraie réputation sur la prise en charge rapide des petites urgences strasbourgeoises : planche à recoller sur une façade à colombages avant que le vent ne l'arrache, tuile déplacée à remettre. Pour ces interventions ponctuelles, peu d'entreprises sont aussi réactives. Les Couvreurs Alsaciens couvrent également les chantiers de rénovation complète avec une équipe à l'écoute, des délais tenus et des finitions soignées. Une option fiable pour les centres anciens d'Alsace."
+        },
+        {
+          "name": "Laurent Toiture",
+          "address": "5 Rue de Dalhain, 67200 Strasbourg, France",
+          "phone": "+33 6 33 02 22 26",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 18,
+          "place_id": "ChIJfwyAECZ8ZywRCsQCjoJ7cW0",
+          "description": "Laurent Toiture, dirigée par M. Roth, est implantée Rue de Dalhain dans le 67200 et opère 24h/24 et 7 jours sur 7. Avec une note parfaite sur ses 18 avis, l'entreprise se distingue par un excellent rapport qualité-prix, des devis tenus à la lettre et une ponctualité saluée par tous les clients. L'artisan est décrit comme sympathique, sérieux et techniquement maîtrisé. Un profil de couvreur artisan classique, à la fois fiable et accessible, à recommander pour les propriétaires de l'ouest de l'Eurométropole strasbourgeoise (Cronenbourg, Hautepierre, Koenigshoffen) à la recherche d'un prestataire à taille humaine."
+        },
+        {
+          "name": "Renov Habitat 67 Couvreur Strasbourg",
+          "address": "204 Av. de Colmar, 67100 Strasbourg, France",
+          "phone": "+33 6 51 70 17 05",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 61,
+          "place_id": "ChIJIQOR_PvJlkcRxHizIXRbsHI",
+          "description": "Renov Habitat 67 est basée Avenue de Colmar dans le 67100 et opère du lundi au samedi de 7h à 18h30. Dirigée par M. Lambert, l'entreprise maîtrise plusieurs corps de métier (couverture, zinguerie, choix des matériaux) et travaille régulièrement avec d'autres professionnels du bâtiment comme partenaire de chantier. Les chantiers sont réputés clairs, propres et conformes aux normes (notamment sur la zinguerie). Une équipe dédiée et un management technique présent en font un acteur sérieux pour les chantiers urgents comme pour les projets de rénovation lourde dans le sud strasbourgeois (Illkirch, Geispolsheim, Lingolsheim)."
+        },
+        {
+          "name": "RCMPRO Toiture Strasbourg",
+          "address": "17 Rue de Rosheim, 67000 Strasbourg, France",
+          "phone": "+33 7 78 24 35 18",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 81,
+          "place_id": "ChIJ0WhwjJzJlkcRDxQ_OgbbbIg",
+          "description": "RCMPRO Toiture est implantée Rue de Rosheim dans le 67000, joignable du lundi au samedi de 8h à 19h. Dirigée par M. Hubert, l'entreprise s'est spécialisée dans la rénovation complète des maisons des années 1950 (remplacement de liteaux pourris, pose d'écran sous-toiture, réutilisation des tuiles en bon état). Les clients soulignent une expertise globale : Hubert identifie aussi les petites réparations annexes et les réalise lui-même lors du chantier principal. Un excellent choix pour les propriétaires de pavillons anciens de la Robertsau, du Neuhof ou de la Meinau cherchant une rénovation de fond."
+        },
+        {
+          "name": "Le Potier Michel",
+          "address": "8 Rue du Tonnelet Rouge, 67000 Strasbourg, France",
+          "phone": "+33 6 07 88 29 93",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 25,
+          "place_id": "ChIJ60vE5VPIlkcRmhB5bLeInQg",
+          "description": "Michel Le Potier est un artisan strasbourgeois installé Rue du Tonnelet Rouge, en plein centre. Bien que les horaires précis ne soient pas affichés en ligne, l'entreprise répond rapidement aux demandes par mail. Spécialisée dans la pose, le remplacement et la maintenance de fenêtres de toit (Velux notamment), elle inclut également la pose de stores et l'optimisation lumineuse. Les clients louent une équipe efficace, discrète, des devis clairs et des conseils techniques honnêtes (pas de poussée commerciale vers du superflu). Un excellent profil pour les particuliers cherchant un spécialiste reconnu de la fenêtre de toit dans l'Eurométropole."
+        },
+        {
+          "name": "Couvreur Toiture & Façade BH",
+          "address": "17 Rue de Rosheim Appartement 2, 67000 Strasbourg, France",
+          "phone": "+33 6 99 46 32 28",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 7,
+          "place_id": "ChIJxZJVWm_JlkcR7SidRYMsi8o",
+          "description": "Couvreur Toiture & Façade BH est implantée Rue de Rosheim dans le 67000 et opère 24h/24 et 7 jours sur 7. L'entreprise combine compétences de couvreur et de peintre pour proposer un service global toiture + façades sur Strasbourg et les communes périphériques (Haguenau, La Wantzenau notamment). Encore peu d'avis publics mais une note parfaite et des retours qualitatifs sur la propreté des chantiers, la ponctualité et le respect des délais. Une bonne option pour les propriétaires alsaciens cherchant à coordonner toiture et façade sur un seul devis et un seul prestataire."
+        },
+        {
+          "name": "DCA Couverture 67",
+          "address": "91 Rte des Romains, 67200 Strasbourg, France",
+          "phone": "+33 7 80 22 80 27",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 67,
+          "place_id": "ChIJd7sc9KTJlkcRJAdqigp2WZA",
+          "description": "DCA Couverture 67 est installée Route des Romains dans le 67200 et opère 6 jours sur 7 (7h-20h en semaine, 8h-19h le samedi). L'entreprise s'est spécialisée dans la zinguerie de précision et la pose de gouttières, avec un savoir-faire particulièrement apprécié à Lingolsheim et dans l'ouest strasbourgeois. Les clients soulignent une grande réactivité dès la phase de devis, des chantiers menés sans accroc et des résultats conformes aux attentes. Avec 67 avis et une excellente note, DCA Couverture s'impose comme un partenaire fiable pour les particuliers cherchant un artisan local proche et technique."
+        },
+        {
+          "name": "Weiss Nathan Rénovation",
+          "address": "24 Rue des Violonistes, 67100 Strasbourg, France",
+          "phone": "+33 6 51 05 27 33",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 41,
+          "place_id": "ChIJtafCCYLJlkcRUWTRsByvTwU",
+          "description": "Nathan Weiss propose un éventail très complet de prestations depuis ses locaux Rue des Violonistes (67100) : rénovation, couverture, zinguerie, démoussage de toiture, ravalement de façade, habillage de planches de rive et travaux de cheminée. Active du lundi au samedi matin, l'entreprise se distingue par une vraie identification des problèmes que d'autres couvreurs n'ont pas su résoudre (notamment sur les fuites tenaces). Les clients soulignent un travail méticuleux, des finitions parfaites et une capacité à reproduire des couleurs de façade existantes. Un artisan technique haut de gamme pour les chantiers exigeants."
+        },
+        {
+          "name": "Toitures Strasbourg",
+          "address": "61 Rte de l'Hôpital, 67100 Strasbourg, France",
+          "phone": "+33 9 71 00 63 91",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 1,
+          "place_id": "ChIJ3cjo_J_JlkcRYLvE4v_Hpys",
+          "description": "Toitures Strasbourg est une entreprise du 67100 (Route de l'Hôpital) accessible 24h/24 et 7 jours sur 7. Encore en phase de développement avec seulement un avis collecté mais une note parfaite, l'entreprise propose les prestations classiques de couverture sur Strasbourg et son agglomération. Son profil d'activité quasi continu en fait un acteur potentiellement intéressant pour les urgences nocturnes ou de week-end. Un prestataire émergent à considérer pour les propriétaires alsaciens prêts à donner sa chance à une structure jeune, avec l'avantage probable d'une grande disponibilité à ce stade de développement."
+        }
+      ]
+    },
+    {
+      "city": "Bordeaux",
+      "department": "33",
+      "slug": "bordeaux",
+      "url": "https://bordeaux.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Tourny Couverture",
+          "address": "9 Rue de Condé, 33000 Bordeaux, France",
+          "phone": "+33 6 40 88 79 68",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 231,
+          "place_id": "ChIJad2O36U3QQkROphfLRUY01Q",
+          "description": "Tourny Couverture est l'une des références bordelaises avec plus de 230 avis 5/5. Implantée Rue de Condé dans le 33000, elle opère 7 jours sur 7 de 7h à 23h. L'entreprise s'est distinguée par sa capacité à intervenir dans l'urgence absolue, y compris sous orage et le dimanche, notamment lors des tempêtes (Storm Nils par exemple). M. Riva et son équipe gèrent la zinguerie de précision, le nettoyage complet, le retrait de cheminées et la mise en sécurité de toitures sinistrées. Un acteur incontournable pour les propriétaires bordelais cherchant un prestataire disponible et techniquement complet en toutes circonstances."
+        },
+        {
+          "name": "AM Toiture Couvreur Bordeaux",
+          "address": "43 Rue Montmejean, 33100 Bordeaux, France",
+          "phone": "+33 7 56 97 55 34",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 62,
+          "place_id": "ChIJMYNoYyYnVQ0RsHP-00_855U",
+          "description": "AM Toiture est implantée Rue Montmejean dans le 33100, ouverte du lundi au samedi de 8h30 à 19h30. Avec 62 avis et une note parfaite, l'entreprise s'est forgé une réputation autour d'un engagement rare : un suivi téléphonique post-chantier pour vérifier la satisfaction du client. Cette approche service est complétée par un travail technique de bonne facture sur les inspections, les remplacements complets et les rénovations bordelaises. Un acteur à recommander pour les propriétaires de la rive droite (Bastide, Cenon) cherchant un prestataire à taille humaine avec un vrai sens du service client."
+        },
+        {
+          "name": "Les Couvreurs de Bordeaux",
+          "address": "15 Rue Francis Garnier, 33300 Bordeaux, France",
+          "phone": "+33 7 70 07 87 75",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 94,
+          "place_id": "ChIJmUq6w2YpVQ0RHL7jytMcdTA",
+          "description": "Les Couvreurs de Bordeaux sont basés Rue Francis Garnier dans le 33300, ouverts du lundi au samedi de 7h à 20h. L'entreprise prend en charge la pose et le remplacement de Velux, la rénovation complète et l'évacuation des gravats post-chantier. Avec 94 avis et une excellente note, elle se distingue par une réactivité sur les devis et un pragmatisme apprécié sur les chantiers (l'équipe propose même de récupérer les déchets de construction du client). Une option polyvalente pour les propriétaires des Chartrons et de la rive droite bordelaise cherchant un partenaire complet pour leur projet de toiture."
+        },
+        {
+          "name": "Les Couvreurs de Bordeaux 33",
+          "address": "Rue Paul Louis Lande, 33000 Bordeaux, France",
+          "phone": "+33 7 61 77 83 65",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 16,
+          "place_id": "ChIJRwaPyN4nVQ0RxifVDirqdno",
+          "description": "Les Couvreurs de Bordeaux 33 sont implantés Rue Paul Louis Lande, à deux pas de la Place de la Victoire en plein centre. Ouverts 24h/24 et 7 jours sur 7, ils interviennent sur l'ensemble de la métropole bordelaise pour les urgences comme pour les chantiers planifiés. Avec 16 avis et une note parfaite, l'entreprise s'est forgé une solide réputation locale de proximité, sans publicité tapageuse. Les prestations couvrent la rénovation, la réparation et l'entretien préventif. Une option intéressante pour les propriétaires du centre-ville bordelais (Saint-Pierre, Saint-Michel) cherchant un artisan disponible en permanence."
+        },
+        {
+          "name": "Couvreur Toit-Reno Bordeaux",
+          "address": "77 Av. du Général Leclerc, 33200 Bordeaux, France",
+          "phone": "+33 6 66 56 48 47",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 22,
+          "place_id": "ChIJB9WS9SXXVA0ROVO9RhITdmY",
+          "description": "Toit-Reno Bordeaux est installée Avenue du Général Leclerc dans le 33200 (quartier de Caudéran). Disponible 24h/24 et 7 jours sur 7, l'entreprise propose un excellent rapport qualité-prix, salué par tous ses clients. Les artisans sont décrits comme expérimentés, consciencieux et méticuleux. Avec 22 avis et une note parfaite, Toit-Reno s'adresse aux propriétaires du Bouscat, de Caudéran et du nord bordelais cherchant un prestataire abordable mais qualitatif. La rapidité d'exécution et la fiabilité du service sont les principaux atouts identifiés par les retours clients. Une option à étudier pour les chantiers de moyenne ampleur."
+        },
+        {
+          "name": "Couvreur Caudéran Dosson Bouche",
+          "address": "77 Av. du Général Leclerc, 33200 Bordeaux, France",
+          "phone": "+33 6 08 35 12 81",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 59,
+          "place_id": "ChIJN17nc1_XVA0RiUopXCbKha4",
+          "description": "L'entreprise Dosson Bouche, dirigée par M. Bouche, est implantée Avenue du Général Leclerc dans le 33200 (Caudéran). Disponible 24h/24 et 7 jours sur 7, elle se distingue par une vraie capacité à gérer les chantiers complexes : grosses fuites, remplacement de Velux non étanche, rénovation complète sous 10 jours. Les retours clients soulignent un professionnalisme rigoureux, une communication continue pendant les travaux et des tarifs attractifs. Avec 59 avis et une note parfaite, Dosson Bouche s'impose comme un acteur fiable du nord-ouest bordelais pour les chantiers d'urgence comme les projets planifiés."
+        },
+        {
+          "name": "Laheyne Couverture",
+          "address": "9 Rue de Condé, 33000 Bordeaux, France",
+          "phone": "+33 6 20 43 65 82",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 132,
+          "place_id": "ChIJ7Shw1O0nVQ0RPTZHvT-8u20",
+          "description": "Laheyne Couverture est une entreprise bordelaise du 33000 (Rue de Condé), accessible 24h/24 et 7 jours sur 7. Avec 132 avis et une note parfaite, elle s'est imposée comme une référence solide sur le marché. Les prestations couvrent le nettoyage complet de toiture, le démoussage, la rénovation, la réparation des gouttières, ainsi que les traitements hydrofuges et d'étanchéité. L'équipe respecte systématiquement les délais et laisse les chantiers parfaitement propres. Un choix premium pour les propriétaires bordelais soucieux de prolonger durablement la vie de leur toiture grâce à des traitements préventifs adaptés au climat atlantique."
+        },
+        {
+          "name": "VS-Couverture",
+          "address": "14 Rue Rabot, 33200 Bordeaux, France",
+          "phone": "+33 7 84 95 57 39",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 189,
+          "place_id": "ChIJWW9K3abXVA0RhjtdeoxJuFw",
+          "description": "VS-Couverture, basée Rue Rabot dans le 33200, est joignable 24h/24 et 7 jours sur 7. Avec 189 avis et une note parfaite, elle figure parmi les couvreurs les plus appréciés de Bordeaux. L'entreprise mise sur la qualité des matériaux, le respect strict des délais et un conseil post-chantier pour l'entretien futur. Les chantiers sont parfaitement organisés du début à la fin, avec une équipe respectueuse des lieux et un sens du détail constant. VS-Couverture s'adresse aussi bien aux propriétaires de Bègles, du Bouscat ou de Caudéran qu'aux gestionnaires d'immeubles bordelais à la recherche d'un partenaire premium."
+        },
+        {
+          "name": "France Renov Habitat",
+          "address": "7 Allées de Chartres, 33000 Bordeaux, France",
+          "phone": "+33 6 36 17 74 78",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 119,
+          "place_id": "ChIJP0g7qTQ4SqURTCAkwgpWE68",
+          "description": "France Renov Habitat est implantée Allées de Chartres en plein centre de Bordeaux, ouverte 7 jours sur 7 de 7h à 23h. L'entreprise gère la rénovation de toiture, la peinture associée, le ravalement de façade et les interventions d'urgence post-tempête. Avec 119 avis, elle s'est positionnée sur les chantiers d'envergure avec une équipe étoffée capable de mobiliser rapidement des ressources. À noter cependant des retours mixtes sur la durabilité de certains traitements (notamment d'étanchéité cheminée), à valider attentivement au moment du devis. À considérer pour les chantiers planifiés avec un cahier des charges précis et détaillé."
+        },
+        {
+          "name": "Tahri & Fils, Couvreur Bordeaux",
+          "address": "3 Cr Journu Auber, 33300 Bordeaux, France",
+          "phone": "+33 6 59 48 68 21",
+          "website": null,
+          "rating": 4.6,
+          "rating_count": 158,
+          "place_id": "ChIJ927L3aYnAEgRC6NjPchLKV4",
+          "description": "Tahri & Fils est implantée Cours Journu Auber dans le 33300, joignable 7 jours sur 7 de 6h à 23h. Avec 158 avis, l'entreprise est l'une des plus actives du marché bordelais. Elle se distingue par sa capacité à proposer le meilleur compromis technique-financier après comparaison de plusieurs devis : le gérant prend le temps d'expliquer les travaux nécessaires en détail. Les prestations couvrent la rénovation complète, la pose neuve et l'entretien préventif. Une équipe professionnelle et ponctuelle, à recommander pour les rénovations lourdes nécessitant un vrai accompagnement technique sur la rive droite bordelaise."
+        }
+      ]
+    },
+    {
+      "city": "Lille",
+      "department": "59",
+      "slug": "lille",
+      "url": "https://lille.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Couvreurs Lillois",
+          "address": "51 Bd de Strasbourg, 59000 Lille, France",
+          "phone": "+33 7 46 24 50 92",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 18,
+          "place_id": "ChIJP4ggnVTVwkcRZWJrLhRVQrk",
+          "description": "Les Couvreurs Lillois sont implantés Boulevard de Strasbourg dans le 59000, disponibles 24h/24 et 7 jours sur 7. Dirigée notamment par M. Memphis Karl, l'entreprise se distingue par un service personnalisé et chaleureux : démoussage soigné, remplacement de gouttières, interventions ponctuelles. Avec 18 avis et une note parfaite, Couvreurs Lillois s'adresse aux particuliers cherchant un artisan accessible, ponctuel et respectueux des lieux. Les prestations sont menées avec sérieux et le client est tenu informé tout au long du chantier. Un excellent profil pour les propriétaires du centre lillois cherchant une relation de proximité."
+        },
+        {
+          "name": "Couvreur Zingueur Hadoux (WH Couverture)",
+          "address": "34 Pl. du Général de Gaulle, 59800 Lille, France",
+          "phone": "+33 7 49 87 76 58",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 79,
+          "place_id": "ChIJLdRd3SOF1IIRO96WZUbfOO4",
+          "description": "WH Couverture (Hadoux), implantée Place du Général de Gaulle à Lille 59800, est joignable 7 jours sur 7 de 8h à 22h. Spécialisée dans l'urgence fuite, la rénovation toiture et l'étanchéité, l'entreprise intervient également sur Hellemmes, Marcq-en-Barœul, La Madeleine et Villeneuve-d'Ascq. Dirigée par Stéphane, elle se distingue par sa réactivité en cas d'inondation, sa pédagogie sur le terrain et son refus du superflu (privilégie la réparation au remplacement quand c'est possible). Avec 79 avis et une note parfaite, WH Couverture s'impose comme un acteur incontournable de la métropole lilloise pour les sinistres urgents."
+        },
+        {
+          "name": "TR Couverture du Nord",
+          "address": "31 Av. du Peuple Belge, 59800 Lille, France",
+          "phone": "+33 6 31 66 46 56",
+          "website": null,
+          "rating": 4.6,
+          "rating_count": 74,
+          "place_id": "ChIJRWgP5G7VwkcRDb_fs56nWF8",
+          "description": "TR Couverture du Nord est implantée Avenue du Peuple Belge dans le 59800, joignable 24h/24 et 7 jours sur 7. Dirigée par M. Taoune, l'entreprise propose des prestations couverture, peinture et entrepreneuriat général sur Lille et sa métropole. La force de TR Couverture réside dans une approche conseil rare : observations techniques pertinentes, devis très réactifs et garantie décennale sur tous les chantiers. À noter cependant des retours mitigés sur la sous-traitance fréquente : les chantiers sont parfois confiés à des équipes externes. Bien valider en amont qui exécutera réellement les travaux."
+        },
+        {
+          "name": "JB Couverture (Josué Benoni)",
+          "address": "229 Rue Solférino, 59000 Lille, France",
+          "phone": "+33 3 74 09 94 60",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 7,
+          "place_id": "ChIJDTS8XLm8xWMRtrxEWGqAilo",
+          "description": "JB Couverture, dirigée par Josué Benoni, est implantée Rue Solférino dans le 59000 (centre Lille). L'entreprise est joignable 24h/24 et 7 jours sur 7 sur Lille et ses environs. Avec 7 avis et une note parfaite, JB Couverture s'est forgé une réputation de fiabilité sur les rénovations de toiture suivies dans le temps (clients qui rappellent l'artisan 5 ans après pour des travaux complémentaires). Les prestations couvrent la pose, la réparation et la rénovation complète. Une bonne option pour les propriétaires lillois cherchant un artisan à taille humaine pour un suivi long terme de leur toiture."
+        },
+        {
+          "name": "ANS Couverture",
+          "address": "48 Rue Auguste Comte, 59000 Lille, France",
+          "phone": "+33 6 68 10 16 56",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 25,
+          "place_id": "ChIJQb_3oQzVwkcRShgdYqSFafg",
+          "description": "ANS Couverture, dirigée par M. Beaucorny, est implantée Rue Auguste Comte dans le 59000. Joignable 24h/24 du lundi au samedi, l'entreprise se distingue par sa transparence : devis clairs, communication fluide de la visite initiale jusqu'à la livraison finale. Les prestations couvrent les fuites localisées, le remplacement de zinc de faîtage, la pose de Velux et l'entretien des gouttières. Avec 25 avis et une excellente note, ANS Couverture s'adresse aux propriétaires lillois cherchant un artisan honnête, ponctuel et professionnel, sans démarche commerciale agressive. Un excellent rapport qualité-prix souligné par la quasi-totalité des clients."
+        },
+        {
+          "name": "S Beautour Couverture",
+          "address": "229 Rue Solférino, 59000 Lille, France",
+          "phone": "+33 6 16 38 27 66",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 98,
+          "place_id": "ChIJvxAdQrTVwkcRuhfHhVCaO8s",
+          "description": "S Beautour Couverture est implantée Rue Solférino dans le 59000, ouverte du lundi au samedi de 7h à 20h. Dirigée par M. Beautour, l'entreprise se distingue par sa transparence visuelle : envoi de photos avant et après chantier pour documenter les interventions. Avec 98 avis et une excellente note, elle prend en charge la rénovation, la réparation d'urgence et le suivi post-chantier. Les clients louent la responsivité aux messages, la qualité des finitions et le caractère durable des travaux. Un partenaire de confiance pour les propriétaires lillois cherchant un suivi documenté et un travail bien fait."
+        },
+        {
+          "name": "Garette Toitures",
+          "address": "177 All. Clémentine Deman, 59000 Lille, France",
+          "phone": "+33 6 29 82 78 62",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 30,
+          "place_id": "ChIJGYUiIrbVwkcR2046-KsWaGA",
+          "description": "Garette Toitures couvre Lille, Lomme et Lambersart depuis ses locaux Allée Clémentine Deman (59000). Joignable 24h/24 et 7 jours sur 7, l'entreprise se distingue par sa rapidité : diagnostic et réparation de fuite réalisés en 48h, devis remis le lendemain de la visite initiale. Les prestations couvrent l'étanchéité d'extensions (cuisines, vérandas), les réparations de couverture en bac acier et les interventions ponctuelles. Avec 30 avis et une note parfaite, M. Garette s'adresse aux propriétaires de l'ouest lillois cherchant un artisan accessible, dynamique et toujours disponible pour les urgences."
+        },
+        {
+          "name": "Le Bon Couvreur",
+          "address": "38 Bd Carnot bureau 3, 59000 Lille, France",
+          "phone": "+33 6 17 18 36 47",
+          "website": null,
+          "rating": 4.5,
+          "rating_count": 66,
+          "place_id": "ChIJv8Bi0Rwrw0cRyJTKfkTKITw",
+          "description": "Le Bon Couvreur est implantée Boulevard Carnot dans le 59000, ouverte du lundi au samedi de 6h à 20h (4h30 le samedi). L'entreprise combine compétences de couvreur et de charpentier, ce qui en fait un interlocuteur unique pour les chantiers nécessitant des interventions structurelles. Les prestations couvrent l'étanchéité, la rénovation complète et la préparation administrative et financière des dossiers (utile pour les aides MaPrimeRénov et autres). Avec 66 avis, l'entreprise s'adresse aux propriétaires cherchant un accompagnement complet, du conseil initial à la livraison, sur Lille et sa périphérie (Lys-lez-Lannoy notamment)."
+        },
+        {
+          "name": "Vinz Toiture",
+          "address": "11 Rue Abélard, 59000 Lille, France",
+          "phone": "+33 6 79 17 43 54",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 20,
+          "place_id": "ChIJo-HSLYjVwkcRaKC8YNnPbM4",
+          "description": "Vinz Toiture, dirigée par Ervis, est implantée Rue Abélard dans le 59000. Joignable 24h/24 et 7 jours sur 7, l'entreprise mise sur des devis très détaillés (souvent les plus précis du marché, et parmi les moins chers) avec garantie décennale formalisée. Spécialisée dans les rénovations lourdes avec verrière, pose de Velux et aménagement de combles, l'équipe est décrite comme proactive, attentive et techniquement maîtrisée. Avec 20 avis et une note parfaite, Vinz Toiture est un partenaire à privilégier pour les chantiers d'envergure nécessitant un vrai accompagnement et un suivi méticuleux."
+        },
+        {
+          "name": "La Maison Du Toit",
+          "address": "41 Rue Jacquemars Giélée, 59800 Lille, France",
+          "phone": "+33 7 80 94 53 74",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 9,
+          "place_id": "ChIJH6VPTADVwkcRfpRzHVt_vDk",
+          "description": "La Maison Du Toit est basée Rue Jacquemars Giélée dans le 59800 (Lille centre), joignable 6 jours sur 7 et 24h/24 en semaine. Encore jeune en termes d'avis mais dotée d'une note parfaite et de retours qualitatifs élogieux, l'entreprise est régulièrement sollicitée par des partenaires professionnels du bâtiment pour des chantiers exigeants. Les prestations couvrent la rénovation, l'entretien et le conseil personnalisé. Un service client décrit comme attentif et rassurant. À considérer pour les propriétaires lillois ouverts à confier leur projet à un acteur émergent mais déjà très bien noté par sa clientèle initiale."
+        }
+      ]
+    }
+  ]
+}

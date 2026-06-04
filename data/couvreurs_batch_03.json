@@ -1,0 +1,1033 @@
+{
+  "meta": {
+    "generated_at": "2026-05-23",
+    "source": "Google Places API",
+    "schema_version": "1.0",
+    "batch": 3,
+    "notes": "10 villes supplémentaires (villes 21-30). Champ 'website' à null car non retourné par la recherche Places, à enrichir via Place Details."
+  },
+  "cities": [
+    {
+      "city": "Nîmes",
+      "department": "30",
+      "slug": "nimes",
+      "url": "https://nimes.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Area Toiture - Couvreur Nîmes",
+          "address": "65 Rue du Moulin Vedel, 30900 Nîmes, France",
+          "phone": "+33 6 41 11 17 73",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 99,
+          "place_id": "ChIJB_ZG0kEttBIR1lWAOAizaL4",
+          "description": "Area Toiture (Le Carrer) est implantée Rue du Moulin Vedel dans le 30900, ouverte du lundi au samedi de 7h à 19h. Avec 99 avis et une note parfaite, l'entreprise se distingue par une triple qualité : compétence technique, respect du client et soin du détail. Les rénovations complètes sont menées dans les délais et dans le budget annoncé, avec un chantier laissé impeccable. La communication est claire à chaque étape, avec des matériaux haut de gamme. Un acteur de référence du Gard pour les propriétaires nîmois cherchant un prestataire reconnu pour des chantiers durables et esthétiques."
+        },
+        {
+          "name": "Couvreur Puel - Couverture Nîmes Gard",
+          "address": "125 Rue de l'Hostellerie, 30900 Nîmes, France",
+          "phone": "+33 6 14 22 34 44",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 60,
+          "place_id": "ChIJ-1eM_EcttBIRYglVCD6cWRk",
+          "description": "Couvreur Puel est implantée Rue de l'Hostellerie dans le 30900, ouverte du lundi au samedi de 6h30 à 20h. Avec 60 avis et une note parfaite, l'entreprise prend en charge les rénovations de faîtage, l'étanchéité de cheminées et le traitement anti-mousse des tuiles. Mr Puel est reconnu pour sa réactivité (intervention possible le jour même même sur jours fériés), sa transparence tarifaire et la qualité d'étanchéité testée sur surfaces importantes (180 m²). Un excellent choix pour les propriétaires nîmois cherchant un partenaire disponible en urgence avec un suivi minutieux du chantier."
+        },
+        {
+          "name": "Au Fil des Toits - Couvreur Nîmes",
+          "address": "100 Rue Octave Camplan, 30000 Nîmes, France",
+          "phone": "+33 4 66 64 73 19",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 94,
+          "place_id": "ChIJJYFEtjgstBIRPo6axu0tr3w",
+          "description": "Au Fil des Toits est implantée Rue Octave Camplan dans le 30000, ouverte en horaires de bureau du lundi au vendredi. Avec 94 avis et une excellente note, l'agence dirigée par M. Lebreton se positionne sur les chantiers techniques : localisation précise de fuites sans démontage, rénovation complète, expertise sur bâtiments industriels. Les clients soulignent la persévérance face aux problèmes complexes, le respect des délais et la transparence des devis. Une option fiable pour les professionnels du secteur, gestionnaires de patrimoine et propriétaires nîmois cherchant un partenaire d'entretien régulier sur plusieurs biens."
+        },
+        {
+          "name": "Mr Gorgan Couvreur Rénovation Toiture",
+          "address": "955 Chem. du Moulin Gazay, 30000 Nîmes, France",
+          "phone": "+33 6 42 50 00 43",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 14,
+          "place_id": "ChIJ2ZV9IP0ttBIRuH-c_Knc6gU",
+          "description": "Mr Gorgan est implanté Chemin du Moulin Gazay dans le 30000, ouvert du lundi au samedi de 7h à 21h30. Avec 14 avis et une note parfaite, l'artisan se distingue par sa réactivité face aux infiltrations d'eau, sa pédagogie sur l'état du toit et les solutions proposées. Les chantiers sont menés avec sérieux, dans des délais courts et un site laissé propre. Un entrepreneur dynamique, amical et compétent, à recommander pour les propriétaires du sud-est nîmois cherchant un artisan accessible et réactif sur les urgences comme sur les rénovations complètes."
+        },
+        {
+          "name": "K. Jenback",
+          "address": "1516 Chem. de Sous Font Dame, 30900 Nîmes, France",
+          "phone": "+33 6 13 79 37 64",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 64,
+          "place_id": "ChIJK9qJPgsttBIRt5Neua30_yQ",
+          "description": "K. Jenback est implanté Chemin de Sous Font Dame dans le 30900, joignable 24h/24 et 7 jours sur 7. Avec 64 avis et une excellente note, l'artisan est apprécié pour son honnêteté (pas de poussée commerciale au superflu), ses tarifs raisonnables et la qualité d'exécution. Les prestations couvrent le démoussage, l'imperméabilisation, l'étanchéité au niveau des rives et faîtages, le remplacement de tuiles et la rénovation de garages. M. Jenback est décrit comme un vrai professionnel qui connaît son métier. Un excellent rapport qualité-prix pour les propriétaires nîmois."
+        },
+        {
+          "name": "Kais Toiture",
+          "address": "20 Rue Prte de France, 30900 Nîmes, France",
+          "phone": "+33 6 51 19 99 86",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 113,
+          "place_id": "ChIJnWtvRnMttBIRofoMm3-t8HE",
+          "description": "Kais Toiture est implantée Rue Porte de France dans le 30900, ouverte 6 jours sur 7 (8h-20h en semaine, fermée le dimanche). Avec 113 avis et une note parfaite, c'est l'un des couvreurs les plus actifs du Gard. L'équipe se distingue par le respect du client, des chantiers organisés et sécurisés, ainsi que des conseils d'entretien systématiquement transmis en fin de chantier. Les rénovations de toitures en tuiles sont menées en respectant les délais avec une communication fluide. Un acteur de référence à recommander pour les propriétaires nîmois souhaitant un prestataire fiable et reconnu."
+        },
+        {
+          "name": "Austral Couverture",
+          "address": "220 Rue Guy Arnaud, 30900 Nîmes, France",
+          "phone": "+33 6 52 57 14 10",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 34,
+          "place_id": "ChIJ98xjUs_FtRIRllHl4PxxPi8",
+          "description": "Austral Couverture est implantée Rue Guy Arnaud dans le 30900, joignable 24h/24 et 7 jours sur 7. Avec 34 avis et une excellente note, l'équipe se positionne sur les toits-terrasses (étanchéité, rénovation de solins), les rénovations complètes et les interventions d'urgence. Les retours clients soulignent la rapidité, la compétence et des conseils toujours pertinents. Les chantiers sont laissés propres et les délais respectés. Une équipe jeune et dynamique à recommander pour les propriétaires nîmois souhaitant un acteur réactif avec un excellent rapport qualité-prix sur les chantiers techniques."
+        },
+        {
+          "name": "Masclef & Fils Couverture",
+          "address": "Imp. de Sous Font Dame, 30900 Nîmes, France",
+          "phone": "+33 7 69 25 95 89",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 53,
+          "place_id": "ChIJfTdyrMUttBIRNQR1EOIe0iA",
+          "description": "Masclef & Fils Couverture est implantée Impasse de Sous Font Dame dans le 30900, ouverte 7 jours sur 7 de 8h à 19h. Avec 53 avis et une excellente note, l'entreprise familiale prend en charge la réparation de fuites, la rénovation complète et l'isolation thermique (avec amélioration sensible des performances énergétiques constatées par les clients). Mr Masclef est apprécié pour sa disponibilité, sa pédagogie pendant les visites de devis et sa sympathie. Un acteur familial à recommander pour les propriétaires nîmois souhaitant un partenaire à taille humaine, joignable même le week-end."
+        },
+        {
+          "name": "Fauvarque",
+          "address": "1561B Chem. de Sous Font Dame, 30900 Nîmes, France",
+          "phone": "+33 7 60 17 88 78",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 42,
+          "place_id": "ChIJUYmXR_UttBIRsKT56oAMQ1g",
+          "description": "Fauvarque est implanté Chemin de Sous Font Dame dans le 30900, joignable 24h/24 du mardi au dimanche. Avec 42 avis et une note parfaite, l'artisan se distingue par sa réactivité d'exception : intervention le 30 décembre avec visite et devis le jour même, travaux exécutés deux jours ouvrés plus tard. Les chantiers couvrent le remplacement de tuiles, l'application d'enduit étanche, la ponctualité du respect des devis et la fiabilité globale. Un artisan ponctuel à recommander sans hésitation pour les propriétaires nîmois cherchant un dépannage rapide même en période de fêtes."
+        },
+        {
+          "name": "Couverture Toitures du Gard - J&B",
+          "address": "80 Rue Gustave Eiffel, 30000 Nîmes, France",
+          "phone": "+33 6 51 56 41 36",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 31,
+          "place_id": "ChIJ4WNyMl_TtRIRh6GXaWe3MAA",
+          "description": "Couverture Toitures du Gard (J&B Rénovation) est implantée Zone Industrielle du Grézan dans le 30000, ouverte du lundi au samedi matin. Avec 31 avis et une excellente note, l'équipe dirigée par M. Guerdener se distingue par son professionnalisme, sa réactivité et la qualité des suggestions techniques tout au long du chantier. Les prestations couvrent la rénovation de toitures anciennes, le nettoyage, la réfection de solins de cheminée, le remplacement de gouttières zinc et les recherches de fuite. Un partenaire structuré à recommander pour les propriétaires nîmois cherchant un prestataire avec horaires de bureau classiques."
+        }
+      ]
+    },
+    {
+      "city": "Aix-en-Provence",
+      "department": "13",
+      "slug": "aix-en-provence",
+      "url": "https://aix-en-provence.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Artisan Ritz Couvreur Aix-en-Provence",
+          "address": "965 Chem. de la Couronnade, 13290 Aix-en-Provence, France",
+          "phone": "+33 7 70 49 42 87",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 124,
+          "place_id": "ChIJ16EsSdftyRIRiYMCgiVG4Xs",
+          "description": "L'Artisan Ritz est implanté Chemin de la Couronnade dans le 13290, ouvert du lundi au samedi de 8h à 20h. Avec 124 avis et une excellente note, M. Ritz se distingue par son honnêteté commerciale (pas d'upsell sur les diagnostics, conclusion possible que les travaux ne sont pas nécessaires), sa disponibilité par téléphone et la qualité d'exécution sur les chantiers de démoussage façade et toiture. Les devis sont rapidement transmis et tenus. Un artisan compétent et amical à recommander pour les propriétaires aixois cherchant un partenaire transparent pour des diagnostics fiables et des entretiens préventifs."
+        },
+        {
+          "name": "Les Compagnons De La Toiture",
+          "address": "1140 Rue André Ampère, 13290 Aix-en-Provence, France",
+          "phone": "+33 6 65 96 75 29",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 64,
+          "place_id": "ChIJS12O6lwk42IRV7vPjX_--uM",
+          "description": "Les Compagnons De La Toiture sont implantés Rue André Ampère dans le 13290, joignables 24h/24 et 7 jours sur 7. Avec 64 avis et une excellente note, l'équipe dirigée par M. Mauger est appréciée pour la précision des explications techniques et sa capacité à mener des chantiers en délais courts. À noter quelques avis pointant un suivi à améliorer sur certains chantiers urgents, ce qui appelle à bien cadrer le contrat en amont. Une option à considérer pour les propriétaires aixois avec des projets bien définis, en privilégiant des paiements échelonnés et une validation des étapes intermédiaires."
+        },
+        {
+          "name": "Entreprise Lafleur",
+          "address": "Chem. Des Quatre Noix, 13290 Aix-en-Provence, France",
+          "phone": "+33 4 82 29 23 23",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 369,
+          "place_id": "ChIJy-Z0VRN-nIoRLgTK-wHZcrY",
+          "description": "L'Entreprise Lafleur est implantée Chemin des Quatre Noix dans le 13290, ouverte 7 jours sur 7 de 7h à 22h. Avec 369 avis et une note parfaite, c'est le couvreur le plus plébiscité du bassin aixois. Dirigée par Tchino, l'équipe se distingue par sa réactivité d'exception sur les urgences (dégât des eaux, fuite suite à tempête), des tarifs très raisonnables et une grande sympathie. Les prestations couvrent le remplacement complet de toiture, l'étanchéité de Velux et la rénovation. Un acteur de référence absolue à recommander pour les propriétaires aixois cherchant un prestataire massivement plébiscité."
+        },
+        {
+          "name": "Toiture Aixoise",
+          "address": "460 Chem. de la Tubasse, 13540 Aix-en-Provence, France",
+          "phone": "+33 6 17 54 27 57",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 52,
+          "place_id": "ChIJQ9aC9fX1yRIRE3DxcmzvRWk",
+          "description": "Toiture Aixoise est implantée Chemin de la Tubasse à Puyricard (13540), joignable 24h/24 et 7 jours sur 7. Avec 52 avis et une excellente note, cette entreprise familiale (frères Destrich) se positionne sur la rénovation complète, le remplacement de toiture en délais courts et les chantiers de zinguerie nice et Côte d'Azur. Les clients soulignent un travail propre, méticuleux, avec un excellent rapport qualité-prix. Quelques avis isolés appellent à vigilance sur des fuites résiduelles. Une bonne option pour les propriétaires du nord aixois (Venelles, Puyricard) cherchant une entreprise familiale aux tarifs accessibles."
+        },
+        {
+          "name": "Zinguerie Provençale",
+          "address": "290 Rue Jean de Guiramand, 13290 Aix-en-Provence, France",
+          "phone": "+33 4 42 20 85 08",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 104,
+          "place_id": "ChIJB8Y5ZG3pyRIRLiC5fUtYsp4",
+          "description": "Zinguerie Provençale est implantée Rue Jean de Guiramand dans le 13290, ouverte en horaires de bureau du lundi au vendredi. Avec 104 avis et une excellente note, l'entreprise s'est spécialisée dans la zinguerie haut de gamme : remplacement complet de toiture en zinc avec isolation sur grandes surfaces (250 m² et plus), rénovation patrimoniale (immeubles 1900). Les équipes sont jeunes mais hautement qualifiées, capables d'adapter le planning aux conditions météo. Une option premium pour les propriétaires de demeures historiques et grandes surfaces aixoises souhaitant un prestataire spécialisé sur des matériaux nobles."
+        },
+        {
+          "name": "Artisan Loubet",
+          "address": "150 Av. Georges Pompidou, 13100 Aix-en-Provence, France",
+          "phone": "+33 4 88 14 40 60",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 76,
+          "place_id": "ChIJLx-U2F_tyRIRVorHlVC5w4Q",
+          "description": "L'Artisan Loubet est implanté Avenue Georges Pompidou dans le 13100, ouvert du lundi au samedi de 8h à 19h. Avec 76 avis et une excellente note, l'artisan est spécialisé en couverture, toiture et étanchéité sur Aix et environs. Les prestations couvrent la rénovation, la réparation d'urgence (Velux qui fuit, isolation endommagée) et le diagnostic. Les chantiers sont menés rapidement, dans les délais et à des prix raisonnables. Un excellent rapport qualité-prix à recommander pour les propriétaires aixois cherchant un artisan local accessible, capable d'intervenir rapidement même pendant les périodes de vacances."
+        },
+        {
+          "name": "Cm Toiture",
+          "address": "Chem. Des Quatre Noix, 13290 Aix-en-Provence, France",
+          "phone": "+33 7 77 90 37 21",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 106,
+          "place_id": "ChIJEQH-uF2TyRIR5RKz2rUxlVo",
+          "description": "Cm Toiture est implantée Chemin des Quatre Noix dans le 13290, ouverte 7 jours sur 7 de 6h à 21h30. Avec 106 avis et une excellente note, l'entreprise se distingue par sa réactivité (suivi photo régulier pendant les chantiers), ses tarifs compétitifs comparés à la moyenne du marché aixois et la qualité d'exécution sur les bâtiments anciens du centre-ville. L'artisan est apprécié pour son honnêteté, sa pédagogie (explications avec photos) et la résolution efficace des fuites. Un partenaire à recommander pour les propriétaires du centre historique d'Aix-en-Provence souhaitant un prestataire transparent."
+        },
+        {
+          "name": "Aix Toiture Père et Fils",
+          "address": "3001 Chem. du Grand Saint-Jean, 13540 Aix-en-Provence, France",
+          "phone": "+33 6 52 48 51 19",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 40,
+          "place_id": "ChIJLcvF_k71yRIRjqryI8HDkQI",
+          "description": "Aix Toiture Père et Fils est implantée Chemin du Grand Saint-Jean à Puyricard (13540), ouverte 7 jours sur 7 de 8h à 21h. Avec 40 avis et une excellente note, l'entreprise (frères Destrich) propose des tarifs imbattables sur le bassin aixois. Les prestations couvrent la localisation et réparation de fuite (parfois pour une fraction du coût d'un remplacement complet), le remplacement de Velux et la rénovation. L'équipe est humaine, accommodante et professionnelle. Un excellent rapport qualité-prix à recommander pour les propriétaires du nord aixois cherchant un partenaire familial transparent."
+        },
+        {
+          "name": "AD Toiture Couvreur Aix-en-Provence",
+          "address": "460 Chem. de la Tubasse, 13540 Aix-en-Provence, France",
+          "phone": "+33 6 03 97 76 84",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 29,
+          "place_id": "ChIJFR5kbAH1yRIRl0lGZoriYKQ",
+          "description": "AD Toiture est implantée Chemin de la Tubasse à Puyricard (13540), joignable 24h/24 et 7 jours sur 7. Avec 29 avis et une excellente note, l'artisan se distingue par sa passion du métier, son professionnalisme et la qualité de ses conseils. Les chantiers sont menés méticuleusement dans les délais annoncés, avec une vraie attention au respect des engagements. Le rapport qualité-prix est régulièrement souligné par les clients. Un excellent profil pour les propriétaires aixois et de la couronne nord (Puyricard, Venelles, Saint-Cannat) cherchant un artisan rare en termes de fiabilité et de sérieux."
+        },
+        {
+          "name": "ERAC Couverture Provence",
+          "address": "1175 Rte d'Avignon, 13090 Aix-en-Provence, France",
+          "phone": "+33 6 52 70 76 68",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 93,
+          "place_id": "ChIJ444PrgfqyRIRnyapEMKtzGI",
+          "description": "ERAC Couverture Provence est implantée Route d'Avignon dans le 13090, ouverte 6 jours sur 7 en horaires très étendus (jusqu'à 21h30 voire minuit). Avec 93 avis et une excellente note, l'équipe (Eddy Erac Renault et Abraham Soubeyrand) est saluée pour sa réactivité 24h sur les urgences post-tempête (bâchage immédiat avant réparation), sa mobilité (déplacements en Vaucluse, Var, Provence-Alpes), son suivi par photos et vidéos. Un acteur structuré à recommander pour les propriétaires du nord aixois cherchant un partenaire mobile et disponible en permanence pour les sinistres climatiques."
+        }
+      ]
+    },
+    {
+      "city": "Saint-Denis",
+      "department": "93",
+      "slug": "saint-denis-93",
+      "url": "https://saint-denis-93.entreprises-pro.fr/",
+      "note": "6 couvreurs uniques remontés par Google Places sur le bassin de Seine-Saint-Denis. Recherches complémentaires possibles pour atteindre 10.",
+      "couvreurs": [
+        {
+          "name": "Rondage Couverture - Maître Couvreur 93",
+          "address": "7 Pl. de l'Hôtel de ville, 93600 Aulnay-sous-Bois, France",
+          "phone": "+33 1 59 30 50 67",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 81,
+          "place_id": "ChIJTRReYUoR5kcRCRtjXD-yCz8",
+          "description": "Rondage Couverture est implantée Place de l'Hôtel de Ville à Aulnay-sous-Bois (93600), joignable 24h/24 et 7 jours sur 7. Avec 81 avis et une excellente note, l'équipe est saluée pour sa communication exemplaire avant et pendant les chantiers, son sérieux dans les devis et ses tarifs alignés sur la concurrence. Les prestations couvrent la rénovation de copropriétés, les réparations urgentes (fuites en cheminée), la pose de gouttière et la peinture associée. Un partenaire de référence pour les syndics de copropriété et propriétaires de Seine-Saint-Denis cherchant un prestataire structuré et fiable."
+        },
+        {
+          "name": "LTZ Couverture",
+          "address": "38 Rue Gabriel Péri, 93200 Saint-Denis, France",
+          "phone": "+33 6 62 06 34 03",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 4,
+          "place_id": "ChIJiy-pumhv5kcRBvPtl406BXA",
+          "description": "LTZ Couverture est implantée Rue Gabriel Péri dans le 93200, ouverte en horaires de bureau du lundi au vendredi (9h-17h) et le samedi matin. Encore très récente sur Google Business avec 4 avis mais une note parfaite, l'entreprise se distingue par la réactivité de ses devis (la plus rapide parmi les comparatifs reçus par les clients), son professionnalisme et le sérieux dans les chantiers. Une option intéressante pour les propriétaires dionysiens cherchant un acteur émergent avec une vraie disponibilité, qui peut répondre rapidement aux demandes de chiffrage et démarrer les chantiers sans délais excessifs."
+        },
+        {
+          "name": "Artisan Sauzer Toiture-Charpente 93",
+          "address": "22 Rue du Chemin Vert, 93300 Aubervilliers, France",
+          "phone": "+33 6 10 02 78 69",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 18,
+          "place_id": "ChIJEeq22yht5kcRBTMpCu0T9Y8",
+          "description": "L'Artisan Sauzer est implanté Rue du Chemin Vert à Aubervilliers (93300), ouvert du lundi au samedi de 8h à 20h. Avec 18 avis et une excellente note, l'artisan combine compétence couverture et charpente, ce qui est particulièrement utile sur les rénovations lourdes en bâtiments anciens. M. Sauzer est apprécié pour sa ponctualité, son sérieux et son excellent rapport qualité-prix, avec une fidélisation client sur le long terme (8 années). Une option à recommander pour les propriétaires et copropriétés du sud de la Seine-Saint-Denis cherchant un partenaire fiable et expérimenté sur les rénovations complexes."
+        },
+        {
+          "name": "MSP Couverture Isolation",
+          "address": "16 Chem. des Roses, 93430 Villetaneuse, France",
+          "phone": "+33 7 75 10 52 73",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 2,
+          "place_id": "ChIJ47sylntp5kcRubS1YmU5zLk",
+          "description": "MSP Couverture Isolation est implantée Chemin des Roses à Villetaneuse (93430), joignable 24h/24 et 7 jours sur 7. Encore très récente sur Google Business avec 2 avis mais une note parfaite, l'entreprise se positionne sur la couverture et l'isolation thermique des combles, avec une disponibilité continue qui en fait un acteur potentiellement intéressant pour les urgences nocturnes ou de week-end. Une option émergente à considérer pour les propriétaires du nord de la Seine-Saint-Denis (Villetaneuse, Saint-Denis, Pierrefitte) ouverts à confier leur chantier à une jeune structure avec une grande disponibilité."
+        },
+        {
+          "name": "M.I.B",
+          "address": "26 Bd Jules Guesde, 93200 Saint-Denis, France",
+          "phone": "+33 6 48 19 87 28",
+          "website": null,
+          "rating": null,
+          "rating_count": 0,
+          "place_id": "ChIJpzGf0QRv5kcRUiK9DUa4kCk",
+          "description": "M.I.B est implanté Boulevard Jules Guesde dans le 93200, ouvert en horaires de bureau du lundi au vendredi (8h-12h et 14h-18h). Sans avis publiés sur Google Business à ce jour, l'entreprise reste un acteur du paysage couverture du nord dionysien à découvrir par démarchage direct (visite, demande de devis). Le profil d'ouverture en horaires classiques en fait un interlocuteur accessible pour les rendez-vous planifiés en journée. À considérer pour les propriétaires dionysiens souhaitant comparer plusieurs devis avant signature, en demandant les références chantiers et l'attestation d'assurance décennale."
+        },
+        {
+          "name": "Hoffmann Pierre",
+          "address": "22 Rue du Chemin Vert, 93300 Aubervilliers, France",
+          "phone": "+33 6 37 91 26 77",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 28,
+          "place_id": "ChIJ0-wUKxRt5kcR8uLSF-HZcn0",
+          "description": "Pierre Hoffmann est implanté Rue du Chemin Vert à Aubervilliers (93300), ouvert du lundi au samedi de 9h à 19h30. Avec 28 avis et une note parfaite, l'artisan est apprécié pour la qualité de ses chantiers de nettoyage (avant/après spectaculaires avec durabilité constatée sur 12 mois), sa pédagogie pour expliquer les interventions et sa rapidité d'exécution. Un profil amical et professionnel à recommander pour les propriétaires du sud de la Seine-Saint-Denis (Aubervilliers, Saint-Denis, Pantin) cherchant un artisan accessible pour le démoussage et l'entretien préventif annuel de leur toiture."
+        }
+      ]
+    },
+    {
+      "city": "Clermont-Ferrand",
+      "department": "63",
+      "slug": "clermont-ferrand",
+      "url": "https://clermont-ferrand.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "EM Couverture - Couvreur Zingueur",
+          "address": "27 Rue Raynaud, 63000 Clermont-Ferrand, France",
+          "phone": "+33 6 88 14 77 64",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 100,
+          "place_id": "ChIJwVq57k6Vt4ERqjPCY1L05_w",
+          "description": "EM Couverture est implantée Rue Raynaud dans le 63000, joignable 24h/24 et 7 jours sur 7. Avec 100 avis et une note parfaite, l'entreprise se positionne sur la double compétence couverture et zinguerie, avec une spécialité reconnue pour la peinture sur tuiles, le remplacement de gouttières robustes (finitions invisibles) et la rénovation de faîtages avec étanchéité. Les chantiers de démoussage sont menés rapidement avec une équipe professionnelle. Un excellent rapport qualité-prix à recommander pour les propriétaires clermontois cherchant un partenaire complet pour les chantiers techniques avec finitions soignées."
+        },
+        {
+          "name": "Lafond Rénovation Couverture",
+          "address": "25 Av. de Royat, 63400 Chamalières, France",
+          "phone": "+33 6 21 76 73 17",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 125,
+          "place_id": "ChIJEYPf-GQdbScR_HQ3mnHzJB8",
+          "description": "Lafond Rénovation est implantée Avenue de Royat à Chamalières (63400), joignable 24h/24 et 7 jours sur 7. Avec 125 avis et une excellente note, M. Lafond se distingue par son dynamisme, sa flexibilité face aux projets de rénovation complets et sa polyvalence (couverture, zinguerie, peinture, traitement de charpente). L'artisan est apprécié pour sa motivation, sa ponctualité et l'attention portée aux besoins du client. Un excellent choix pour les propriétaires de Clermont et de la couronne ouest (Chamalières, Royat, Beaumont) cherchant un artisan indépendant fiable et investi sur chaque chantier."
+        },
+        {
+          "name": "Toit Des Dômes Couvreur Zingueur",
+          "address": "7 Rue Barillot Veuve Coupelon, 63000 Clermont-Ferrand, France",
+          "phone": "+33 6 25 09 58 10",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 44,
+          "place_id": "ChIJL5Ji_RT6BSQRDSJqNCPFKFg",
+          "description": "Toit Des Dômes est implantée Rue Barillot Veuve Coupelon dans le 63000, joignable 24h/24 et 7 jours sur 7. Avec 44 avis et une note parfaite, cette entreprise familiale se distingue par sa réactivité d'urgence (intervention dans l'heure pour les fuites post-tempête avec bâchage de protection le soir-même), la qualité des devis et le respect des délais. L'esprit de transmission entre artisans expérimentés et plus jeunes sur les chantiers est apprécié. Un acteur à recommander pour les propriétaires clermontois soucieux d'un partenaire à valeurs humaines avec des tarifs très raisonnables."
+        },
+        {
+          "name": "Clermont Couverture",
+          "address": "43 Rue Jules Verne, 63100 Clermont-Ferrand, France",
+          "phone": "+33 6 01 31 04 66",
+          "website": null,
+          "rating": 4.5,
+          "rating_count": 69,
+          "place_id": "ChIJ76VFqgMf90cRtQMHdVAkiek",
+          "description": "Clermont Couverture est implantée Rue Jules Verne dans le 63100, joignable 24h/24 et 7 jours sur 7. Avec 69 avis et une note correcte, l'entreprise propose la pose d'étanchéité colorée, la rénovation, la charpente, la zinguerie et l'isolation thermique. Les retours clients couvrent un large périmètre géographique (jusqu'à Amilly dans le Loiret). L'équipe est saluée pour son professionnalisme et le respect des délais. Une option pour les propriétaires clermontois cherchant un acteur polyvalent capable de gérer plusieurs corps de métier sur un même chantier de rénovation lourde."
+        },
+        {
+          "name": "ARDESIA Couvreur Zingueur",
+          "address": "18 Rte de Pont du Château, 63510 Malintrat, France",
+          "phone": "+33 6 79 84 18 75",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 235,
+          "place_id": "ChIJ8Q4aWR_h9kcRP-vLBatLCH8",
+          "description": "ARDESIA est implantée Route de Pont du Château à Malintrat (63510), aux portes de Clermont-Ferrand. Ouverte du lundi au samedi en horaires étendus, l'entreprise dirigée par M. Avignon affiche 235 avis et une excellente note, ce qui en fait l'un des couvreurs les plus actifs du Puy-de-Dôme. Les prestations couvrent le remplacement de gouttières, la pose de soffites, le remplacement de Velux, la zinguerie de précision et les urgences fuites. Un acteur structuré à recommander pour les propriétaires du nord-est clermontois cherchant un prestataire massivement plébiscité avec une équipe efficace."
+        },
+        {
+          "name": "Couvreur Clermont-Ferrand",
+          "address": "25 Av. des États Unis, 63000 Clermont-Ferrand, France",
+          "phone": "+33 7 61 68 91 88",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 3,
+          "place_id": "ChIJZa1v8F4b90cRKel1xFGzAp8",
+          "description": "Couvreur Clermont-Ferrand est implantée Avenue des États Unis dans le 63000, joignable 24h/24 et 7 jours sur 7. Encore récente sur Google Business avec 3 avis mais une note parfaite, l'entreprise se positionne sur le nettoyage de toiture, le démoussage avec application de traitement anti-mousse, la réparation de fuite et la rénovation complète. Les chantiers couvrent également la zinguerie. Une option pour les propriétaires clermontois ouverts à confier leur projet à un acteur émergent avec une vraie disponibilité continue, capable d'intervenir aussi bien sur les urgences que sur les chantiers planifiés."
+        },
+        {
+          "name": "BEST Couverture AB",
+          "address": "13 Rue des 3 Résistants, 63100 Clermont-Ferrand, France",
+          "phone": "+33 7 50 98 86 50",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 7,
+          "place_id": "ChIJux6fb7EZ90cRC65LLo5JHVM",
+          "description": "BEST Couverture AB est implantée Rue des 3 Résistants dans le 63100, joignable 24h/24 et 7 jours sur 7. Avec 7 avis et une note parfaite, l'entreprise se positionne sur les chantiers techniques exigeants : pose d'écran sous-toiture tendu, lattage précis, sécurisation des chantiers en centre-ville (signalisation, protection riverains). Les prestations couvrent également la charpente agricole (démontage et reconstruction en moins d'une semaine), la pose de gouttières et soffites. Une option à recommander pour les propriétaires souhaitant un acteur méticuleux sur les détails techniques invisibles mais cruciaux pour la durabilité."
+        },
+        {
+          "name": "Clermont Toit",
+          "address": "12 Rue Newton, 63100 Clermont-Ferrand, France",
+          "phone": "+33 7 89 43 38 13",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 26,
+          "place_id": "ChIJNQ50c1qPBKQRJR_TzOLT7IM",
+          "description": "Clermont Toit est implantée Rue Newton dans le 63100, ouverte du lundi au vendredi de 7h30 à 18h. Avec 26 avis et une bonne note, l'entreprise est appréciée pour la qualité de son équipe commerciale (ingénieur commercial à l'écoute, proposant plusieurs solutions et chiffrages comparatifs). Les prestations couvrent les rénovations complètes même sur charpentes affaissées, la pose de skylight, et l'amélioration du confort thermique. Une option à recommander pour les propriétaires clermontois cherchant un prestataire structuré avec un vrai accompagnement avant-vente et une diversité de solutions techniques."
+        },
+        {
+          "name": "Les Compagnons De La Couverture",
+          "address": "26 Av. des États Unis, 63000 Clermont-Ferrand, France",
+          "phone": "+33 7 61 68 91 88",
+          "website": null,
+          "rating": 4.0,
+          "rating_count": 13,
+          "place_id": "ChIJ5ZFgqPKQVk0R9ReTkAOQ_u8",
+          "description": "Les Compagnons De La Couverture sont implantés Avenue des États Unis dans le 63000, joignables 24h/24 et 7 jours sur 7. Avec 13 avis et une note de 4/5, l'entreprise propose un diagnostic gratuit à domicile et un service couvrant la rénovation complète, l'application de produit hydrofuge et le conseil sur les coloris de tuiles. Les retours clients sont globalement positifs sur le sérieux des chantiers et la transparence des devis. À considérer pour les propriétaires clermontois cherchant un acteur structuré, en privilégiant un cadre contractuel clair avec validation des étapes pour sécuriser le chantier."
+        },
+        {
+          "name": "SPL Couverture",
+          "address": "55 Rue du Cheval, 63100 Clermont-Ferrand, France",
+          "phone": "+33 7 49 18 05 56",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 31,
+          "place_id": "ChIJSUGvBEUZ90cRkENsqhrfHoA",
+          "description": "SPL Couverture est implantée Rue du Cheval dans le 63100, ouverte du lundi au samedi (7h-19h, 17h30 le samedi). Avec 31 avis et une excellente note, M. Lopes est apprécié pour sa patience et son respect des biens. Les prestations couvrent le démoussage profond, la réparation d'étanchéité ciblée, le remplacement de faîtages et l'application d'hydrofuge coloré. L'équipe est ponctuelle et explique chaque étape lors du devis. Un excellent choix pour les propriétaires clermontois souhaitant une remise en état complète d'une toiture délaissée depuis longtemps, avec un suivi pédagogique du chantier."
+        }
+      ]
+    },
+    {
+      "city": "Le Mans",
+      "department": "72",
+      "slug": "le-mans",
+      "url": "https://le-mans.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "K.v Couvreur 72 Le Mans",
+          "address": "55 bis Rue de Ballon, 72100 Le Mans, France",
+          "phone": "+33 7 66 59 45 16",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 177,
+          "place_id": "ChIJOfLYML2J4kcRibP3xKu7l38",
+          "description": "K.v Couvreur 72 est implantée Rue de Ballon dans le 72100, joignable 24h/24 et 7 jours sur 7. Avec 177 avis et une excellente note, c'est l'un des couvreurs les plus actifs de la Sarthe. Les prestations couvrent la couverture, l'étanchéité, la charpente, le démoussage de toiture, la zinguerie et les gouttières. L'équipe est saluée pour le respect des délais et la propreté du chantier. Quelques avis isolés témoignent d'expériences moins satisfaisantes : il est recommandé de bien cadrer le devis et valider les étapes intermédiaires. Un acteur de référence à Le Mans pour les chantiers de couverture complets."
+        },
+        {
+          "name": "Simonneau Couvertures - Couvreur Le Mans",
+          "address": "29 Rue Honoré Daumier, 72100 Le Mans, France",
+          "phone": "+33 7 63 78 04 77",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 207,
+          "place_id": "ChIJP4ogAnGP4kcRHor3OaGuatE",
+          "description": "Simonneau Couvertures est implantée Rue Honoré Daumier dans le 72100, ouverte du lundi au samedi de 8h à 20h30. Avec 207 avis et une excellente note, l'entreprise dirigée par M. Simonneau et John est l'une des structures les plus établies de la Sarthe. Les prestations couvrent la réparation post-tempête (faîtage), le nettoyage, le remplacement de tuiles et la rénovation. M. Simonneau est apprécié pour sa pédagogie et sa sympathie. À noter quelques retours sur des délais de SAV sur pièces spécifiques. Une référence à recommander pour les propriétaires manceaux cherchant un acteur historique."
+        },
+        {
+          "name": "LJ Couverture - Couvreur Le Mans",
+          "address": "5 Rue de la Paix, 72190 Coulaines, France",
+          "phone": "+33 6 28 57 31 96",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 134,
+          "place_id": "ChIJC2Se3P6J4kcRx6-vZL74yd8",
+          "description": "LJ Couverture est implantée Rue de la Paix à Coulaines (72190), aux portes du Mans, ouverte 7 jours sur 7 en horaires très étendus (jusqu'à 23h30). Avec 134 avis et une note parfaite, l'entreprise se positionne sur la recherche de fuite, le nettoyage, l'étanchéité, le traitement de charpente et la réparation rapide. Les retours sont contrastés sur certains chantiers complexes, mais la majorité des avis louent la réactivité, la clarté des explications et le travail soigné. Une option à recommander pour les propriétaires manceaux cherchant un acteur disponible en quasi-permanence."
+        },
+        {
+          "name": "Experprorenov 72",
+          "address": "40 Rue Saint-André, 72100 Le Mans, France",
+          "phone": "+33 6 45 44 33 77",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 278,
+          "place_id": "ChIJ-1ZQR72P4kcRuJBUVowphqs",
+          "description": "Experprorenov 72 est implantée Rue Saint-André dans le 72100, ouverte 7 jours sur 7 (8h-22h en semaine, 9h-20h le samedi, dimanche matin). Avec 278 avis et une excellente note, c'est probablement le couvreur le plus actif du Mans. Spécialisée dans la couverture, la charpente, la recherche de fuite et l'application de résine d'étanchéité sur toiture. Quelques retours négatifs récents appellent à la vigilance sur les devis. La majorité des clients soulignent le professionnalisme et le respect des délais. Une option à considérer pour les propriétaires sarthois, en privilégiant un cadrage contractuel rigoureux."
+        },
+        {
+          "name": "Mr Delage Couvreur Sarthe",
+          "address": "94 Bd Jean Yves Chapalain, 72100 Le Mans, France",
+          "phone": "+33 6 16 98 17 61",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 100,
+          "place_id": "ChIJOxQhhwuP4kcRPrIXYINe8Co",
+          "description": "Mr Delage est implanté Boulevard Jean Yves Chapalain dans le 72100, ouvert 7 jours sur 7 de 7h à 23h. Avec 100 avis et une excellente note, l'artisan se distingue par sa polyvalence sur les toitures fatiguées : faîtages, tuiles cassées, travaux de ciment, gouttières et nettoyage offert en bonus. Les devis sont rapides, les tarifs justes et respectés, et la communication facile (téléphone, SMS). Octobre 2025 : restauration d'une toiture très dégradée saluée par les clients. Un excellent profil à recommander pour les propriétaires manceaux cherchant un artisan exceptionnel et accessible."
+        },
+        {
+          "name": "France Renov",
+          "address": "82 Rue du Capitaine Guynemer, 72100 Le Mans, France",
+          "phone": "+33 6 22 28 31 10",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 131,
+          "place_id": "ChIJv86o6bMrCEgRf5HHgjI36Sc",
+          "description": "France Renov est implantée Rue du Capitaine Guynemer dans le 72100, joignable 24h/24 et 7 jours sur 7. Avec 131 avis et une note parfaite, l'entreprise se distingue par sa vitesse d'exécution (rénovation complète d'une toiture en seulement deux jours) et l'absence de frais cachés. L'équipe est ponctuelle chaque matin et travaille intensément. Les prestations couvrent la rénovation de toiture, le ravalement de façade avec finitions précises (faîtages droits, solins impeccables, nettoyage final). Une excellente option pour les propriétaires manceaux pressés et exigeants sur les finitions."
+        },
+        {
+          "name": "Toiture Pro Service",
+          "address": "22 Rue François Monier, 72000 Le Mans, France",
+          "phone": "+33 6 36 47 16 76",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 38,
+          "place_id": "ChIJX7r5XySP4kcR4yEAL3m5oVc",
+          "description": "Toiture Pro Service est implantée Rue François Monier dans le 72000, joignable 24h/24 du lundi au samedi. Avec 38 avis et une note parfaite, M. Sedan se distingue par son sérieux, sa ponctualité et son sens du conseil. Les prestations incluent le démoussage de toiture, le ravalement de façade et la protection des abords pendant les chantiers (plantes, mobilier). La relation client est cordiale et le traitement final laisse les chantiers propres. Un artisan fiable à recommander pour les propriétaires manceaux cherchant un prestataire à taille humaine pour l'entretien régulier de leur bien."
+        },
+        {
+          "name": "Ernest Pro Couverture",
+          "address": "21 Rue des Écureuils, 72100 Le Mans, France",
+          "phone": "+33 6 44 35 41 56",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 27,
+          "place_id": "ChIJV0fDO1CP4kcRNxJpQyUdZkU",
+          "description": "Ernest Pro Couverture est implantée Rue des Écureuils dans le 72100, ouverte du lundi au samedi de 8h à 19h30. Avec 27 avis et une bonne note, l'entreprise se positionne sur la rénovation complète, le remplacement de tuiles endommagées et la remise en état d'étanchéité. Les chantiers sont menés avec professionnalisme, ponctualité et soin. L'équipe est saluée pour sa réactivité aux questions client. Une option à recommander pour les propriétaires de l'est manceau cherchant un partenaire compétent et disponible, capable de gérer aussi bien les interventions ponctuelles que les chantiers de rénovation complète."
+        },
+        {
+          "name": "Chris Couverture",
+          "address": "40 Rue Saint-André, 72100 Le Mans, France",
+          "phone": "+33 6 52 43 17 61",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 93,
+          "place_id": "ChIJEbK-u-SP4kcRzeEVeltkJ0Y",
+          "description": "Chris Couverture est implantée Rue Saint-André dans le 72100, ouverte du lundi au samedi de 8h à 20h. Avec 93 avis et une excellente note, M. Cristol (Souany) se distingue par un accueil téléphonique soigné, des devis détaillés avec explications claires et des tarifs compétitifs. Les prestations couvrent la détection et réparation de fuite, l'imperméabilisation et la rénovation. L'équipe est attentive aux besoins et budgets du client. Un excellent rapport qualité-prix à recommander pour les propriétaires manceaux cherchant un partenaire transparent sur les coûts et compétent techniquement."
+        },
+        {
+          "name": "Prestige Renov - Couvreur Le Mans",
+          "address": "2 Rue Vauban, 72100 Le Mans, France",
+          "phone": "+33 7 83 86 19 24",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 14,
+          "place_id": "ChIJPfNoJWuP4kcRgbOY2DYjv3w",
+          "description": "Prestige Renov est implantée Rue Vauban dans le 72100, joignable 7 jours sur 7 de 6h30 à 23h. Avec 14 avis et une note parfaite, l'entreprise se distingue par sa réactivité sur les urgences (fuite, problème de cheminée) avec résolution rapide et efficace. Les prestations couvrent également le démoussage de toiture, le traitement, la rénovation de façade. L'équipe est saluée pour sa sympathie et son accessibilité. Une option à recommander pour les propriétaires manceaux cherchant un prestataire jeune et dynamique disponible en horaires très étendus, capable d'intervenir rapidement sur les problèmes ponctuels."
+        }
+      ]
+    },
+    {
+      "city": "Brest",
+      "department": "29",
+      "slug": "brest",
+      "url": "https://brest.entreprises-pro.fr/",
+      "note": "8 couvreurs uniques remontés par Google Places. Recherches complémentaires possibles pour atteindre 10.",
+      "couvreurs": [
+        {
+          "name": "Toit'Urien",
+          "address": "25 Rue de la Fraternité, 29200 Brest, France",
+          "phone": "+33 6 48 34 38 08",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 110,
+          "place_id": "ChIJ8-uEy9S7FkgRzzzWH18umOc",
+          "description": "Toit'Urien est implantée Rue de la Fraternité dans le 29200, ouverte du lundi au vendredi de 8h à 18h. Avec 110 avis et une note parfaite, c'est l'un des couvreurs les plus reconnus du Finistère nord. L'entreprise gère les rénovations complètes (notamment sur Le Relecq-Kerhuon), les remplacements de Velux, les interventions post-tempête Ciaran (sécurisation et remise en état de toitures en zinc arrachées). Les chantiers sont suivis sur Instagram. Un excellent profil à recommander pour les propriétaires brestois cherchant un partenaire technique, communicatif et plébiscité, particulièrement sur les toitures sinistrées."
+        },
+        {
+          "name": "Toit Mon Toit",
+          "address": "43 Rue de Gouesnou, 29200 Brest, France",
+          "phone": "+33 6 52 21 37 84",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 100,
+          "place_id": "ChIJ1QbqlVi7FkgRcE9ba06aNzM",
+          "description": "Toit Mon Toit est implantée Rue de Gouesnou dans le 29200, ouverte du lundi au samedi de 8h à 18h. Avec 100 avis et une excellente note, l'entreprise rayonne sur tout le Finistère : Telgruc-sur-Mer, Quimper, Plouguerneau, Concarneau. Les prestations couvrent la rénovation complète, le démoussage, la pose de Velux et l'entretien préventif. L'équipe est saluée pour sa réactivité, son professionnalisme et l'accompagnement personnalisé sur chaque projet. Un acteur mobile à recommander pour les propriétaires brestois et du Finistère en général cherchant un partenaire fiable pour leurs chantiers sur résidences principales ou secondaires."
+        },
+        {
+          "name": "RDT Couverture",
+          "address": "25 Rue Félix le Dantec, 29200 Brest, France",
+          "phone": "+33 7 83 65 70 09",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 83,
+          "place_id": "ChIJu5-ZXSCRrEIRhvoysZfsK5o",
+          "description": "RDT Couverture est implantée Rue Félix le Dantec dans le 29200, ouverte du lundi au samedi matin. Avec 83 avis et une excellente note, M. Roudaut se distingue par sa réactivité sur les infiltrations d'eau (rappel immédiat, devis rapide sur site), ses conseils pour limiter la facture client et son sens du dépannage en réseau (capacité à mobiliser des collègues quand le délai est trop urgent). Un artisan transparent et fiable à recommander pour les propriétaires brestois cherchant un prestataire orienté solution, dont la priorité est de résoudre le problème plutôt que de gonfler la facture."
+        },
+        {
+          "name": "TS Concept Rénovation",
+          "address": "6 Rue de Porstrein, 29200 Brest, France",
+          "phone": "+33 6 81 58 68 47",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 55,
+          "place_id": "ChIJ8ZDnDbhFBkgRKokp72hJ7A0",
+          "description": "TS Concept Rénovation est implantée Rue de Porstrein dans le 29200, ouverte 7 jours sur 7 de 7h30 à 21h30. Avec 55 avis et une bonne note, Stany Toutain se distingue par sa spécialisation sur les toitures en ardoise typiques de la région brestoise : repérage d'ardoises fissurées avant infiltration, remplacement et nettoyage complet. Les devis sont clairs, les délais respectés, les chantiers menés rapidement et proprement. Un artisan disponible 7j/7, à recommander pour les propriétaires brestois ayant des toitures en ardoise nécessitant un suivi technique régulier et une expertise spécifique."
+        },
+        {
+          "name": "Brest Couverture",
+          "address": "390 Rte de Penety, 29850 Gouesnou, France",
+          "phone": "+33 6 83 92 82 64",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 10,
+          "place_id": "ChIJjdIBq_u7FkgRdefMUwiEpGM",
+          "description": "Brest Couverture est implantée Route de Penety à Gouesnou (29850), aux portes de Brest, joignable 24h/24 et 7 jours sur 7. Avec 10 avis et une excellente note, M. Bertaux et son collègue se distinguent par leur réactivité (intervention post-tempête Ciaran), leur capacité à se déplacer hors agglomération brestoise et la propreté des chantiers. Les prestations couvrent le remplacement de rives, d'ardoises, les chapeaux de cheminée et les gouttières. Une option à recommander pour les propriétaires du nord brestois cherchant un acteur de proximité, capable d'intervenir rapidement sans frais de déplacement excessifs."
+        },
+        {
+          "name": "RD Rénovation",
+          "address": "2 Rue Albert Rolland, 29200 Brest, France",
+          "phone": "+33 6 06 54 96 80",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 20,
+          "place_id": "ChIJT-RKcNO5FkgRxATdfrNzqwM",
+          "description": "RD Rénovation est implantée Rue Albert Rolland dans le 29200, ouverte du mardi au vendredi (8h-20h) et le samedi (9h-19h30). Avec 20 avis et une note parfaite, l'entreprise se positionne sur la double compétence couverture et peinture, particulièrement adaptée aux ravalements de façade combinés à des interventions de toiture. Les prestations couvrent l'inspection pré-achat avec rapport détaillé, la pose de gouttières neuves esthétiques, la réparation post-tempête. Un excellent profil pour les propriétaires brestois préparant un achat ou souhaitant une rénovation extérieure cohérente combinant toiture et façade."
+        },
+        {
+          "name": "RM Toiture",
+          "address": "74 Bd Commandant Mouchotte, 29200 Brest, France",
+          "phone": "+33 6 66 00 67 26",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 47,
+          "place_id": "ChIJlV8YHmPkSAcRTekj0JDafQk",
+          "description": "RM Toiture est implantée Boulevard Commandant Mouchotte dans le 29200, ouverte du lundi au samedi de 8h à 20h30. Avec 47 avis et une excellente note, l'entreprise est saluée pour sa réactivité post-tempête (Ciaran), avec moins de trois semaines entre le premier appel et la fin du chantier de rénovation, devis détaillé incluant photos avant/après. Les prestations couvrent également le débouchage de gouttières, la vérification de zinguerie et le resserrement des soudures. Un acteur fiable à recommander pour les propriétaires brestois cherchant un partenaire réactif sur les chantiers post-sinistre."
+        },
+        {
+          "name": "Folgar Couverture SARL",
+          "address": "210 Rue Romaine, 29290 Milizac-Guipronvel, France",
+          "phone": "+33 2 98 01 22 42",
+          "website": null,
+          "rating": 4.5,
+          "rating_count": 60,
+          "place_id": "ChIJsyD4tYC7FkgRkhZYWv-dVmM",
+          "description": "Folgar Couverture est implantée Rue Romaine à Milizac-Guipronvel (29290), ouverte en horaires de bureau du lundi au vendredi. Avec 60 avis et une bonne note, l'entreprise propose un suivi quotidien avec photos commentées des travaux réalisés (utilisant terminologie commune et technique pour faciliter la compréhension). L'équipe (Anthony, Vincent, Baptiste l'apprenti) est saluée pour sa politesse, sa ponctualité et son organisation. À noter quelques cas isolés de soucis post-chantier sur l'isolation, ce qui appelle à bien spécifier les attentes dans le devis. Une option pour les propriétaires brestois cherchant un acteur structuré."
+        }
+      ]
+    },
+    {
+      "city": "Tours",
+      "department": "37",
+      "slug": "tours",
+      "url": "https://tours.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Rénovation Chardelin Tours",
+          "address": "6 Rue d'Entraigues, 37000 Tours, France",
+          "phone": "+33 7 62 37 05 72",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 5,
+          "place_id": "ChIJsbqUw33V_EcRWr85ef78TMk",
+          "description": "Rénovation Chardelin est implantée Rue d'Entraigues dans le 37000, ouverte du lundi au samedi de 7h à 20h. Avec 5 avis et une note parfaite, cette jeune et dynamique entreprise se positionne sur le nettoyage de gouttières, la peinture de toiture, le remplacement de soffites PVC et la rénovation de façade. Les chantiers sont menés rapidement, avec des résultats visiblement transformatifs (toitures comme neuves). Une option à recommander pour les propriétaires tourangeaux cherchant un acteur émergent avec une vraie envie de bien faire, capable de combiner plusieurs prestations sur un même chantier d'embellissement extérieur."
+        },
+        {
+          "name": "Artisan Renov Toiture Couvreur 37",
+          "address": "15 Pl. Michelet, 37000 Tours, France",
+          "phone": "+33 7 59 78 03 63",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 60,
+          "place_id": "ChIJR9y7LNXV_EcRALjqKVPcr_c",
+          "description": "Artisan Renov Toiture est implantée Place Michelet dans le 37000, ouverte 7 jours sur 7 de 7h à 21h (le dimanche jusqu'à 14h). Avec 60 avis et une excellente note, l'équipe dirigée par Stéphane se distingue par sa réactivité sur les fuites d'urgence et sa pédagogie sur les solutions techniques. Les prestations couvrent la remise en état complète, le remplacement de faîtages par closoirs anti-infiltration, le diagnostic précis des problèmes. Un excellent profil à recommander pour les propriétaires tourangeaux excédés par des infiltrations chroniques cherchant un partenaire technique pour résoudre définitivement le problème."
+        },
+        {
+          "name": "Kevin Couverture - Couvreur Tours",
+          "address": "58 Rue George Sand, 37000 Tours, France",
+          "phone": "+33 7 70 18 16 23",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 105,
+          "place_id": "ChIJ59c79ffV_EcRwkJT8NoRd9o",
+          "description": "Kevin Couverture est implantée Rue George Sand dans le 37000, ouverte 7 jours sur 7 de 7h à 20h. Avec 105 avis et une excellente note, cette entreprise familiale (Kevin et son père) se positionne sur les étanchéités de cheminée, la pose de chapeaux inox, le remplacement d'ardoises fissurées sans surcoût et le désamiantage rapide. Les retraitements et travaux additionnels sont souvent offerts en bonus. Un excellent profil familial à recommander pour les propriétaires tourangeaux cherchant un acteur honnête, attentif au client et capable de combiner réparation et entretien sur une même intervention."
+        },
+        {
+          "name": "Weiss Couverture - Couvreur Tours",
+          "address": "5 Sq. Rodin, 37000 Tours, France",
+          "phone": "+33 6 06 67 03 84",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 112,
+          "place_id": "ChIJ4cXiNcLV_EcRhFHfYlx0tQg",
+          "description": "Weiss Couverture est implantée Square Rodin dans le 37000, ouverte 7 jours sur 7 de 8h à 21h. Avec 112 avis et une note parfaite, l'entreprise dirigée par Mario se positionne sur l'urgence, la rénovation complète et le nettoyage de toiture. Les chantiers couvrent Plumereau (ardoise), Joué-lès-Tours, et les extensions de maison avec coordination charpentier-couvreur. L'équipe est ponctuelle, soigneuse et adapte le planning aux contraintes du client. Un acteur à recommander pour les propriétaires tourangeaux souhaitant un partenaire premium pour des projets complets nécessitant cohérence et finitions de haute qualité."
+        },
+        {
+          "name": "Couverture de Tradition - Couvreur Tours",
+          "address": "8 Rue Honoré de Balzac, 37000 Tours, France",
+          "phone": "+33 7 45 14 32 90",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 104,
+          "place_id": "ChIJZY5FSDTV_EcRb3KgDtVVNBs",
+          "description": "Couverture de Tradition est implantée Rue Honoré de Balzac dans le 37000, ouverte 7 jours sur 7 de 8h à 20h30. Avec 104 avis et une note parfaite, l'entreprise se distingue par sa spécialisation sur les toitures anciennes : conseils adaptés aux maisons à charpentes vieillissantes, isolation thermique adaptée, démoussage spectaculaire (Joué-lès-Tours). Les chantiers sont menés dans les délais, avec un nettoyage quotidien et un budget respecté. Un acteur familial à recommander pour les propriétaires tourangeaux possédant des biens anciens et nécessitant un partenaire respectueux du patrimoine architectural local."
+        },
+        {
+          "name": "GJ Rénovation",
+          "address": "1 bis Mail David d'Angers, 37000 Tours, France",
+          "phone": "+33 6 21 44 95 35",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 72,
+          "place_id": "ChIJR1GrOhrV_EcRT0q8kRbxGlE",
+          "description": "GJ Rénovation est implantée Mail David d'Angers dans le 37000, ouverte du lundi au samedi de 8h à 20h. Avec 72 avis et une excellente note, Johnny se distingue par sa capacité à corriger les défauts de pose des prédécesseurs (gouttières aux mauvaises pentes, isolation insuffisante). Les chantiers couvrent Saint-Pierre-des-Corps, La Riche, Tours centre, avec une expertise reconnue sur les toitures déneigées post-tempête. Un excellent profil à recommander pour les propriétaires tourangeaux ayant des problèmes récurrents non résolus par d'autres prestataires : Johnny apporte un vrai diagnostic technique."
+        },
+        {
+          "name": "Les Toitures Val-de-Loire",
+          "address": "58 Rue George Sand, 37000 Tours, France",
+          "phone": "+33 6 95 54 46 84",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 70,
+          "place_id": "ChIJrW9N8ukv_UcRtYjDoL9VJS4",
+          "description": "Les Toitures Val-de-Loire sont implantées Rue George Sand dans le 37000, joignables 24h/24 et 7 jours sur 7. Avec 70 avis et une note parfaite, l'entreprise se positionne sur les rénovations soignées avec solutions sur mesure, finitions impeccables et respect strict des délais. La double compétence couverture-peinture permet des chantiers extérieurs cohérents. L'accueil client est chaleureux, les explications claires et la disponibilité réelle. Un acteur de référence à recommander pour les propriétaires tourangeaux exigeants cherchant un partenaire structuré pour des projets de qualité durable."
+        },
+        {
+          "name": "Acouvert",
+          "address": "17 Rue du Dr Fournier, 37000 Tours, France",
+          "phone": "+33 2 47 44 61 44",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 37,
+          "place_id": "ChIJP9aw9jbU_EcRsnPQbIzlwe0",
+          "description": "Acouvert est implantée Rue du Dr Fournier dans le 37000, ouverte du lundi au vendredi de 8h à 17h. Avec 37 avis et une note parfaite, c'est l'une des entreprises de couverture les plus établies sur Tours (plus de 30 ans d'activité). Dirigée par M. Duveau, elle se distingue par un service exceptionnel : les artisans aiment leur métier et proposent souvent des solutions complémentaires utiles au-delà de la demande initiale. Une option de référence à recommander pour les propriétaires tourangeaux et copropriétés cherchant un acteur historique avec une vraie maîtrise du métier et un sens du service rare."
+        },
+        {
+          "name": "Ashi - Calvez Couverture",
+          "address": "6 Rue d'Entraigues, 37000 Tours, France",
+          "phone": "+33 2 44 02 51 88",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 44,
+          "place_id": "ChIJSSvyoRXV_EcRM1ZgtnmfLnk",
+          "description": "Calvez Couverture (Ashi) est implantée Rue d'Entraigues dans le 37000, ouverte 7 jours sur 7 de 7h30 à 19h. Avec 44 avis et une excellente note, l'entreprise se distingue par une approche d'inspection complète et de transparence (analyses honnêtes sans argumentaire commercial superflu). Les prestations couvrent les rénovations partielles, l'intervention rapide post-intempéries (sécurisation des toitures), la pose de matériaux durables. Un acteur fiable à recommander pour les propriétaires tourangeaux ayant eu des mauvaises expériences avec d'autres prestataires et cherchant un partenaire vraiment professionnel."
+        },
+        {
+          "name": "DLCC David Loiseur Charpente Couverture",
+          "address": "29 Rue Avisseau, 37000 Tours, France",
+          "phone": "+33 2 47 66 84 23",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 20,
+          "place_id": "ChIJdal7pojV_EcRSW78LHRMcLs",
+          "description": "DLCC est implantée Rue Avisseau dans le 37000, ouverte du lundi au vendredi de 7h30 à 18h. Avec 20 avis et une excellente note, M. Loiseur se distingue par la double compétence charpente et couverture, particulièrement précieuse sur les rénovations d'ardoise complète : son entreprise réalise les chantiers en 3 mois là où la concurrence demande 6 mois, et à des tarifs plus accessibles. L'avantage clé : M. Loiseur et son employé interviennent personnellement (pas d'équipes mouvantes). Un excellent profil à recommander pour les propriétaires tourangeaux cherchant un partenaire stable et efficace pour des chantiers d'envergure."
+        }
+      ]
+    },
+    {
+      "city": "Amiens",
+      "department": "80",
+      "slug": "amiens",
+      "url": "https://amiens.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "Les Compagnons Prin",
+          "address": "72 Rue des Jacobins, 80000 Amiens, France",
+          "phone": "+33 6 16 16 98 19",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 84,
+          "place_id": "ChIJwQ6inz5PkWMRwDXE3XA8HJo",
+          "description": "Les Compagnons Prin sont implantés Rue des Jacobins dans le 80000, ouverts 7 jours sur 7 en horaires étendus (jusqu'à 22h). Avec 84 avis et une note parfaite, l'entreprise se positionne sur la réparation rapide de tuiles cassées, les zones fragilisées et la rénovation d'envergure. À noter quelques avis isolés évoquant des devis très élevés pour des projets complexes (cheminées + charpente) : il est recommandé de demander plusieurs devis comparatifs et de bien valider chaque ligne. Une option pour les propriétaires amiénois cherchant un acteur disponible en horaires étendus, avec un cadrage contractuel rigoureux en amont."
+        },
+        {
+          "name": "Cabuzel Couverture",
+          "address": "3 Rue Fra Angelico, 80080 Amiens, France",
+          "phone": "+33 3 22 93 78 67",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 67,
+          "place_id": "ChIJ4T19taOG50cRG9hekTl-xgk",
+          "description": "Cabuzel Couverture est implantée Rue Fra Angelico dans le 80080, ouverte du mardi au vendredi en horaires de bureau. Avec 67 avis et une bonne note, l'entreprise est appréciée pour les chantiers complexes (rénovation de toiture sur maisons anciennes, isolation par l'extérieur, pose de fenêtres de toit) avec tarifs raisonnables. Le chef de projet est parfois difficile à joindre (forte demande) mais les engagements sont tenus et les facturations strictement conformes aux devis. Un acteur à recommander pour les propriétaires amiénois souhaitant un partenaire technique pour des rénovations exigeantes sur du bâti ancien."
+        },
+        {
+          "name": "ETS Couvreur EGC Rénovation",
+          "address": "1 Rue Adéodat Lefevre, 80000 Amiens, France",
+          "phone": "+33 7 67 63 95 14",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 96,
+          "place_id": "ChIJAQCs-TeE50cRR96pqWq5yLQ",
+          "description": "EGC Rénovation (M. Gronier) est implantée Rue Adéodat Lefevre dans le 80000, ouverte du lundi au samedi de 9h à 20h. Avec 96 avis et une excellente note, l'entreprise se positionne sur la réparation, le nettoyage, la zinguerie et les recherches de fuite. M. Gronier se distingue par sa communication exemplaire avec envoi de photos avant et pendant les chantiers, des finitions soignées, le respect des délais et un conseil personnalisé. Un acteur à recommander pour les propriétaires amiénois souhaitant un suivi de chantier complet avec transparence visuelle sur les travaux réalisés."
+        },
+        {
+          "name": "Capron Couverture",
+          "address": "1 Bis All. du Vieux Berger, 80470 Saint-Sauveur, France",
+          "phone": "+33 3 22 43 05 13",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 128,
+          "place_id": "ChIJq4aGZAuE50cRKurhboRIeAY",
+          "description": "Capron Couverture est implantée Allée du Vieux Berger à Saint-Sauveur (80470), ouverte du lundi au vendredi de 8h à 18h30. Avec 128 avis et une excellente note, l'entreprise dirigée par M. et Mme Capron se distingue par sa polyvalence : remplacement de toitures fibrociment par panneaux Ondatherm, rénovations complètes avec isolation, pose de Velux. Les chantiers sont menés rapidement même en centre-ville confiné, dans les délais et dans les budgets. Une option à recommander pour les propriétaires amiénois et de la périphérie (Saint-Sauveur, Pont-de-Metz) cherchant un acteur historique et polyvalent."
+        },
+        {
+          "name": "ETS Gronier Père et Fils",
+          "address": "1 Rue Adéodat Lefevre, 80000 Amiens, France",
+          "phone": "+33 6 18 29 04 32",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 65,
+          "place_id": "ChIJx5P-eSWN3UcRgj2gbl5H7a8",
+          "description": "ETS Gronier Père et Fils est implantée Rue Adéodat Lefevre dans le 80000, ouverte du lundi au samedi de 7h30 à 19h. Avec 65 avis et une excellente note, l'entreprise familiale rayonne sur Amiens, Vignacourt, Longueau, Camon, Boves et Dury. Spécialisée dans la couverture, la zinguerie, la pose de Velux (avec volets roulants solaires), les gouttières et le bac acier. Les chantiers sur charpentes anciennes sont particulièrement bien menés. Un acteur de référence à recommander pour les propriétaires de la métropole amiénoise cherchant un partenaire familial avec une longue expérience locale."
+        },
+        {
+          "name": "MT Bâtiment - Couvreur Amiens",
+          "address": "255 Rue de Dreuil, 80000 Amiens, France",
+          "phone": "+33 6 44 78 48 51",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 13,
+          "place_id": "ChIJxQ_IRsGD50cR69-hogov_-M",
+          "description": "MT Bâtiment est implantée Rue de Dreuil dans le 80000, ouverte du lundi au samedi de 8h à 20h. Avec 13 avis et une note parfaite, l'entreprise se positionne sur la rénovation rapide et propre de zinguerie, le nettoyage de toiture et les remises en état. L'équipe est saluée pour son professionnalisme, sa réactivité et le sérieux du suivi. Une option à recommander pour les propriétaires amiénois cherchant un acteur émergent fiable avec une vraie disponibilité et un excellent rapport qualité-prix, capable d'enchaîner plusieurs prestations sur un même chantier d'embellissement extérieur."
+        },
+        {
+          "name": "Metropole Couverture",
+          "address": "5 Rue de la Vassellerie, 80080 Amiens, France",
+          "phone": "+33 3 22 42 75 47",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 76,
+          "place_id": "ChIJI1GhHJSF50cR-JDI9ZjU1Qc",
+          "description": "Metropole Couverture est implantée Rue de la Vassellerie dans le 80080, ouverte du lundi au vendredi de 8h à 19h30. Avec 76 avis et une excellente note, l'entreprise dirigée par Clément dispose d'un équipement haut de gamme (nacelles, monte-charge, fourgons) qui permet des chantiers d'envergure (nouvelles constructions, rénovations complètes). Les prestations couvrent également le scellement cuivre autour des Velux et les interventions post-tempête en moins de 48h. Un acteur structuré à recommander pour les propriétaires amiénois ou promoteurs cherchant un partenaire industriel équipé."
+        },
+        {
+          "name": "IM Couverture",
+          "address": "5 Chem. d'Argoeuves, 80000 Amiens, France",
+          "phone": "+33 7 84 92 14 40",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 35,
+          "place_id": "ChIJNX6_laXckioRlirpQYkpR8c",
+          "description": "IM Couverture est implantée Chemin d'Argoeuves dans le 80000, ouverte 7 jours sur 7 de 8h30 à 20h30. Avec 35 avis et une excellente note, l'entreprise se distingue par sa réactivité d'urgence (intervention même le soir pour une fuite à 19h), ses tarifs très raisonnables et le sérieux du travail. Les chantiers sont menés en sous-traitance avec d'autres professionnels du bâtiment, ce qui élargit le réseau de compétences. Un acteur à recommander pour les propriétaires amiénois cherchant un partenaire disponible le soir et le week-end, ainsi que pour les artisans cherchant un sous-traitant fiable."
+        },
+        {
+          "name": "Perfect'Toit",
+          "address": "45 Rue Jacques Prévert, 80090 Amiens, France",
+          "phone": "+33 7 56 87 70 56",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 24,
+          "place_id": "ChIJtwRqvlXXVS8RVYiIGDhrKfU",
+          "description": "Perfect'Toit est implantée Rue Jacques Prévert dans le 80090, ouverte 6 jours sur 7 (jusqu'à 20h en semaine). Avec 24 avis et une note parfaite, l'entreprise dirigée par M. et Mme Pezim (avec Johan en équipe) se positionne sur les rénovations complètes en ardoise naturelle avec isolation, la rénovation de terrasses en zinc, les gouttières neuves et les murets. Les tarifs sont compétitifs et les chantiers menés sous excellentes conditions. Un acteur à recommander pour les propriétaires amiénois souhaitant un partenaire technique pour des projets multi-matériaux (ardoise, zinc, isolation) avec une vraie cohérence d'ensemble."
+        },
+        {
+          "name": "Bayer Couverture Amiens",
+          "address": "5 All. des Jachères, 80000 Amiens, France",
+          "phone": "+33 7 87 13 94 78",
+          "website": null,
+          "rating": 4.6,
+          "rating_count": 18,
+          "place_id": "ChIJjXME5XiD50cR8nUv078yxD0",
+          "description": "Bayer Couverture est implantée Allée des Jachères dans le 80000, joignable 7 jours sur 7 de 8h à 18h30. Avec 18 avis et une bonne note, M. Bayer se distingue par sa réactivité en période estivale (lorsque les autres prestataires sont indisponibles) et ses tarifs raisonnables. Les prestations couvrent la dépose et réfection de toitures en zinc, particulièrement utiles pour les bailleurs gérant des fuites en location. Un acteur à recommander pour les propriétaires et investisseurs amiénois cherchant un partenaire abordable pour des interventions ponctuelles, notamment pendant les périodes où les autres acteurs sont saturés."
+        }
+      ]
+    },
+    {
+      "city": "Annecy",
+      "department": "74",
+      "slug": "annecy",
+      "url": "https://annecy.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "PJ Couvreur Annecy",
+          "address": "5 Av. de Chevêne, 74000 Annecy, France",
+          "phone": "+33 4 58 10 55 25",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 146,
+          "place_id": "ChIJlapaytGFi0cRPn1wzB-iiaQ",
+          "description": "PJ Couvreur Annecy est implantée Avenue de Chevêne dans le 74000, joignable 24h/24 et 7 jours sur 7. Avec 146 avis et une note parfaite, c'est l'un des couvreurs les plus actifs de Haute-Savoie. L'entreprise se positionne sur les chantiers complets de toiture en région montagneuse (charges neige, contraintes thermiques importantes), de la première consultation à l'inspection finale. Les prestations sont menées avec professionnalisme et fluidité du process. Un acteur structuré à recommander pour les propriétaires annéciens et de la couronne lac (Veyrier, Sevrier, Annecy-le-Vieux) cherchant un partenaire reconnu et plébiscité."
+        },
+        {
+          "name": "Leman Toiture",
+          "address": "129 Av. de Genève, 74000 Annecy, France",
+          "phone": "+33 4 50 38 60 94",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 149,
+          "place_id": "ChIJVd0N8F6Fi0cRTS-PIg4R7ZA",
+          "description": "Leman Toiture est implantée Avenue de Genève dans le 74000, joignable 24h/24 du lundi au samedi. Avec 149 avis et une note parfaite, c'est l'un des couvreurs de référence du bassin annécien. L'entreprise familiale se distingue par la transparence des devis (inspection et conseil gratuits sur place), la prise en charge rapide des fuites (notamment en garage avec risque électrique) et le démoussage récurrent pour clients fidèles. La communication client est saluée comme exemplaire. Une option à recommander pour les propriétaires annéciens cherchant un acteur familial réactif et hautement professionnel."
+        },
+        {
+          "name": "CDF Couverture",
+          "address": "5 Rue de l'Industrie, 74000 Annecy, France",
+          "phone": "+33 6 18 95 24 10",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 109,
+          "place_id": "ChIJFeBheQ0LsQ8RWvwnriLMbBI",
+          "description": "CDF Couverture est implantée Rue de l'Industrie dans le 74000, joignable 24h/24 et 7 jours sur 7. Avec 109 avis et une note parfaite, l'entreprise propose une triple compétence couverture, peinture et entrepreneur général. Les prestations couvrent la charpente, le démoussage, l'isolation thermique (avec amélioration sensible du confort), la rénovation et le nettoyage soigné post-chantier. L'équipe est saluée pour ses conseils clairs et son respect du bien. Un acteur à recommander pour les propriétaires annéciens cherchant un partenaire global capable de gérer toiture + isolation + travaux annexes sur un même chantier."
+        },
+        {
+          "name": "Atelier Jean Couvreur Annecy",
+          "address": "52 Rue des Marquisats, 74000 Annecy, France",
+          "phone": "+33 4 58 10 55 26",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 77,
+          "place_id": "ChIJGQ2I1rEa40gR75NokzyoKKo",
+          "description": "Atelier Jean Couvreur est implantée Rue des Marquisats dans le 74000, joignable 24h/24 et 7 jours sur 7. Avec 77 avis et une excellente note, l'entreprise rayonne sur le centre-ville et les rives du lac d'Annecy. Disponible en permanence, elle propose un service couvrant la rénovation et les interventions d'urgence. Les retours clients sont concis mais unanimes sur la qualité (top, parfait, super). Une option à recommander pour les propriétaires du centre annécien et des Marquisats cherchant un acteur de proximité avec une disponibilité continue, idéal pour les interventions sur résidences ou pieds-à-terre lacustres."
+        },
+        {
+          "name": "Couvreur Annecy GD Renov",
+          "address": "4 Pass. de la Cathédrale, 74000 Annecy, France",
+          "phone": "+33 6 14 77 32 82",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 29,
+          "place_id": "ChIJ633Rx6_4ziMR97rj5r3avmY",
+          "description": "GD Renov est implantée Passage de la Cathédrale dans le 74000, ouverte du lundi au samedi de 8h30 à 19h. Avec 29 avis et une excellente note, l'entreprise se distingue par sa ponctualité, son devis transparent et la qualité d'exécution (toits comme neufs, démoussages avec bâchage de protection). Les chantiers complexes (recherche de fuite, sauvetage de charpente) sont menés avec professionnalisme. L'équipe est saluée pour sa pédagogie sur les traitements appliqués. Un acteur à recommander pour les propriétaires annéciens cherchant un partenaire structuré en plein centre-ville historique."
+        },
+        {
+          "name": "Couvreur Guerdener Kevin - Toitures GK",
+          "address": "7 Rue de Narvik, 74000 Annecy, France",
+          "phone": "+33 6 44 22 18 20",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 52,
+          "place_id": "ChIJY0BGuDHIEo8RyeUP6Ixpq4A",
+          "description": "Toitures GK est implantée Rue de Narvik dans le 74000, ouverte du lundi au samedi de 8h à 18h. Avec 52 avis et une note parfaite, M. Guerdener Kevin se distingue par sa prise en charge complète des projets : explications détaillées en amont, conseils sur projets futurs, accompagnement post-chantier. Les prestations couvrent le nettoyage, la peinture et les conseils sur les futures interventions. L'équipe est saluée pour sa sympathie et sa pédagogie. Un excellent profil à recommander pour les propriétaires annéciens souhaitant une vraie relation long terme avec leur couvreur, sur des prestations d'entretien régulier."
+        },
+        {
+          "name": "Couvreur Annecy",
+          "address": "1b Rue du Forum, 74000 Annecy, France",
+          "phone": "+33 7 56 96 52 21",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 3,
+          "place_id": "ChIJ2wBtn26Fi0cRNCkRIIbrDkw",
+          "description": "Couvreur Annecy est implantée Rue du Forum dans le 74000, joignable 24h/24 du lundi au samedi et le dimanche de 8h à 18h. Encore récente sur Google Business avec 3 avis mais une note parfaite, l'entreprise est saluée pour la qualité de ses chantiers et l'accueil chaleureux. Une option à considérer pour les propriétaires annéciens du centre cherchant un acteur émergent avec une vraie disponibilité, capable d'intervenir aussi bien sur les urgences que sur les chantiers planifiés. La proximité du Forum en fait un interlocuteur particulièrement accessible pour les habitants des quartiers Bonlieu et Hôtel de Ville."
+        },
+        {
+          "name": "PRO'GM Guerdener Marco - Couvreur Annecy",
+          "address": "7 Rue de Narvik, 74000 Annecy, France",
+          "phone": "+33 4 82 29 70 86",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 35,
+          "place_id": "ChIJjyJvqDKGtg8RvaXmPsbh90w",
+          "description": "PRO'GM Guerdener Marco est implantée Rue de Narvik dans le 74000, ouverte du lundi au samedi de 8h à 19h30. Avec 35 avis et une note parfaite, l'artisan se distingue par sa résolution efficace de problèmes en très peu de temps, son professionnalisme et la qualité d'exécution sur les rénovations de tuiles (résultats brillants comme neuves). Les chantiers sont menés rapidement avec une vraie expertise technique. Un excellent profil à recommander pour les propriétaires annéciens cherchant un artisan amical et hautement compétent, capable d'intervenir efficacement sur les chantiers de moyenne ampleur."
+        },
+        {
+          "name": "Les Compagnons du Devoir Annecy - Naveri",
+          "address": "7 Rue de Narvik, 74000 Annecy, France",
+          "phone": "+33 7 43 51 59 37",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 13,
+          "place_id": "ChIJNwMiyCGFi0cRk7Ake0UNONI",
+          "description": "Les Compagnons du Devoir (Naveri) est implantée Rue de Narvik dans le 74000, joignable 24h/24 et 7 jours sur 7. Avec 13 avis et une note parfaite, cette entreprise familiale se distingue par son expertise héritée de plusieurs années d'expérience (savoir-faire transmis), la rapidité d'intervention post-intempéries et la rigueur des chantiers. Les prestations couvrent la rénovation complète, la réparation de fuite avec diagnostic précis et l'inspection toiture. Un acteur historique à recommander pour les propriétaires annéciens cherchant un partenaire reconnu pour son savoir-faire artisanal et sa disponibilité continue."
+        },
+        {
+          "name": "Couvreur Annecy 74",
+          "address": "15 Rue de la Paix, 74000 Annecy, France",
+          "phone": "+33 4 89 41 07 79",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 6,
+          "place_id": "ChIJk3zGvxiPi0cRusydIGovuAU",
+          "description": "Couvreur Annecy 74 est implantée Rue de la Paix dans le 74000, ouverte du lundi au samedi de 8h à 20h. Avec 6 avis et une note parfaite, l'entreprise se positionne sur le remplacement de gouttières en délais courts, la maintenance et la réparation de toitures sinistrées, ainsi que la rénovation de charpente. Les conseils sur le choix des matériaux sont salués. Une option à recommander pour les propriétaires annéciens cherchant un acteur émergent fiable avec des compétences couverture + charpente, capable de proposer un accompagnement matériaux adapté au climat montagneux."
+        }
+      ]
+    },
+    {
+      "city": "Limoges",
+      "department": "87",
+      "slug": "limoges",
+      "url": "https://limoges.entreprises-pro.fr/",
+      "couvreurs": [
+        {
+          "name": "David Couvreur Limoges",
+          "address": "93 Av. du Sablard, 87000 Limoges, France",
+          "phone": "+33 7 56 91 94 08",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 39,
+          "place_id": "ChIJrfNZvMM1-UcRIIJQQOxysBU",
+          "description": "David Couvreur Limoges est implanté Avenue du Sablard dans le 87000, joignable 24h/24 du lundi au samedi. Avec 39 avis et une note parfaite, l'artisan se distingue par un excellent rapport qualité-prix, le respect strict des délais et un service global. Les chantiers sont menés avec ponctualité et soin, du début à la fin. L'équipe est saluée pour son sens du conseil et son écoute. Une option à recommander pour les propriétaires limougeauds cherchant un artisan fiable, capable de transformer significativement l'aspect d'une toiture vieillissante, à un budget maîtrisé et avec une vraie attention portée au client."
+        },
+        {
+          "name": "Couvreur Limoges - Démoussage Peinture Toiture",
+          "address": "24 Av. des Coutures, 87000 Limoges, France",
+          "phone": "+33 5 87 07 08 18",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 18,
+          "place_id": "ChIJXxJmZAA1-UcR1GoOc1SPeec",
+          "description": "Couvreur Limoges (spécialiste démoussage et peinture) est implantée Avenue des Coutures dans le 87000, joignable 24h/24 et 7 jours sur 7. Avec 18 avis et une note parfaite, l'entreprise se positionne sur le nettoyage de toiture, l'installation de gouttières, l'inspection minutieuse et le démoussage. Les prestations sont menées avec précision et rapidité par une équipe professionnelle et réactive. Un excellent profil à recommander pour les propriétaires limougeauds souhaitant un partenaire spécialisé dans l'entretien préventif et l'embellissement de leur toiture, avec une disponibilité continue."
+        },
+        {
+          "name": "Couvreur à Limoges Pro 87",
+          "address": "38 Rue François Chénieux, 87000 Limoges, France",
+          "phone": "+33 6 04 16 27 51",
+          "website": null,
+          "rating": 4.9,
+          "rating_count": 48,
+          "place_id": "ChIJNUtcuZ81-UcR_uy3o6BIAfE",
+          "description": "Couvreur à Limoges Pro 87 est implanté Rue François Chénieux dans le 87000, ouvert du lundi au samedi de 7h à 19h. Avec 48 avis et une excellente note, M. Lafleur se distingue par sa réactivité, son sens de la pédagogie et sa capacité à intervenir rapidement sur les toits zinc post-tempête. L'entreprise propose également ses services pour les acquéreurs immobiliers (accompagnement avant achat). Les techniciens travaillent proprement avec un suivi du chantier. Un excellent profil à recommander pour les propriétaires limougeauds et les futurs acquéreurs cherchant un partenaire technique de confiance."
+        },
+        {
+          "name": "DGC Couverture",
+          "address": "22 Rue du Châtenet, 87410 Le Palais-sur-Vienne, France",
+          "phone": "+33 6 11 93 22 37",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 53,
+          "place_id": "ChIJIfWrn801-UcRnjmHFXmW9L4",
+          "description": "DGC Couverture est implantée Rue du Châtenet au Palais-sur-Vienne (87410), ouverte du mardi au vendredi de 8h à 19h. Avec 53 avis et une note parfaite, l'entreprise se distingue par sa réactivité d'urgence (dispositif de mise en sécurité en attendant les conditions météo favorables) et un suivi régulier du chantier avec communication client. Les rénovations sur maisons des années 50 en villages classés sont particulièrement bien menées. Un acteur familial à recommander pour les propriétaires de la couronne est limougeaude (Le Palais, Saint-Just-le-Martel) cherchant un partenaire respectueux du patrimoine."
+        },
+        {
+          "name": "SLDC Couverture",
+          "address": "23 Rue Jean Jaurès, 87000 Limoges, France",
+          "phone": "+33 5 87 07 06 93",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 6,
+          "place_id": "ChIJr5oGFe8WLUcRJZLuz0sYD-4",
+          "description": "SLDC Couverture est implantée Rue Jean Jaurès dans le 87000, joignable 24h/24 et 7 jours sur 7. Avec 6 avis et une note parfaite, l'entreprise se distingue par sa réactivité sur les sinistres post-tempête (notamment intervention rapide pour gestionnaires de copropriété en Corrèze sur toitures ardoise anciennes). Les devis sont compétitifs et les chantiers menés avec qualité. Un acteur à recommander pour les gestionnaires de patrimoine immobilier et les propriétaires limougeauds cherchant un partenaire mobile, capable d'intervenir rapidement même hors agglomération sur des biens dispersés."
+        },
+        {
+          "name": "ATTILA Limoges Nord",
+          "address": "6 Rue Gustave Eiffel, 87410 Le Palais-sur-Vienne, France",
+          "phone": "+33 5 55 30 42 50",
+          "website": null,
+          "rating": 4.7,
+          "rating_count": 82,
+          "place_id": "ChIJ1fq-pYI1-UcRaMgP3E607Fw",
+          "description": "ATTILA Limoges Nord est implantée Rue Gustave Eiffel au Palais-sur-Vienne (87410), ouverte du lundi au vendredi en horaires de bureau classiques. Avec 82 avis et une bonne note, l'entreprise se distingue par la réactivité de ses techniciens (intervention le jour du sinistre) et la qualité de l'encadrement managérial. À noter quelques retours négatifs sur des dossiers spécifiques avec délais administratifs, ce qui appelle à un cadrage contractuel rigoureux. Une option à recommander pour les propriétaires limougeauds cherchant un acteur structuré rattaché à un réseau national, avec processus standardisés."
+        },
+        {
+          "name": "JC RENOV 87",
+          "address": "1 Sq. Jacques Chirac, 87000 Limoges, France",
+          "phone": "+33 6 24 79 01 30",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 62,
+          "place_id": "ChIJV-4C_ME1-UcR7A556q980WY",
+          "description": "JC RENOV 87 est implantée Square Jacques Chirac dans le 87000, ouverte du lundi au samedi de 8h à 19h30. Avec 62 avis et une excellente note, M. Courchinoux se distingue par sa polyvalence : couverture, peinture, démoussage, traitement hydrofuge. Les chantiers à Couzeix, Limoges centre et alentours sont menés avec professionnalisme, ponctualité et soin. Les recherches de fuite sont gérées rapidement. Un acteur à recommander pour les propriétaires limougeauds souhaitant un partenaire multi-services capable d'enchaîner toiture, gouttières, sous-faces et façades sur un même chantier global."
+        },
+        {
+          "name": "MGCZ",
+          "address": "68 Rue Paul Claudel, 87000 Limoges, France",
+          "phone": "+33 9 53 42 14 38",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 14,
+          "place_id": "ChIJAXzXkroz-UcRm5ujp59pdP4",
+          "description": "MGCZ est implantée Rue Paul Claudel dans le 87000, ouverte du lundi au samedi de 7h30 à 18h30. Avec 14 avis et une note parfaite, l'entreprise se distingue par sa double compétence couverture et charpente, particulièrement précieuse sur les rénovations de gîtes et bâtiments anciens. Les interventions d'urgence sur fuite sont menées le jour même avec inspection complète offerte. L'artisan est apprécié pour son rapport qualité-prix sur les rénovations de charpente. Un acteur à recommander pour les propriétaires limougeauds gérant des biens locatifs ou des résidences anciennes nécessitant une expertise structurelle."
+        },
+        {
+          "name": "David Deslauriers - Couvreur Zingueur Limoges",
+          "address": "Rue Jean Monet, 87350 Panazol, France",
+          "phone": "+33 6 42 23 22 12",
+          "website": null,
+          "rating": 4.8,
+          "rating_count": 67,
+          "place_id": "ChIJw8VGbOc1-UcRL_dKMRR5XcU",
+          "description": "David Deslauriers est implanté Rue Jean Monet à Panazol (87350), joignable 24h/24 et 7 jours sur 7. Avec 67 avis et une excellente note, l'artisan est apprécié pour sa maîtrise complète du métier de couvreur-zingueur : démoussage avec hydrofuge coloré, dépose totale et repose de couverture, restauration de charpente, zinguerie et finitions. La protection des façades pendant les chantiers est systématique. Un acteur à recommander pour les propriétaires de Limoges, Panazol et la couronne est cherchant un partenaire technique pour des rénovations complètes alliant esthétique et durabilité."
+        },
+        {
+          "name": "HORN Cap Couverture",
+          "address": "38 Rue François Chénieux, 87000 Limoges, France",
+          "phone": "+33 6 79 10 97 18",
+          "website": null,
+          "rating": 5.0,
+          "rating_count": 58,
+          "place_id": "ChIJU3fKt-g1-UcRHcUckEXmkag",
+          "description": "HORN Cap Couverture est implantée Rue François Chénieux dans le 87000, ouverte du lundi au samedi en horaires très étendus (jusqu'à 21h). Avec 58 avis et une note parfaite, M. Horn se distingue par sa capacité à gérer les dossiers complexes d'assurance (obtention de l'accord pour rénovation de toiture, suivi administratif), et l'efficacité d'exécution (chantier complet bouclé en une journée par une équipe coordonnée). Les chantiers d'envergure sur églises et grands bâtiments sont également gérés. Un acteur structuré à recommander pour les propriétaires limougeauds avec sinistres assurance."
+        }
+      ]
+    }
+  ]
+}

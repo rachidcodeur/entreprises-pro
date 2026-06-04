@@ -1,0 +1,122 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import BusinessListing from "../../../components/BusinessListing.astro";
+import { trades, getTradeBySlug } from "../../../data/trades";
+import { cities, getCityBySlug } from "../../../data/cities";
+import {
+  businesses,
+  getBusinessesForCityTrade,
+} from "../../../data/businesses";
+import { assemble } from "../../../lib/variants";
+import { tradeCityMetaDescription } from "../../../lib/variants-content";
+
+export async function getStaticPaths() {
+  /**
+   * Une page n'est générée que pour les couples (métier × ville) avec
+   * au moins une entreprise inscrite. Tant que les données ne sont pas
+   * complètes, on évite de publier des pages vides (mauvais pour le SEO
+   * et l'expérience utilisateur).
+   */
+  const paths: { params: { trade: string; city: string } }[] = [];
+  for (const trade of trades) {
+    for (const city of cities) {
+      const list = businesses.filter(
+        (b) => b.tradeSlug === trade.slug && b.citySlug === city.slug,
+      );
+      if (list.length > 0) {
+        paths.push({ params: { trade: trade.slug, city: city.slug } });
+      }
+    }
+  }
+  return paths;
+}
+
+const { trade: tradeSlug, city: citySlug } = Astro.params;
+const trade = getTradeBySlug(tradeSlug!)!;
+const city = getCityBySlug(citySlug!)!;
+const list = getBusinessesForCityTrade(tradeSlug!, citySlug!);
+const tradeLabelPlural = trade.namePlural.toLowerCase();
+const tradeLabelOne = trade.name.toLowerCase();
+
+/* Meta title court demandé : « Les meilleurs X à Ville - CP ».
+   Note : on remplace city.nomA (« à Paris ») pour obtenir juste le préfixe
+   approprié devant le nom de ville sans dupliquer « à ». */
+const metaTitle = `Les meilleurs ${tradeLabelPlural} ${city.nomA} - ${city.postalCode}`;
+
+/* Meta description variable — 5×5 = 25 combinaisons stables par couple
+   (ville, métier) grâce au seed. Placeholders interpolés ci-dessous. */
+const metaDescription = assemble(
+  tradeCityMetaDescription,
+  `${city.slug}-${trade.slug}-meta-desc`,
+)
+  .replaceAll("{{trade}}", tradeLabelPlural)
+  .replaceAll("{{tradeOne}}", tradeLabelOne)
+  .replaceAll("{{city}}", city.nomA)
+  .replaceAll("{{cp}}", city.postalCode)
+  .replaceAll("{{dept}}", city.department);
+---
+
+<BaseLayout
+  title={metaTitle}
+  description={metaDescription}
+  current="trades"
+>
+  <!-- ===================== HEAD ===================== -->
+  <section class="page-head">
+    <div class="container">
+      <nav class="crumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a>
+        <span aria-hidden="true">›</span>
+        <a href={`/villes/${city.slug}`}>{city.name}</a>
+        <span aria-hidden="true">›</span>
+        <a href={`/metiers/${trade.slug}`}>{trade.namePlural}</a>
+      </nav>
+      <h1>
+        Les meilleurs {tradeLabelPlural}
+        <span class="accent">{city.nomA}</span>
+      </h1>
+      <p class="lead">
+        Nos experts ont sélectionné dans cet annuaire le top {list.length} des
+        meilleurs {tradeLabelPlural} {city.nomA} ({city.department}). Faites
+        appel à un artisan qualifié pour assurer un service de qualité pour
+        votre projet.
+      </p>
+    </div>
+  </section>
+
+  <BusinessListing trade={trade} city={city} businesses={list} />
+</BaseLayout>
+
+<style>
+  .accent {
+    color: var(--color-accent-strong);
+  }
+  .page-head {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    /* padding-bottom réduit : la section Top suit directement, on
+       veut un enchaînement collé visuellement. */
+    padding: var(--space-12) 0 var(--space-4);
+  }
+  .crumbs {
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin-bottom: var(--space-4);
+  }
+  .crumbs a {
+    color: var(--color-text-muted);
+  }
+  .crumbs a:hover {
+    color: var(--color-accent-strong);
+  }
+  .page-head h1 {
+    margin-bottom: var(--space-3);
+  }
+  .lead {
+    max-width: 70ch;
+    font-size: 1.05rem;
+  }
+</style>

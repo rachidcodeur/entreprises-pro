@@ -1,0 +1,342 @@
+---
+import { Image } from "astro:assets";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TradesGrid from "../components/TradesGrid.astro";
+import WhySignup from "../components/WhySignup.astro";
+import CtaInscription from "../components/CtaInscription.astro";
+import Faq from "../components/Faq.astro";
+import { cities } from "../data/cities";
+import { citiesWithContentSlugs } from "../data/businesses";
+import heroImage from "../../assets/images/entreprises-pro.webp";
+
+/**
+ * Home unique : on liste uniquement les villes pour lesquelles on a déjà
+ * du contenu (au moins une entreprise référencée). Les autres villes ne
+ * sont pas affichées tant qu'aucune donnée n'a été importée — éviter
+ * d'envoyer le visiteur sur des pages d'atterrissage vides.
+ *
+ * L'ordre suit le tri du fichier cities-data.json (par population).
+ */
+const contentSet = new Set(citiesWithContentSlugs);
+const availableCities = cities.filter((c) => contentSet.has(c.slug));
+/* Découpage : 48 visibles + le reste dans un <details> natif si > 48 */
+const visibleCities = availableCities.slice(0, 48);
+const hiddenCities = availableCities.slice(48);
+---
+
+<BaseLayout
+  title="Annuaire des meilleures entreprises françaises"
+  description="Trouvez les meilleures entreprises et artisans en France. Plombiers, couvreurs, électriciens... sélectionnés selon des critères de qualité et de rigueur."
+  current="home"
+>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">L'annuaire de confiance</span>
+        <h1>
+          Trouvez les <span class="accent">meilleures</span><br />
+          entreprises françaises
+        </h1>
+        <p class="hero-lead">
+          Nous avons pour mission de rechercher et lister les meilleures
+          entreprises et artisans de France, sur des critères stricts de
+          qualité et de rigueur.
+        </p>
+        <div class="hero-cta">
+          <a href="/inscription" class="btn btn-primary">
+            Inscrire mon entreprise
+          </a>
+          <a href="#metiers" class="btn btn-outline">
+            Trouver un professionnel
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <Image
+          src={heroImage}
+          alt="Artisan professionnel souriant utilisant son téléphone"
+          widths={[400, 600, 800]}
+          sizes="(max-width: 900px) 90vw, 480px"
+          loading="eager"
+          fetchpriority="high"
+          format="webp"
+          quality={78}
+          class="hero-image"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- À PROPOS -->
+  <section class="section about">
+    <div class="container about-grid">
+      <div>
+        <span class="eyebrow">Qui sommes-nous</span>
+        <h2>Un annuaire exigeant pour des artisans de confiance</h2>
+      </div>
+      <div>
+        <p>
+          <strong>Entreprises Pro</strong> est un annuaire indépendant qui
+          référence chaque mois des centaines d'artisans et d'entreprises
+          françaises. Nous évaluons chaque professionnel sur sa réputation,
+          la qualité de ses prestations, sa transparence tarifaire et la
+          satisfaction de ses clients.
+        </p>
+        <p>
+          Notre objectif : vous faire gagner du temps en vous mettant en
+          relation avec des professionnels qui répondent à un cahier des
+          charges strict, pour que chaque projet soit confié à la bonne
+          personne.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MÉTIERS -->
+  <section class="section trades-section" id="metiers">
+    <div class="container">
+      <div class="section-head text-center">
+        <span class="eyebrow">Nos métiers</span>
+        <h2>Trouvez le bon artisan pour vos travaux</h2>
+        <p class="muted">
+          Cliquez sur un métier pour consulter notre sélection ville par
+          ville. Les métiers marqués <em>À venir</em> sont en cours
+          d'enrichissement et seront ouverts prochainement.
+        </p>
+      </div>
+
+      <TradesGrid />
+    </div>
+  </section>
+
+  <WhySignup />
+  <CtaInscription inscriptionHref="/inscription" />
+
+  <!-- VILLES (uniquement celles avec contenu) -->
+  {availableCities.length > 0 && (
+    <section class="section villes-section" id="villes">
+      <div class="container">
+        <div class="section-head text-center">
+          <span class="eyebrow">Nos villes</span>
+          <h2>Les villes dans lesquelles nous intervenons</h2>
+          <p class="muted">
+            Cliquez sur votre ville pour accéder à son annuaire local et
+            consulter les meilleurs artisans par métier.
+          </p>
+        </div>
+
+        <div class="cities-grid">
+          {visibleCities.map((c) => (
+            <a
+              href={`/villes/${c.slug}`}
+              class="city-chip"
+              title={`Annuaire ${c.nomDe} (${c.department})`}
+            >
+              {c.name}
+              <small>{c.department}</small>
+            </a>
+          ))}
+        </div>
+
+        {hiddenCities.length > 0 && (
+          <details class="cities-more">
+            <summary class="cities-toggle">
+              <span class="toggle-label-collapsed">Voir toutes les villes</span>
+              <span class="toggle-label-expanded">Réduire la liste</span>
+              <svg
+                class="toggle-chevron"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M6 9l6 6 6-6" />
+              </svg>
+            </summary>
+
+            <div class="cities-grid cities-grid-more">
+              {hiddenCities.map((c) => (
+                <a
+                  href={`/villes/${c.slug}`}
+                  class="city-chip"
+                  title={`Annuaire ${c.nomDe} (${c.department})`}
+                >
+                  {c.name}
+                  <small>{c.department}</small>
+                </a>
+              ))}
+            </div>
+          </details>
+        )}
+      </div>
+    </section>
+  )}
+
+  <Faq />
+</BaseLayout>
+
+<style>
+  /* ----- HERO ----- */
+  .hero {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-20);
+  }
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    gap: var(--space-12);
+    align-items: center;
+  }
+  @media (max-width: 900px) {
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: var(--space-10);
+    }
+  }
+  .hero-text .accent {
+    color: var(--color-accent-strong);
+  }
+  .hero-lead {
+    font-size: 1.1rem;
+    max-width: 56ch;
+    margin-bottom: var(--space-6);
+    color: var(--color-text-muted);
+  }
+  .hero-cta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+  }
+  .hero-cta .btn {
+    padding-block: 16px;
+  }
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+  }
+  .hero-image {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-lg);
+    object-fit: cover;
+  }
+
+  /* ----- À PROPOS ----- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: var(--space-12);
+    align-items: start;
+  }
+  .about-grid h2 {
+    margin-bottom: 0;
+  }
+  @media (max-width: 800px) {
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+    }
+  }
+
+  /* ----- MÉTIERS ----- */
+  .trades-section {
+    background: var(--color-bg-soft);
+  }
+  .section-head {
+    max-width: 720px;
+    margin: 0 auto var(--space-10);
+  }
+  .section-head h2 {
+    margin-bottom: var(--space-3);
+  }
+
+  /* ----- VILLES ----- */
+  .villes-section {
+    background: var(--color-bg-soft);
+    padding-bottom: calc(var(--space-20) - 20px);
+  }
+  .cities-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+  .city-chip {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 6px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    padding: 9px 16px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--color-text);
+    background: #fff;
+  }
+  .city-chip small {
+    color: var(--color-text-soft);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  .city-chip:hover {
+    border-color: var(--color-accent-strong);
+    color: var(--color-accent-strong);
+  }
+
+  /* ----- Toggle "Voir toutes les villes" ----- */
+  .cities-more {
+    margin-top: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-6);
+  }
+  .cities-toggle {
+    order: 2;
+    align-self: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border: 1px solid var(--color-text-soft);
+    border-radius: var(--radius-pill);
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--color-text);
+    background: #fff;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+  }
+  .cities-toggle::-webkit-details-marker {
+    display: none;
+  }
+  .cities-toggle:hover {
+    border-color: var(--color-accent-strong);
+    color: var(--color-accent-strong);
+  }
+  .cities-grid-more {
+    order: 1;
+  }
+  .toggle-label-expanded {
+    display: none;
+  }
+  .cities-more[open] .toggle-label-collapsed {
+    display: none;
+  }
+  .cities-more[open] .toggle-label-expanded {
+    display: inline;
+  }
+  .cities-more[open] .toggle-chevron {
+    transform: rotate(180deg);
+  }
+</style>

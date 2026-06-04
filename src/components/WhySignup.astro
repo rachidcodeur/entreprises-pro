@@ -1,0 +1,96 @@
+---
+import TradeIcon from "./TradeIcon.astro";
+import { assemble, MAIN_SEED, injectCity } from "../lib/variants";
+import { whySignup } from "../lib/variants-content";
+
+interface Props {
+  /** Nom de la ville pré-formaté (« à Paris », « au Havre »…) — vide hors page ville */
+  cityName?: string;
+  /** Seed pour les variantes (par défaut "main"). Sur une page ville : slug de la ville. */
+  seed?: string;
+}
+const { cityName = "", seed = MAIN_SEED } = Astro.props;
+
+const qualite = injectCity(assemble(whySignup.qualite, `${seed}-why-qualite`), cityName);
+const visibilite = injectCity(assemble(whySignup.visibilite, `${seed}-why-visibilite`), cityName);
+const tarifs = injectCity(assemble(whySignup.tarifs, `${seed}-why-tarifs`), cityName);
+---
+
+<section class="section why">
+  <div class="container">
+    <div class="section-head text-center">
+      <span class="eyebrow">Pourquoi nous</span>
+      <h2>
+        Pourquoi inscrire votre entreprise sur notre annuaire des
+        artisans en France ?
+      </h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon"><TradeIcon icon="check" size={22} /></div>
+        <h3>Critères de qualité</h3>
+        <p>{qualite}</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><TradeIcon icon="pin" size={22} /></div>
+        <h3>Visibilité locale</h3>
+        <p>{visibilite}</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon"><TradeIcon icon="euro" size={22} /></div>
+        <h3>Tarifs accessibles</h3>
+        <p>{tarifs}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .why {
+    background: linear-gradient(180deg, #ffffff 0%, var(--color-bg-soft) 100%);
+  }
+  .section-head {
+    max-width: 720px;
+    margin: 0 auto var(--space-10);
+  }
+  .section-head h2 {
+    margin-bottom: var(--space-3);
+  }
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+  @media (max-width: 800px) {
+    .why-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .why-card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-6);
+    text-align: center;
+  }
+  .why-icon {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-4);
+  }
+  .why-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-3);
+  }
+  .why-card p {
+    font-size: 0.98rem;
+    line-height: 1.65;
+  }
+</style>

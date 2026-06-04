@@ -1,0 +1,23 @@
+{
+  "name": "entreprises-pro",
+  "type": "module",
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "build:subdomains": "node scripts/build-subdomains.mjs",
+    "build:subdomains:test": "node scripts/build-subdomains.mjs --only bordeaux",
+    "build:all": "npm run build && npm run build:subdomains",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.2.1",
+    "@fontsource/poppins": "^5.2.7",
+    "astro": "^4.16.18"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

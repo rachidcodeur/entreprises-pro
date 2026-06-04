@@ -1,0 +1,194 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { trades } from "../data/trades";
+import { assemble, MAIN_SEED } from "../lib/variants";
+import { tradeDescriptionVariants } from "../lib/variants-trades";
+import { hasTradeContent } from "../data/businesses";
+
+interface Props {
+  /**
+   * Fonction qui calcule l'URL d'une carte. Retourne `null` pour signifier
+   * « pas encore de contenu » → la carte est rendue en `<div>` avec un
+   * badge « À venir » au lieu d'un lien.
+   *
+   * Par défaut (home générale), les métiers avec au moins une entreprise
+   * pointent vers /metiers/{slug}, les autres affichent « À venir ».
+   * Sur une page ville, le parent passe une fonction qui pointe vers
+   * /metiers/{trade}/{city} et renvoie null si le couple n'a pas de data.
+   */
+  hrefFor?: (tradeSlug: string) => string | null;
+  /** Seed pour les variantes de description (par défaut "main"). */
+  seed?: string;
+}
+
+const {
+  hrefFor = (slug: string) =>
+    hasTradeContent(slug) ? `/metiers/${slug}` : null,
+  seed = MAIN_SEED,
+} = Astro.props;
+
+const tradeImages = import.meta.glob<{ default: ImageMetadata }>(
+  "../assets/trades/*.webp",
+  { eager: true },
+);
+const imageBySlug = Object.fromEntries(
+  Object.entries(tradeImages).map(([path, mod]) => {
+    const slug = path.split("/").pop()!.replace(/\.webp$/, "");
+    return [slug, mod.default];
+  }),
+);
+
+/**
+ * Pour chaque métier on génère une description variant unique selon le
+ * seed (généralement le slug de la ville sur une page ville, "main"
+ * ailleurs). La description hardcodée dans trades.ts sert de fallback.
+ */
+const descriptionBySlug = Object.fromEntries(
+  trades.map((trade) => {
+    const variants = tradeDescriptionVariants[trade.slug];
+    if (!variants) return [trade.slug, trade.description];
+    const desc = assemble(variants.parts, `${seed}-trade-${trade.slug}`);
+    return [trade.slug, desc];
+  }),
+);
+
+/* Pré-calcul des hrefs : permet de connaître l'état (lien / À venir)
+   et éviter de réévaluer hrefFor dans le template. */
+const hrefBySlug = Object.fromEntries(
+  trades.map((trade) => [trade.slug, hrefFor(trade.slug)]),
+);
+---
+
+<div class="trades-grid">
+  {
+    trades.map((trade) => {
+      const href = hrefBySlug[trade.slug];
+      const Tag = href ? "a" : "div";
+      return (
+        <Tag
+          {...(href ? { href } : {})}
+          class:list={["trade-card", { "is-static": !href }]}
+        >
+          {imageBySlug[trade.slug] && (
+            <Image
+              src={imageBySlug[trade.slug]}
+              alt={trade.namePlural}
+              widths={[300, 500, 700]}
+              sizes="(max-width: 900px) 50vw, 360px"
+              loading="lazy"
+              quality={75}
+              class="trade-image"
+            />
+          )}
+          <div class="trade-card-body">
+            <h3>{trade.namePlural}</h3>
+            <p>{descriptionBySlug[trade.slug]}</p>
+            {href ? (
+              <span class="trade-link">
+                Voir les entreprises
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </span>
+            ) : (
+              <span class="trade-soon">À venir</span>
+            )}
+          </div>
+        </Tag>
+      );
+    })
+  }
+</div>
+
+<style>
+  .trades-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+  @media (max-width: 900px) {
+    .trades-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  @media (max-width: 560px) {
+    .trades-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  .trade-card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    color: var(--color-text);
+    overflow: hidden;
+  }
+  .trade-card:hover {
+    box-shadow: var(--shadow-lg);
+  }
+  /* Variante « À venir » : pas de cursor pointer, pas d'ombre au hover.
+     L'image et le texte restent en couleur — seul le badge signale l'indispo. */
+  .trade-card.is-static {
+    cursor: default;
+  }
+  .trade-card.is-static:hover {
+    box-shadow: none;
+  }
+  .trade-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+  }
+  .trade-card-body {
+    padding: var(--space-6);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+  .trade-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: var(--space-2);
+  }
+  .trade-card p {
+    flex: 1;
+    margin-bottom: var(--space-4);
+    font-size: 0.92rem;
+  }
+  .trade-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-dark);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  /* Pill « À venir » : on-brand orange foncé sur accent soft → contraste
+     ~6.6:1 (WCAG AA OK) et cohérence visuelle avec les autres pills du site. */
+  .trade-soon {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: var(--radius-pill);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+</style>

@@ -1,0 +1,154 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Mentions légales"
+  description="Mentions légales du site Entreprises Pro : éditeur, hébergeur, contact, propriété intellectuelle et responsabilité."
+>
+  <section class="page-head">
+    <div class="container container-narrow">
+      <h1>Mentions légales</h1>
+      <p class="lead">
+        Conformément aux dispositions de la loi n° 2004-575 du 21 juin 2004
+        pour la confiance dans l'économie numérique (LCEN), il est porté à
+        la connaissance des utilisateurs du site les présentes mentions.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container container-narrow content">
+      <h2>Éditeur du site</h2>
+      <p>
+        Le site <strong>Entreprises Pro</strong>, accessible à l'adresse
+        <a href="https://entreprises-pro.fr">entreprises-pro.fr</a>, est un
+        annuaire indépendant d'entreprises et d'artisans français.
+      </p>
+      <ul>
+        <li><strong>Nom du site :</strong> Entreprises Pro</li>
+        <li>
+          <strong>Email :</strong>
+          <a href="mailto:contact@entreprises-pro.fr">contact@entreprises-pro.fr</a>
+        </li>
+        <li>
+          <strong>Téléphone :</strong>
+          <a href="tel:+33744306315">+33 7 44 30 63 15</a>
+        </li>
+      </ul>
+
+      <h2>Hébergement</h2>
+      <p>
+        Le site est hébergé par <strong>OVH SAS</strong>, société par
+        actions simplifiée au capital de 50 000 000 €, immatriculée au
+        Registre du Commerce et des Sociétés de Lille Métropole sous le
+        numéro 424 761 419.
+      </p>
+      <ul>
+        <li>
+          <strong>Adresse :</strong> 2 rue Kellermann, 59100 Roubaix, France
+        </li>
+        <li><strong>Téléphone :</strong> 1007 (numéro non surtaxé)</li>
+        <li>
+          <strong>Site :</strong>
+          <a href="https://www.ovhcloud.com" rel="noopener" target="_blank">
+            www.ovhcloud.com
+          </a>
+        </li>
+      </ul>
+
+      <h2>Bureau d'enregistrement du nom de domaine</h2>
+      <p>
+        Le nom de domaine <em>entreprises-pro.fr</em> est enregistré auprès
+        de <strong>OVH SAS</strong>, registrar accrédité par l'AFNIC, dont
+        le siège social se situe au 2 rue Kellermann, 59100 Roubaix, France.
+      </p>
+
+      <h2>Propriété intellectuelle</h2>
+      <p>
+        L'ensemble du contenu présent sur le site (textes, graphismes,
+        logos, icônes, mise en page, structure, photographies) est la
+        propriété exclusive d'Entreprises Pro ou de ses partenaires, et est
+        protégé par les législations françaises et internationales relatives
+        à la propriété intellectuelle.
+      </p>
+      <p>
+        Toute reproduction, représentation, modification, publication ou
+        adaptation, totale ou partielle, des éléments du site, quel que
+        soit le moyen ou le procédé utilisé, est interdite sans autorisation
+        écrite préalable d'Entreprises Pro.
+      </p>
+
+      <h2>Responsabilité</h2>
+      <p>
+        Les informations diffusées sur le site sont présentées à titre
+        informatif. Entreprises Pro s'efforce d'assurer l'exactitude et la
+        mise à jour des informations publiées, sans pour autant garantir
+        leur exhaustivité ou leur absence d'erreur.
+      </p>
+      <p>
+        Le classement des entreprises est établi selon des critères
+        éditoriaux propres à Entreprises Pro et n'engage pas la
+        responsabilité du site quant à la qualité des prestations
+        effectivement réalisées par les professionnels référencés. Toute
+        relation contractuelle nouée avec un artisan listé sur l'annuaire
+        relève exclusivement de l'utilisateur et du professionnel concerné.
+      </p>
+
+      <h2>Liens hypertextes</h2>
+      <p>
+        Le site peut contenir des liens hypertextes vers des sites tiers.
+        Entreprises Pro n'exerce aucun contrôle sur ces sites et décline
+        toute responsabilité quant à leur contenu ou aux conséquences de
+        leur consultation.
+      </p>
+
+      <h2>Données personnelles</h2>
+      <p>
+        Le traitement des données personnelles collectées via le formulaire
+        d'inscription est détaillé dans notre
+        <a href="/politique-de-confidentialite">politique de confidentialité</a>.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Pour toute question relative aux présentes mentions ou au
+        fonctionnement du site, vous pouvez nous contacter par email à
+        <a href="mailto:contact@entreprises-pro.fr">contact@entreprises-pro.fr</a>
+        ou par téléphone au
+        <a href="tel:+33744306315">+33 7 44 30 63 15</a>.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-head {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    padding: var(--space-12) 0;
+  }
+  .page-head .lead {
+    color: var(--color-text-muted);
+    margin-top: var(--space-3);
+    max-width: 68ch;
+  }
+  .content h2 {
+    margin-top: var(--space-8);
+    font-size: 1.3rem;
+  }
+  .content h2:first-child {
+    margin-top: 0;
+  }
+  .content ul {
+    margin: var(--space-3) 0 var(--space-4);
+    padding-left: var(--space-5);
+  }
+  .content ul li {
+    margin-bottom: 6px;
+  }
+  .content a {
+    color: var(--color-accent-strong);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+</style>

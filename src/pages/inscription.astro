@@ -1,0 +1,435 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import TradeIcon from "../components/TradeIcon.astro";
+import { trades } from "../data/trades";
+
+/**
+ * Variables d'environnement Supabase, injectées au build par Vite
+ * (préfixe PUBLIC_ obligatoire pour être disponibles côté client).
+ * Renseigner dans .env à la racine du projet :
+ *   PUBLIC_SUPABASE_URL=https://xxx.supabase.co
+ *   PUBLIC_SUPABASE_ANON_KEY=...
+ */
+const supabaseUrl = import.meta.env.PUBLIC_SUPABASE_URL ?? "";
+const supabaseAnonKey = import.meta.env.PUBLIC_SUPABASE_ANON_KEY ?? "";
+---
+
+<BaseLayout
+  title="Inscrire mon entreprise"
+  description="Inscrivez votre entreprise sur entreprises-pro.fr et apparaissez parmi les meilleurs professionnels de votre ville."
+  current="register"
+>
+  <section class="page-head">
+    <div class="container container-narrow">
+      <span class="eyebrow">Inscription</span>
+      <h1>Inscrivez votre entreprise sur entreprises-pro.fr</h1>
+      <p class="lead">
+        Apparaissez parmi les meilleurs professionnels de votre ville et
+        développez votre activité grâce à une visibilité locale ciblée.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="inscription-grid">
+        <!-- Colonne gauche : 4 points alignés verticalement + précision -->
+        <aside class="bullets">
+          <h2 class="bullets-title">Pourquoi rejoindre l'annuaire</h2>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Visibilité ciblée</h3>
+              <p>
+                Touchez les particuliers qui recherchent activement un
+                professionnel dans votre ville et votre métier.
+              </p>
+            </div>
+          </div>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>SEO local optimisé</h3>
+              <p>
+                Notre annuaire est conçu pour bien se positionner sur les
+                recherches locales et générer du trafic qualifié.
+              </p>
+            </div>
+          </div>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Pas d'intermédiaire</h3>
+              <p>
+                Les clients vous contactent directement par téléphone, sans
+                commission ni mise en relation payante.
+              </p>
+            </div>
+          </div>
+          <div class="bullet">
+            <div class="bullet-icon"><TradeIcon icon="check" size={20} /></div>
+            <div>
+              <h3>Sélection éditoriale</h3>
+              <p>
+                Chaque dossier est étudié individuellement : vérification
+                des qualifications, de l'assurance décennale et de la
+                réputation, pour garantir la fiabilité de l'annuaire.
+              </p>
+            </div>
+          </div>
+          <p class="bullets-note">
+            <span class="bullets-note-icon">
+              <TradeIcon icon="clock" size={16} />
+            </span>
+            Notre équipe étudie chaque demande sous 48&nbsp;h ouvrées.
+          </p>
+        </aside>
+
+        <!-- Colonne droite : formulaire -->
+        <form
+          id="inscription-form"
+          class="form"
+          method="post"
+          action="#"
+          novalidate
+        >
+          <h2>Demander mon inscription</h2>
+
+          <div class="form-grid">
+            <label>
+              <span>Nom de l'entreprise *</span>
+              <input type="text" name="company" required />
+            </label>
+            <label>
+              <span>Nom et prénom *</span>
+              <input type="text" name="contact_name" required />
+            </label>
+            <label>
+              <span>Métier *</span>
+              <select name="trade" required>
+                <option value="">Sélectionnez un métier</option>
+                {trades.map((t) => (
+                  <option value={t.slug}>{t.name}</option>
+                ))}
+                <option value="autre">Autre</option>
+              </select>
+            </label>
+            <label>
+              <span>Téléphone *</span>
+              <input type="tel" name="phone" required />
+            </label>
+            <label>
+              <span>Ville *</span>
+              <input type="text" name="city" required />
+            </label>
+            <label>
+              <span>Code postal *</span>
+              <input
+                type="text"
+                name="postal_code"
+                required
+                pattern="[0-9]{5}"
+              />
+            </label>
+            <label class="full">
+              <span>Email *</span>
+              <input type="email" name="email" required />
+            </label>
+            <label class="full">
+              <span>Présentation de votre entreprise (facultatif)</span>
+              <textarea name="description" rows="4"></textarea>
+            </label>
+          </div>
+
+          <!-- Honeypot anti-spam : champ invisible que les bots remplissent -->
+          <div class="hp-field" aria-hidden="true">
+            <label>
+              Ne pas remplir
+              <input
+                type="text"
+                name="website"
+                tabindex="-1"
+                autocomplete="off"
+              />
+            </label>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary form-submit"
+            data-submit-btn
+          >
+            Inscrire mon entreprise
+          </button>
+
+          <!-- Messages d'état après soumission -->
+          <div
+            class="form-feedback form-feedback-success"
+            role="status"
+            hidden
+          >
+            ✓ Votre demande a bien été envoyée. Nous revenons vers vous
+            sous 48&nbsp;h ouvrées.
+          </div>
+          <div
+            class="form-feedback form-feedback-error"
+            role="alert"
+            hidden
+          >
+            ✕ Une erreur est survenue. Réessayez ou contactez-nous par
+            email.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-head {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    padding: var(--space-12) 0;
+  }
+  .lead {
+    font-size: 1.1rem;
+    max-width: 60ch;
+  }
+  /* ----- Grille 2 colonnes : bullets à gauche, formulaire à droite ----- */
+  .inscription-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .inscription-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-8);
+    }
+  }
+
+  /* ----- Bullets : colonne verticale, 1 par ligne ----- */
+  .bullets {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+  }
+  /* Titre h2 de la colonne (style eyebrow) — visible mais discret pour
+     garantir la hiérarchie sémantique h1 → h2 → h3 vue par axe-core. */
+  .bullets-title {
+    margin: 0 0 var(--space-2);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-accent-strong);
+  }
+  .bullet {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-5);
+  }
+  .bullet-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-md);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .bullet h3 {
+    font-size: 1.05rem;
+    margin-bottom: var(--space-2);
+  }
+  .bullet p {
+    font-size: 0.92rem;
+    margin: 0;
+  }
+  .bullets-note {
+    margin: var(--space-2) 0 0;
+    padding: 0 var(--space-2);
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+    font-style: italic;
+    text-align: center;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    align-self: center;
+  }
+  .bullets-note-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    flex-shrink: 0;
+  }
+
+  /* ----- Formulaire (colonne droite) ----- */
+  .form {
+    background: var(--color-bg-soft);
+    border: 1px solid var(--color-border-soft);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    /* Ombre douce sur 2 couches : précision proche + profondeur lointaine */
+    box-shadow:
+      0 1px 2px rgba(15, 23, 42, 0.04),
+      0 12px 28px -4px rgba(15, 23, 42, 0.08);
+  }
+  .form h2 {
+    margin-bottom: var(--space-6);
+  }
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+  }
+  @media (max-width: 640px) {
+    .form-grid { grid-template-columns: 1fr; }
+    .form { padding: var(--space-6); }
+  }
+  .form-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 0.88rem;
+    font-weight: 500;
+  }
+  .form-grid label.full {
+    grid-column: 1 / -1;
+  }
+  .form-grid input,
+  .form-grid select,
+  .form-grid textarea {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background: #fff;
+  }
+  .form-grid input:focus,
+  .form-grid select:focus,
+  .form-grid textarea:focus {
+    outline: 1px solid var(--color-accent);
+    outline-offset: -1px;
+    border-color: var(--color-accent-strong);
+  }
+  .form-note {
+    margin: var(--space-3) 0 0;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+  .form-feedback {
+    margin-top: var(--space-4);
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    font-size: 0.92rem;
+  }
+  .form-feedback-success {
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+  }
+  .form-feedback-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+  }
+  /* Bouton submit : juste un padding-y un peu plus généreux */
+  .form-submit {
+    padding-block: 14px;
+  }
+  button[disabled] {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  /* Honeypot : invisible pour humains, vu par les bots */
+  .hp-field {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+</style>
+
+<!-- Submit handler : POST direct vers l'API REST de Supabase, zéro lib client -->
+<script is:inline define:vars={{ supabaseUrl, supabaseAnonKey }}>
+  const form = document.getElementById("inscription-form");
+  if (!form) {
+    /* page sans formulaire */
+  } else if (!supabaseUrl || !supabaseAnonKey) {
+    console.warn(
+      "[Inscription] PUBLIC_SUPABASE_URL ou PUBLIC_SUPABASE_ANON_KEY manquant — formulaire désactivé.",
+    );
+  } else {
+    const submitBtn = form.querySelector("[data-submit-btn]");
+    const successMsg = form.querySelector(".form-feedback-success");
+    const errorMsg = form.querySelector(".form-feedback-error");
+
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      successMsg.hidden = true;
+      errorMsg.hidden = true;
+
+      // Validation native HTML
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const data = Object.fromEntries(new FormData(form));
+
+      // Honeypot : si rempli, on simule un succès pour ne pas alerter le bot
+      if (data.website) {
+        successMsg.hidden = false;
+        form.reset();
+        return;
+      }
+      delete data.website;
+
+      submitBtn.disabled = true;
+      const originalLabel = submitBtn.textContent;
+      submitBtn.textContent = "Envoi en cours…";
+
+      try {
+        const res = await fetch(`${supabaseUrl}/rest/v1/inscriptions`, {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            apikey: supabaseAnonKey,
+            Authorization: `Bearer ${supabaseAnonKey}`,
+            Prefer: "return=minimal",
+          },
+          body: JSON.stringify(data),
+        });
+        if (!res.ok) {
+          const body = await res.text();
+          throw new Error(`HTTP ${res.status} ${body}`);
+        }
+        successMsg.hidden = false;
+        form.reset();
+        successMsg.scrollIntoView({ behavior: "smooth", block: "center" });
+      } catch (err) {
+        console.error("[Inscription] Échec envoi Supabase :", err);
+        errorMsg.hidden = false;
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalLabel;
+      }
+    });
+  }
+</script>

@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Page introuvable">
+  <section class="error-page">
+    <div class="container container-narrow text-center">
+      <span class="eyebrow">Erreur 404</span>
+      <h1>Cette page est introuvable</h1>
+      <p>
+        Le lien que vous avez suivi n'est plus valide. Retournez à
+        l'accueil pour trouver un professionnel.
+      </p>
+      <a href="/" class="btn btn-primary">Retour à l'accueil</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .error-page {
+    padding: var(--space-20) 0;
+    text-align: center;
+  }
+  .error-page h1 {
+    margin-bottom: var(--space-3);
+  }
+  .error-page .btn {
+    margin-top: var(--space-3);
+  }
+</style>

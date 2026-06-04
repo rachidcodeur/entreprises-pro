@@ -1,0 +1,37 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout title="Politique de confidentialité">
+  <section class="page-head">
+    <div class="container container-narrow">
+      <h1>Politique de confidentialité</h1>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container container-narrow content">
+      <p>
+        Entreprises Pro s'engage à respecter votre vie privée et à protéger
+        les données personnelles que vous nous confiez.
+      </p>
+      <h2>Données collectées</h2>
+      <p>
+        Nous collectons uniquement les données nécessaires au fonctionnement
+        de notre annuaire et au traitement de vos demandes d'inscription.
+      </p>
+      <h2>Vos droits</h2>
+      <p>
+        Conformément au RGPD, vous disposez d'un droit d'accès, de
+        rectification et de suppression des données vous concernant.
+      </p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-head {
+    background: linear-gradient(180deg, #fff3e9 0%, #ffffff 100%);
+    padding: var(--space-12) 0;
+  }
+  .content h2 { margin-top: var(--space-6); font-size: 1.3rem; }
+</style>

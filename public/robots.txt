@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://entreprises-pro.fr/sitemap.xml

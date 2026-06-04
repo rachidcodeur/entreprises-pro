@@ -1,0 +1,252 @@
+---
+import Logo from "./Logo.astro";
+
+interface Props {
+  current?: "home" | "trades" | "metiers" | "faq" | "register";
+}
+const { current } = Astro.props;
+
+/**
+ * Navigation par ancres internes vers les sections de la home, plus une
+ * page dédiée /inscription. En mobile (< 820px), la nav et le CTA sont
+ * regroupés dans un panneau déclenché par un bouton hamburger. Toggle
+ * 100 % CSS via une checkbox cachée + sélecteur `:checked` (zéro JS,
+ * sauf un mini script inline pour refermer le panneau au clic sur un
+ * lien interne).
+ */
+const villesHref = "/#villes";
+const metiersHref = "/#metiers";
+const faqHref = "/#faq";
+const inscriptionHref = "/inscription";
+---
+
+<header class="site-header">
+  <div class="container header-inner">
+    <Logo href="/" />
+
+    <!-- Checkbox cachée : son état contrôle l'ouverture du panneau mobile -->
+    <input
+      type="checkbox"
+      id="menu-toggle"
+      class="menu-toggle-input"
+      aria-hidden="true"
+      tabindex="-1"
+    />
+
+    <!-- Bouton hamburger (visible uniquement en mobile, déclenche la checkbox) -->
+    <label
+      for="menu-toggle"
+      class="menu-toggle"
+      aria-label="Ouvrir le menu"
+      role="button"
+    >
+      <span class="hamburger-bar" aria-hidden="true"></span>
+      <span class="hamburger-bar" aria-hidden="true"></span>
+      <span class="hamburger-bar" aria-hidden="true"></span>
+    </label>
+
+    <!-- Panneau du menu : nav inline en desktop, drawer en mobile -->
+    <div class="menu-panel" id="menu-panel">
+      <nav class="nav" aria-label="Navigation principale">
+        <a href={villesHref} class:list={[{ active: current === "trades" }]}>
+          Trouver un professionnel
+        </a>
+        <a href={metiersHref} class:list={[{ active: current === "metiers" }]}>
+          Nos Métiers
+        </a>
+        <a href={faqHref} class:list={[{ active: current === "faq" }]}>
+          FAQ
+        </a>
+      </nav>
+      <a
+        href={inscriptionHref}
+        class:list={[
+          "btn btn-primary btn-sm header-cta",
+          { active: current === "register" },
+        ]}
+      >
+        Inscrire mon entreprise
+      </a>
+    </div>
+  </div>
+</header>
+
+<!-- Mini script inline : referme le panneau quand l'utilisateur clique un lien.
+     ~150 octets — pas d'import, pas de module, pas de bundle JS supplémentaire. -->
+<script is:inline>
+  document.addEventListener("click", (e) => {
+    const link = e.target.closest("#menu-panel a");
+    if (link) {
+      const cb = document.getElementById("menu-toggle");
+      if (cb) cb.checked = false;
+    }
+  });
+</script>
+
+<style>
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: saturate(180%) blur(8px);
+    border-bottom: 1px solid var(--color-border-soft);
+  }
+  /* Layout desktop : grille 3 colonnes Logo | Nav (centrée) | CTA (à droite).
+     menu-panel utilise display:contents pour que .nav et .header-cta
+     deviennent enfants directs de la grille → la nav peut être centrée
+     indépendamment du CTA. */
+  .header-inner {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    height: 72px;
+    gap: var(--space-6);
+  }
+
+  /* Checkbox cachée visuellement mais reste focusable au clavier */
+  .menu-toggle-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    width: 0;
+    height: 0;
+  }
+
+  .menu-panel {
+    display: contents;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-self: center;
+    gap: var(--space-6);
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+  .nav a {
+    color: var(--color-text-muted);
+  }
+  .nav a:hover {
+    color: var(--color-text);
+  }
+  .nav a.active {
+    color: var(--color-text);
+  }
+  .header-cta {
+    justify-self: end;
+    padding-block: 15px;
+    color: #fff !important;
+  }
+
+  /* Bouton hamburger : caché en desktop */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .hamburger-bar {
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: var(--color-text);
+    border-radius: 2px;
+    transition: transform 0.2s ease, opacity 0.15s ease;
+    transform-origin: center;
+  }
+
+  /* ============================================
+     Mobile : < 820px → drawer
+     ============================================ */
+  @media (max-width: 820px) {
+    /* Header redevient flex simple : Logo à gauche, hamburger à droite */
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+    }
+    .menu-toggle {
+      display: flex;
+    }
+
+    /* Panneau : positionné en absolu sous le header (override display:contents) */
+    .menu-panel {
+      display: flex;
+      position: absolute;
+      top: 72px;
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      gap: var(--space-4);
+      padding: var(--space-5) var(--space-5) var(--space-6);
+      background: #fff;
+      border-bottom: 1px solid var(--color-border);
+      box-shadow: var(--shadow-lg);
+
+      /* Cache par défaut, sans transition lourde : translateY + opacity */
+      opacity: 0;
+      transform: translateY(-8px);
+      pointer-events: none;
+      visibility: hidden;
+      transition:
+        opacity 0.18s ease,
+        transform 0.18s ease,
+        visibility 0s linear 0.18s;
+    }
+
+    /* État ouvert (déclenché par la checkbox cochée, sélecteur frère) */
+    .menu-toggle-input:checked ~ .menu-panel {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+      visibility: visible;
+      transition:
+        opacity 0.18s ease,
+        transform 0.18s ease,
+        visibility 0s linear 0s;
+    }
+
+    /* Hamburger → X quand le menu est ouvert */
+    .menu-toggle-input:checked ~ .menu-toggle .hamburger-bar:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .menu-toggle-input:checked ~ .menu-toggle .hamburger-bar:nth-child(2) {
+      opacity: 0;
+    }
+    .menu-toggle-input:checked ~ .menu-toggle .hamburger-bar:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Nav : empilée verticalement dans le panneau */
+    .nav {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      font-size: 1rem;
+    }
+    .nav a {
+      display: block;
+      padding: var(--space-3) 0;
+      border-bottom: 1px solid var(--color-border-soft);
+      color: var(--color-text);
+    }
+    .nav a:last-child {
+      border-bottom: none;
+    }
+
+    /* CTA dans le panneau : full width, plus visible */
+    .header-cta {
+      width: 100%;
+      margin-top: var(--space-2);
+      padding-block: 14px;
+      font-size: 0.95rem;
+    }
+  }
+</style>

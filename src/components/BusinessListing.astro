@@ -1,0 +1,533 @@
+---
+import { Image } from "astro:assets";
+import TradeIcon from "./TradeIcon.astro";
+import CtaInscription from "./CtaInscription.astro";
+import TradeFaq from "./TradeFaq.astro";
+import artisanImage from "../../assets/images/artisan-entreprises-pro.webp";
+import { pickVariant } from "../lib/variants";
+import { leadBannerDescription } from "../lib/variants-content";
+import type { Trade } from "../data/trades";
+import type { City } from "../data/cities";
+import type { Business } from "../data/businesses";
+
+interface Props {
+  trade: Trade;
+  city: City;
+  businesses: Business[];
+  /** Lien du bouton CTA inscription en bas de page */
+  inscriptionHref?: string;
+}
+
+const { trade, city, businesses, inscriptionHref = "/inscription" } =
+  Astro.props;
+
+/* Top 2 mis en avant, les 8 suivants en liste classique. */
+const topPicks = businesses.filter((b) => b.rank <= 2);
+const others = businesses.filter((b) => b.rank > 2);
+const tradeLabelPlural = trade.namePlural.toLowerCase();
+const tradeLabelOne = trade.name.toLowerCase();
+
+/* Lead banner :
+   - Titre FIXE par métier (pas variable d'une ville à l'autre) :
+     « Demandez un devis {domain} gratuit » — couverture, plomberie…
+   - Description : 3 variantes pick déterministe par couple (ville, métier)
+     → contenu varié mais stable entre builds.
+   Placeholders interpolés : {{tradeOne}}, {{trade}}, {{city}}. */
+const interpolate = (s: string) =>
+  s
+    .replaceAll("{{tradeOne}}", tradeLabelOne)
+    .replaceAll("{{trade}}", tradeLabelPlural)
+    .replaceAll("{{city}}", city.nomA);
+
+const bannerTitle = `Demandez un devis ${trade.domain} gratuit`;
+const bannerDesc = interpolate(
+  pickVariant(leadBannerDescription, `${city.slug}-${trade.slug}-banner-desc`),
+);
+---
+
+<!-- ===================== TOP 2 ===================== -->
+{
+  topPicks.length > 0 && (
+    <section class="section top-section" id="top">
+      <div class="container">
+        <h2 class="sr-only">
+          Top {topPicks.length} des meilleurs {tradeLabelPlural}{" "}{city.nomA}
+        </h2>
+        <div class="top-grid">
+          {topPicks.map((biz) => (
+            <article class="top-card">
+              {biz.phone && (
+                <a
+                  href={`tel:${biz.phone.replace(/\s/g, "")}`}
+                  class="btn btn-primary btn-sm top-cta"
+                >
+                  <TradeIcon icon="phone" size={14} />
+                  {biz.phone}
+                </a>
+              )}
+              <h3>{biz.name}</h3>
+              {biz.rating && (
+                <div class="biz-rating" aria-label={`Note Google ${biz.rating} sur 5${biz.ratingCount ? ` basée sur ${biz.ratingCount} avis` : ""}`}>
+                  <span class="stars" aria-hidden="true">
+                    {"★".repeat(Math.round(biz.rating))}
+                    {"☆".repeat(5 - Math.round(biz.rating))}
+                  </span>
+                  <strong>{biz.rating.toFixed(1)}</strong>
+                  {biz.ratingCount && (
+                    <span class="rating-count">({biz.ratingCount} avis)</span>
+                  )}
+                </div>
+              )}
+              <p class="biz-address">
+                <TradeIcon icon="pin" size={14} />
+                {biz.address}
+              </p>
+              <p class="biz-desc">{biz.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<!-- ===================== LEAD BANNER (côté particuliers) ===================== -->
+<section class="lead-banner">
+  <div class="container lead-banner-inner">
+    <div class="lead-banner-text">
+      <h2>{bannerTitle}</h2>
+      <p>{bannerDesc}</p>
+      <a
+        href={`/devis?trade=${trade.slug}&city=${city.slug}`}
+        class="btn btn-light lead-banner-cta"
+      >
+        Devis gratuit
+      </a>
+    </div>
+
+    <div class="lead-banner-image">
+      <Image
+        src={artisanImage}
+        alt={`Artisan ${trade.name.toLowerCase()} prêt à intervenir ${city.nomA}`}
+        widths={[280, 400, 560, 800]}
+        sizes="(max-width: 480px) 280px, (max-width: 900px) 50vw, 460px"
+        loading="lazy"
+        quality={65}
+        class="lead-banner-img"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- ===================== AUTRES ENTREPRISES ===================== -->
+{
+  others.length > 0 && (
+    <section class="section others-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Autres {tradeLabelPlural}{" "}{city.nomA}</h2>
+          <p class="muted">
+            Les autres professionnels présents dans notre annuaire.
+          </p>
+        </div>
+
+        <div class="biz-list">
+          {others.map((biz) => (
+            <article class="biz-card" id={`entreprise-${biz.id}`}>
+              <h3>{biz.name}</h3>
+              <p class="biz-address">
+                <TradeIcon icon="pin" size={14} />
+                {biz.address}
+              </p>
+              {biz.phone && (
+                <p class="biz-phone">
+                  <TradeIcon icon="phone" size={14} />
+                  <a href={`tel:${biz.phone.replace(/\s/g, "")}`}>{biz.phone}</a>
+                </p>
+              )}
+              <p class="biz-desc">{biz.description}</p>
+            </article>
+          ))}
+        </div>
+
+        <p class="disclaimer">
+          Classement non exhaustif et établi selon des critères subjectifs ;
+          certaines entreprises non listées bénéficient d'une visibilité
+          réduite.
+        </p>
+      </div>
+    </section>
+  )
+}
+
+<!-- ===================== ÉTAT VIDE ===================== -->
+{
+  businesses.length === 0 && (
+    <section class="section empty-section">
+      <div class="container container-narrow text-center">
+        <div class="empty-icon">
+          <TradeIcon icon={trade.icon} size={36} />
+        </div>
+        <h2>Soyez le premier {trade.name.toLowerCase()} référencé {city.nomA}</h2>
+        <p class="empty-lead">
+          Aucun {trade.name.toLowerCase()} n'est encore référencé dans notre
+          annuaire pour {city.name}. Si vous exercez ce métier {city.nomA},
+          inscrivez votre entreprise gratuitement et apparaissez dès aujourd'hui
+          en tête des recherches locales.
+        </p>
+        <a href={inscriptionHref} class="btn btn-primary">
+          Inscrire mon entreprise
+        </a>
+      </div>
+    </section>
+  )
+}
+
+<!-- CTA inscription (côté pros) : même bandeau que sur la home / pages
+     ville (« Inscrivez-vous maintenant sur entreprises-pro.fr »), avec
+     une description variable par couple (ville, métier) grâce au seed. -->
+<CtaInscription
+  inscriptionHref={inscriptionHref}
+  cityName={city.nomA}
+  cityRawName={city.name}
+  tradeName={trade.name.toLowerCase()}
+  seed={`${city.slug}-${trade.slug}`}
+/>
+
+<!-- FAQ métier : 4 questions piochées dans un pool de 20, contenu
+     déterministe par couple (ville, métier) via seed. JSON-LD inclus. -->
+<TradeFaq trade={trade} city={city} />
+
+<style>
+  /* ----- SECTION HEAD ----- */
+  .section-head {
+    margin-bottom: var(--space-8);
+    text-align: center;
+  }
+  .section-head h2 {
+    margin-bottom: var(--space-2);
+  }
+  .badge-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    border-radius: var(--radius-pill);
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: var(--space-3);
+  }
+
+  /* ----- TOP 2 ----- */
+  .top-section {
+    background: linear-gradient(180deg, #ffffff 0%, var(--color-bg-soft) 100%);
+    /* La section suit directement la bannière page-head : on garde
+       juste 20px de respiration au-dessus du titre. */
+    padding-top: 20px;
+  }
+  /* Top 2 : une carte par ligne, pleine largeur. */
+  .top-grid {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+
+  /* Top 2 : cartes premium. Décor :
+     - Fond blanc avec un dégradé radial très subtil orange en haut-droite
+       (effet « halo » discret qui signale le statut sans crier)
+     - Ombre accent chaude (shadow-accent) qui prolonge le halo
+     - Bordure neutre fine, pas de trait coloré tranchant
+     - Petite icône étoile décorative en filigrane dans l'angle supérieur
+       droit (positionnée via pseudo-élément, n'interfère pas avec le
+       contenu interactif) */
+  .top-card {
+    position: relative;
+    background:
+      radial-gradient(
+        circle at top right,
+        rgba(255, 122, 24, 0.08) 0%,
+        rgba(255, 122, 24, 0) 55%
+      ),
+      #fff;
+    border: 1px solid #EF8238;
+    border-radius: var(--radius-lg);
+    padding: var(--space-8);
+    display: flex;
+    flex-direction: column;
+    /* Ombre orange resserrée : moins de blur, moins d'opacité — un halo
+       tactile plutôt qu'un nuage diffus */
+    box-shadow: 0 3px 10px rgba(255, 122, 24, 0.12);
+    overflow: hidden;
+  }
+  @media (max-width: 720px) {
+    .top-card {
+      padding: var(--space-6);
+    }
+  }
+  /* Étoile décorative en angle, très transparente */
+  .top-card::before {
+    content: "";
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    width: 120px;
+    height: 120px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23ff7a18'><path d='M12 2l2.39 6.95H22l-6.19 4.5L18.18 22 12 17.5 5.82 22l2.37-8.55L2 8.95h7.61z'/></svg>");
+    background-repeat: no-repeat;
+    background-size: contain;
+    opacity: 0.08;
+    pointer-events: none;
+  }
+  /* Bouton d'appel ancré en haut à droite (absolute) pour ne pas
+     ajouter de hauteur — il flotte au-dessus du contenu et n'occupe
+     pas de ligne propre. Padding-y plus généreux pour le confort
+     tactile. */
+  .top-cta {
+    position: absolute;
+    top: var(--space-5);
+    right: var(--space-5);
+    padding-block: 16px;
+    z-index: 1;
+  }
+  @media (max-width: 480px) {
+    /* En tout petit écran on sort le bouton du coin et on le pose en
+       full width sous le titre (sinon il chevauche le nom long de
+       l'entreprise) */
+    .top-cta {
+      position: static;
+      align-self: stretch;
+      justify-content: center;
+      margin-bottom: var(--space-3);
+    }
+  }
+  .top-card h3 {
+    font-size: 25px;
+    line-height: 1.25;
+    margin-bottom: var(--space-2);
+    /* Réserve la place du bouton tel absolument positionné en haut-droite */
+    padding-right: 200px;
+  }
+  @media (max-width: 720px) {
+    .top-card h3 {
+      font-size: 22px;
+    }
+  }
+  @media (max-width: 480px) {
+    .top-card h3 {
+      padding-right: 0;
+    }
+  }
+  /* ----- RATING (seulement dans les cartes top 3) ----- */
+  .biz-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: var(--space-3);
+    font-size: 0.95rem;
+  }
+  .biz-rating .stars {
+    color: var(--color-accent);
+    letter-spacing: 1px;
+    font-size: 1rem;
+    line-height: 1;
+  }
+  .biz-rating strong {
+    color: var(--color-text);
+    font-weight: 700;
+  }
+  .biz-rating .rating-count {
+    color: var(--color-text-muted);
+    font-size: 0.82rem;
+  }
+
+  .biz-address {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-text-muted);
+    font-size: 0.88rem;
+    margin-bottom: var(--space-4);
+  }
+  .biz-desc {
+    color: var(--color-text-muted);
+    font-size: 0.92rem;
+    flex: 1;
+    margin-bottom: var(--space-5);
+  }
+  /* ----- AUTRES ----- */
+  .others-section {
+    background: var(--color-bg-soft);
+  }
+  .biz-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+  }
+  .biz-card {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--space-8);
+    background: #fff;
+    /* Ombre douce et resserrée — pas de halo qui s'étale */
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+    transition: box-shadow 0.18s ease, transform 0.18s ease;
+  }
+  @media (max-width: 720px) {
+    .biz-card {
+      padding: var(--space-6);
+    }
+  }
+  .biz-card:hover {
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+    transform: translateY(-2px);
+  }
+  .biz-card h3 {
+    font-size: 25px;
+    line-height: 1.25;
+    margin: 0 0 var(--space-2);
+  }
+  @media (max-width: 720px) {
+    .biz-card h3 {
+      font-size: 22px;
+    }
+  }
+  .biz-card .biz-address {
+    margin: 0;
+  }
+  /* Téléphone des autres entreprises : ligne propre sous l'adresse,
+     même style visuel, tel: cliquable héritant la couleur. */
+  .biz-card .biz-phone {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--color-text-muted);
+    font-size: 0.88rem;
+    margin: 4px 0 var(--space-3);
+  }
+  .biz-card .biz-phone a {
+    color: inherit;
+    text-decoration: none;
+  }
+  /* Pour que l'adresse occupe aussi sa propre ligne (sinon inline-flex
+     la rend côte-à-côte avec le téléphone qui suit) */
+  .biz-card .biz-address {
+    display: flex;
+  }
+  .disclaimer {
+    font-size: 0.8rem;
+    color: var(--color-text-soft);
+    text-align: center;
+    margin-top: var(--space-8);
+    font-style: italic;
+  }
+
+  /* ----- ÉTAT VIDE ----- */
+  .empty-section {
+    background: var(--color-bg-soft);
+    padding: var(--space-20) 0;
+  }
+  .empty-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: var(--radius-lg);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: var(--space-5);
+  }
+  .empty-lead {
+    font-size: 1.05rem;
+    max-width: 60ch;
+    margin: 0 auto var(--space-6);
+  }
+
+  /* ----- LEAD BANNER (CTA côté particuliers) ----- */
+  .lead-banner {
+    background: var(--color-accent-strong);
+    color: #fff;
+    /* Padding-y SYMÉTRIQUE réduit à 5px : la section ne gonfle plus
+       inutilement au-dessus de l'image, et le centre vertical du
+       content area coïncide avec celui du fond orange (texte centré). */
+    padding: 5px 0;
+    overflow: hidden;
+  }
+  .lead-banner-inner {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: var(--space-8);
+  }
+  .lead-banner-text {
+    max-width: 560px;
+  }
+  .lead-banner h2 {
+    color: #fff;
+    font-size: clamp(1.8rem, 2.5vw + 0.8rem, 2.6rem);
+    line-height: 1.15;
+    margin-bottom: var(--space-4);
+  }
+  .lead-banner p {
+    color: rgba(255, 255, 255, 0.92);
+    font-size: 1.05rem;
+    line-height: 1.55;
+    margin-bottom: var(--space-6);
+    max-width: 50ch;
+  }
+  /* Bouton blanc avec texte bleu nuit, large pour pousser au clic */
+  .lead-banner-cta {
+    color: var(--color-dark);
+    padding: 16px 32px;
+    font-size: 1rem;
+  }
+  /* Image ancrée au bas-droite de la section, flush avec le bord bas
+     du bandeau (margin-bottom négative compense la padding-bottom de 5px). */
+  .lead-banner-image {
+    align-self: end;
+    margin-bottom: -5px;
+    display: flex;
+    justify-content: flex-end;
+  }
+  .lead-banner-img {
+    display: block;
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+    object-fit: contain;
+    object-position: bottom;
+  }
+  @media (max-width: 820px) {
+    .lead-banner {
+      /* Pas de padding-bottom sur mobile : l'image vient se coller au
+         bord inférieur de la section (pas de bande orange en dessous). */
+      padding: calc(var(--space-12) + 20px) 0 0;
+    }
+    .lead-banner-inner {
+      grid-template-columns: 1fr;
+      gap: var(--space-6);
+      align-items: stretch;
+    }
+    .lead-banner-text {
+      text-align: center;
+      margin: 0 auto;
+    }
+    .lead-banner-image {
+      align-self: center;
+      margin-bottom: 0;
+      justify-content: center;
+    }
+    .lead-banner-img {
+      max-width: 280px;
+      margin-top: 0;
+      /* L'image reste collée au bord du bas (display: block supprime tout
+         espace inline éventuel) */
+      display: block;
+    }
+  }
+
+</style>

@@ -1,0 +1,134 @@
+---
+/**
+ * Version compacte de la grille des métiers : une ligne de petites cartes
+ * contenant uniquement le nom du métier (pas de description, pas de
+ * bouton, pas d'image). Utilisée sur les pages /villes où la grille
+ * complète ferait doublon avec celle de la home.
+ *
+ * Comportement :
+ * - Métier disponible → carte cliquable (lien)
+ * - Métier sans contenu → carte non cliquable avec petit badge « À venir »
+ */
+import { trades } from "../data/trades";
+
+interface Props {
+  /** Fonction qui calcule l'URL d'une carte (null = pas encore de contenu). */
+  hrefFor: (tradeSlug: string) => string | null;
+}
+
+const { hrefFor } = Astro.props;
+
+const items = trades.map((t) => ({
+  name: t.namePlural,
+  href: hrefFor(t.slug),
+}));
+---
+
+<div class="trades-row">
+  {
+    items.map((item) => {
+      const Tag = item.href ? "a" : "div";
+      return (
+        <Tag
+          {...(item.href ? { href: item.href } : {})}
+          class:list={["trade-chip", { "is-static": !item.href }]}
+        >
+          <span class="trade-name">{item.name}</span>
+          {item.href ? (
+            <svg
+              class="trade-arrow"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14" />
+              <path d="M13 6l6 6-6 6" />
+            </svg>
+          ) : (
+            <span class="trade-soon">À venir</span>
+          )}
+        </Tag>
+      );
+    })
+  }
+</div>
+
+<style>
+  .trades-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    justify-content: center;
+  }
+  .trade-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 18px 14px 20px;
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text);
+    font-weight: 600;
+    font-size: 0.95rem;
+    box-shadow: var(--shadow-sm);
+    transition:
+      border-color 0.15s ease,
+      color 0.15s ease,
+      box-shadow 0.15s ease,
+      transform 0.15s ease,
+      background 0.15s ease;
+  }
+  /* Cliquable : ombre + lift au survol, fond très légèrement teinté pour
+     signaler l'affordance, flèche qui glisse vers la droite */
+  .trade-chip:not(.is-static):hover {
+    border-color: var(--color-accent-strong);
+    color: var(--color-accent-strong);
+    background: var(--color-accent-soft);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+  }
+  .trade-chip:not(.is-static):hover .trade-arrow {
+    transform: translateX(3px);
+  }
+  .trade-chip:not(.is-static):active {
+    transform: translateY(0);
+    box-shadow: var(--shadow-sm);
+  }
+  .trade-chip.is-static {
+    cursor: default;
+    box-shadow: none;
+  }
+  .trade-name {
+    line-height: 1.2;
+  }
+  .trade-arrow {
+    color: var(--color-accent-strong);
+    transition: transform 0.15s ease;
+  }
+  /* Pill « À venir » : on-brand orange foncé sur accent soft
+     pour respecter WCAG AA (contraste ~6.6:1) tout en restant cohérent
+     avec les autres éléments orange du site. */
+  .trade-soon {
+    padding: 2px 8px;
+    border-radius: var(--radius-pill);
+    background: var(--color-accent-soft);
+    color: var(--color-accent-strong);
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  @media (max-width: 560px) {
+    .trade-chip {
+      padding: 12px 16px;
+      font-size: 0.9rem;
+    }
+  }
+</style>
